@@ -1,0 +1,74 @@
+event_no,season,when,type,detail
+1,2029/30,Before match 1,Tactic,"New tactic: 4-2-3-1 (DM wide) in possession, 4-4-1-1 mid-block out of possession, Balanced"
+2,2029/30,Before match 1,Injury,"Burlacu injured, out about a month; Fernando covers as deep-lying playmaker"
+3,2029/30,Early season,Transfer,"Free signings Ángel Carvajal (striker) and Doblas (21, winger, Hot Prospect)"
+4,2029/30,After match 4,Tactic,Both wingers track back out of possession; defensive line slightly lower; never take off a DM when chasing
+5,2029/30,After match 6,Tactic,Out-of-possession shape changed to 4-1-4-1 (three central midfielders)
+6,2029/30,Around match 7,Injury,"Yáñez, Di Bari and Doblas injured at the same time"
+7,2029/30,After match 8,Injury,Chietti picks up a knock
+8,2029/30,After match 16,Tactic,One steady tactic on Balanced; stop chasing games until about 75 minutes
+9,2029/30,January window,Finance,Club £30K a week over the wage budget; no signings until wages are cleared
+10,2029/30,28 Dec 2029,Transfer,Wameso sold to Foggia for £51K
+11,2029/30,4 Jan 2030,Transfer,"Mukiele loaned to SC Bastia (80% wage contribution, plus a fee)"
+12,2029/30,22 Jan 2030,Transfer,"Burlacu sold to Westerlo for £1.1M, rising to £1.4M with clauses"
+13,2029/30,26 Jan 2030,Transfer,Déme loaned to Casertana
+14,2029/30,Match 19,Injury,Šimić missing for the 5-0 defeat at Vicenza
+15,2029/30,After match 19,Tactic,"'Away against stronger sides' setup added: Cautious, low block, both full-backs stay home"
+16,2029/30,Match 22,Injury,Salles injured at Padova; Giacomel takes over in goal
+17,2029/30,After match 23,Tactic,Plan B (4-2-2-2) not to be used against a back three with two attacking midfielders
+18,2029/30,10 games left,Table,"17th on 26 points, 23 goals scored (fewest in the league), 42 conceded"
+19,2029/30,Match 25,Discipline,Aiello sent off at Arezzo; suspended for Cittadella
+20,2029/30,17 Mar 2030,Table,30 points after the Cittadella draw; run-in plan set for the last 8 games
+21,2029/30,10 Mar – 22 Apr 2030,Form,"Six league games unbeaten (W4 D2): Arezzo, Cittadella, Verona, Trento, Udinese, Bergamo U23"
+22,2029/30,14 Apr 2030,Result,1-0 home win over leaders Udinese; 39 points from 32 games
+23,2029/30,9 May 2030,Result,2-2 with Catanzaro (xG 2.47 to 0.95); 42 points with one game left
+24,2029/30,17 May 2030,Table,"Lost 1-0 at Pisa on the final day; finished 14th on 42 points, no play-out"
+25,2029/30,End of season,Table,"Pisa promoted; Cittadella, Benevento and Trento relegated"
+26,2029/30,End of season,Records,Club records since Jul 2026: Da Graca 22 league goals and 8 PoM (2026/27); Esposito 10 assists (2028/29); Boseggia 15 clean sheets (2026/27)
+27,2029/30,End of season,Finance,"Overall balance −£3.82M; projected loss £3.76M this season; wages £83K a week, £21K over budget"
+28,2029/30,End-of-season awards,Board,Board expectations met: mid-table in Serie B (finished 14th) and competitive in the Italian Cup (out in the first round)
+29,2029/30,End-of-season awards,Awards,Fans Player of the Season: Javier Gil (6.92)
+30,2029/30,End-of-season awards,Awards,Young Player of the Season: Luigi Aiello (6.78)
+31,2029/30,End-of-season awards,Awards,"Goal of the Season: Alessandro Pietrelli, away at Arezzo on 10 Mar 2030"
+32,2029/30,End-of-season awards,Awards,Signing of the Season: Esteban Salles (6.84)
+33,2029/30,End-of-season awards,Awards,Most goals: Agostino D'Anna (14); most assists: Giovanni Di Bari (5); most PoM awards: Esteban Salles (3); best pass completion: Lorenco Šimić (94%)
+34,2029/30,End-of-season awards,Awards,"Best XI (4-2-3-1): Salles; Cappelletti, Gil, Šimić, Aiello; Fernando, Osawe; Yáñez, Pietrelli, Chietti; D'Anna"
+35,2030/31,19 Jan 2031,Finance,Balance −£2.57M; wages £86.8K a week against a £87.0K budget
+36,2030/31,19 Jan 2031,Table,"8th in Serie B after 22 games (34 pts), 8 points off 1st; first data from the auto-export plugin"
+37,2030/31,9 Feb 2031,Finance,"Wage bill up to £89.5K a week, £2.5K over the £87.0K budget; balance −£2.79M"
+38,2030/31,23 Feb 2031,Table,"Down to 10th after 26 games (37 pts), out of the play-off places; 5 points behind 8th. Three defeats in the last four, all 1-0"
+39,2030/31,27 Apr 2031,Table,"Back into the play-off places: 8th after 34 games (54 pts), up from 10th; 1 point clear of 9th, 12 behind 2nd. Three straight league wins (Bergamo U23, Catanzaro, Laguna)"
+40,2030/31,14 May 2031,Table,"Up to 6th after 37 games (61 pts), from 8th; a play-off place is now guaranteed. 6 points behind 2nd Verona with one game left, so no automatic promotion"
+41,2030/31,16 May 2031,Table,"Regular season over: 1-1 at Padova in game 38, 62 points (W17 D11 L10, 57-38) going by the results. Snapshots since then have no league table, so the final position isn't confirmed yet"
+42,2030/31,20 May 2031,Result,"Post-season (looks like the play-off first round): beat Palermo 2-1 at home, Luongo winner in the 96th minute"
+43,2030/31,28 May 2031,Result,"Beat Cremonese 1-0 at home and 2-1 away, 3-1 on aggregate (looks like the play-off semi-final)"
+44,2030/31,7 Jun 2031,Result,"Play-off final against Padova: won both legs, 3-1 on aggregate (leg scores not recorded; the final was replayed after reloading a save)"
+45,2030/31,7 Jun 2031,Table,"Season over: promoted to Serie A via the play-offs after finishing 6th in Serie B with 62 points (position from the last league table, 14 May)"
+46,2030/31,7 Jun 2031,Finance,Wage budget raised to £130.1K a week (from £87.0K) after promotion; the £89.6K wage bill is now well under budget. Balance −£2.48M
+47,2031/32,4 Jul 2031,Table,"New season: Novara's first Serie A season under the current manager, 13th in the pre-season table (no games yet)"
+48,2031/32,4 Jul 2031,Transfer,"Down to 17 players at the start of the summer: the 9 loanees went back and Salles, Sánchez, Šimić and Déme left; Mukiele, Amey, Doblas and Carvajal back from loan"
+49,2031/32,4 Jul 2031,Finance,Balance −£0.99M (up from −£3.27M on 9 Jun); wages £89.4K a week against a £131.6K budget
+50,2031/32,25 Jul 2031,Finance,"Balance back above zero: +£0.33M on 25 Jul (from −£0.99M on 4 Jul), up to +£1.97M by 29 Aug"
+51,2031/32,15 Aug 2031,Finance,"Wage bill up to £136.8K a week, £5.2K over the £131.6K budget; back under on 22 Aug when the budget rose to £140.7K (bill £136.2K)"
+52,2031/32,16 Aug 2031,Result,"Italian Cup: lost 5-1 at home to SSC Bari (Gobbo scored; Rijkhoff 2 for Bari), out of the cup"
+53,2031/32,29 Aug 2031,Transfer,"Summer window so far: free signings Vitor Carvalho (1 Aug) and Sohaib Naïr (12 Aug); loans in Zavalić (Casciavit), Dani Fernández (Sassuolo), Gobbo (Fiorentina), Rivas (Torino); 10 players loaned out"
+54,2031/32,29 Aug 2031,Table,"First Serie A game: won 4-1 at Bologna (Gobbo 2); 3rd after round 1 (3 pts), up from 13th pre-season"
+55,2031/32,5 Sep 2031,Finance,"Wage bill back over budget: £139.5K a week against a £138.6K budget on 5 Sep, rising to £158.0K (£19.4K over) by 14 Nov after free signings Ferreira (14 Sep), Bisiwu (20 Oct) and Zinga (13 Nov). Balance up to +£6.08M by 21 Nov"
+56,2031/32,17 Oct 2031,Table,"Into the relegation zone: 18th after 8 games (7 pts), down from 3rd on 29 Aug, after losing 6-3 at Parthenope and 2-1 at home to Bergamo"
+57,2031/32,31 Oct 2031,Table,"Out of the bottom three: 17th after 10 games (8 pts) following the 2-2 with Genoa, level with 18th Bologna on points and goal difference but ahead on goals scored"
+58,2031/32,21 Nov 2031,Table,"17th after 12 games (11 pts), 3 points clear of 18th Ciociaria. The 3-1 home win over Cagliari on 9 Nov ended a seven-game league run without a win; 35 conceded, the most in Serie A"
+59,2031/32,21 Dec 2031,Table,"17th after 17 games (15 pts), 3 points clear of 18th Bologna. One league win since 21 Nov (2-0 at home to Verona) against losses to Blu-neri Milano (0-3 at home), Casciavit (2-1 away) and Fiorentina (5-0 away); 46 conceded, the most in Serie A"
+60,2031/32,4 Jan 2032,Finance,Wage bill back under budget: the budget rose to £169.6K a week (from £138.6K on 28 Dec) while the bill is £160.7K after signing Calum Barnes from Stevenage for £61K (28 Dec). Balance +£6.12M on 5 Jan
+61,2031/32,5 Jan 2032,Table,"Back into the relegation zone: 18th after 18 games (15 pts), down from 17th, after losing 2-1 at home to 18th-placed Ciociaria (xG 3.39 to 2.75), who climb above on goal difference. 3 points clear of 19th Bologna; 48 conceded, the most in Serie A"
+62,2030/31,7 Jun 2031,Result,"Play-off final leg scores now in the match files: beat Padova 2-1 at home on 2 Jun (Leone, Cosentino) and 1-0 away on 7 Jun (Leone), 3-1 on aggregate"
+63,2031/32,16 Aug 2031,Milestone,Angelo Gobbo: Scored first senior club goal for Novara Football Club against Società Sportiva Calcio Bari
+64,2031/32,10 Sep 2031,Milestone,Fabio Frascadore (on loan at Rimini): Scored first senior club goal for Rimini Calcio against Unione Calcio Sampdoria
+65,2031/32,23 Sep 2031,Award,Nordan Mukiele (on loan at Reggiana): Named in Italian Serie C/B Team of the Week
+66,2031/32,11 Nov 2031,Award,Giovanni Di Bari: Named in Italian Serie A Team of the Week
+67,2031/32,25 Nov 2031,Award,Ángel Carvajal (on loan at Alcorcón): Named in Spanish Federation 1A Team of the week
+68,2031/32,1 Dec 2031,Award,Nordan Mukiele (on loan at Reggiana): Named in Italian Serie C/B Team of the Month
+69,2031/32,2 Dec 2031,Award,Nordan Mukiele (on loan at Reggiana): Named in Italian Serie C/B Team of the Week
+70,2031/32,2 Dec 2031,Award,Ángel Carvajal (on loan at Alcorcón): Named in Spanish Federation 1A Team of the week
+71,2031/32,16 Dec 2031,Award,Féder Rivas: Named in Italian Serie A Team of the Week
+72,2031/32,6 Jan 2032,Award,Antonio De Cristofaro (on loan at Ascoli): Named in Italian Serie C/A Team of the Week
+73,2031/32,12 Jan 2032,Board,"Board confidence (first reported by the plugin): the board are slightly disappointed with your management of the team. Expectations: avoid relegation from Serie A, be competitive in the Italian Cup"

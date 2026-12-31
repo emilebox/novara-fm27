@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-31T21:26:39Z",
+  "club": "Novara",
+  "season": "2031/32",
+  "division": "Serie A",
+  "status": "In progress",
+  "table_as_of": "2032-01-12",
+  "position": 18,
+  "points": 15,
+  "played": 19,
+  "won": 4,
+  "drawn": 3,
+  "lost": 12,
+  "goals_for": 28,
+  "goals_against": 54,
+  "last_match": {
+    "date": "2032-01-11",
+    "competition": "Serie A",
+    "opponent": "AS Roma",
+    "venue": "Away",
+    "goals_for": 1,
+    "goals_against": 6,
+    "result": "L",
+    "link": "#match-2032-01-11"
+  },
+  "recent": [
+    {
+      "date": "2032-01-11",
+      "competition": "Serie A",
+      "opponent": "AS Roma",
+      "venue": "Away",
+      "goals_for": 1,
+      "goals_against": 6,
+      "result": "L",
+      "link": "#match-2032-01-11"
+    },
+    {
+      "date": "2032-01-04",
+      "competition": "Serie A",
+      "opponent": "Ciociaria",
+      "venue": "Home",
+      "goals_for": 1,
+      "goals_against": 2,
+      "result": "L",
+      "link": "#match-2032-01-04"
+    },
+    {
+      "date": "2031-12-21",
+      "competition": "Serie A",
+      "opponent": "Fiorentina",
+      "venue": "Away",
+      "goals_for": 0,
+      "goals_against": 5,
+      "result": "L",
+      "link": "#match-2031-12-21"
+    },
+    {
+      "date": "2031-12-14",
+      "competition": "Serie A",
+      "opponent": "Verona",
+      "venue": "Home",
+      "goals_for": 2,
+      "goals_against": 0,
+      "result": "W",
+      "link": "#match-2031-12-14"
+    },
+    {
+      "date": "2031-12-08",
+      "competition": "Serie A",
+      "opponent": "Casciavit",
+      "venue": "Away",
+      "goals_for": 1,
+      "goals_against": 2,
+      "result": "L",
+      "link": "#match-2031-12-08"
+    }
+  ],
+  "next": [
+    {
+      "date": "2032-01-14",
+      "competition": "Serie A",
+      "opponent": "Parma Calcio",
+      "venue": "Away"
+    },
+    {
+      "date": "2032-01-18",
+      "competition": "Serie A",
+      "opponent": "Bologna",
+      "venue": "Home"
+    },
+    {
+      "date": "2032-01-23",
+      "competition": "Serie A",
+      "opponent": "Sassuolo",
+      "venue": "Away"
+    }
+  ],
+  "top_scorers": [
+    {
+      "player": "Angelo Gobbo",
+      "goals": 9,
+      "assists": 2
+    },
+    {
+      "player": "Marcos Moreno",
+      "goals": 4,
+      "assists": 1
+    },
+    {
+      "player": "António Ferreira",
+      "goals": 4,
+      "assists": 1
+    }
+  ]
+}

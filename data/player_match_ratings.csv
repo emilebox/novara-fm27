@@ -1,0 +1,682 @@
+season,date,competition,opponent,venue,result,player,position_played,started,minute_on,minute_off,minutes,rating,goals,assists,yellow,red,shots,shots_on_target,key_passes,passes_attempted,passes_completed,tackles_won,interceptions,headers_won,distance_km,xg,xa
+2030/31,2031-01-12,Serie B,Cesena FC,Home,L,Esteban Salles,GK,true,0,,90,6.27,0,0,false,false,0,0,0,33,30,0,0,0,4.49,0,0
+2030/31,2031-01-12,Serie B,Cesena FC,Home,L,Mattia Cappelletti,D (R),true,0,,90,7.1,0,1,false,false,0,0,2,35,32,0,4,2,13.09,0,0.22
+2030/31,2031-01-12,Serie B,Cesena FC,Home,L,Francesco Raffaelli,D (C),true,0,,90,6.84,0,0,false,false,0,0,0,41,38,3,4,3,10.34,0,0
+2030/31,2031-01-12,Serie B,Cesena FC,Home,L,Javier Gil,D (C),true,0,68,68,6.55,0,0,true,false,0,0,0,34,32,0,4,1,7.46,0,0
+2030/31,2031-01-12,Serie B,Cesena FC,Home,L,Gabriele Gori,D (L),true,0,68,68,6.4,0,0,false,false,0,0,2,30,25,1,3,0,9.59,0,0.27
+2030/31,2031-01-12,Serie B,Cesena FC,Home,L,Fernando,DM,true,0,,90,6.6,0,0,false,false,3,1,1,59,51,0,4,0,12.54,0.26,0.02
+2030/31,2031-01-12,Serie B,Cesena FC,Home,L,Andrea Luongo,AM (C),true,0,,90,8.23,2,0,false,false,4,2,1,32,28,1,2,0,13.32,0.49,0.07
+2030/31,2031-01-12,Serie B,Cesena FC,Home,L,Giovanni Di Bari,AM (R),true,0,55,55,6.19,0,0,false,false,3,0,1,22,17,1,1,2,8.29,0.76,0.08
+2030/31,2031-01-12,Serie B,Cesena FC,Home,L,Francesco Cosentino,AM (L),true,0,64,64,7.34,0,1,false,false,4,0,4,28,22,1,0,1,9.46,0.19,0.48
+2030/31,2031-01-12,Serie B,Cesena FC,Home,L,Kevin Höög Jansson,DM,true,0,64,64,6.55,0,0,false,false,0,0,3,32,27,0,2,0,8.85,0,0.33
+2030/31,2031-01-12,Serie B,Cesena FC,Home,L,Rosario Leone,ST (C),true,0,,90,7.06,1,0,false,false,2,1,1,37,30,0,1,11,11.6,0.22,0.03
+2030/31,2031-01-12,Serie B,Cesena FC,Home,L,Luigi Esposito,AM (R),false,55,,35,6.4,0,0,false,false,0,0,1,13,9,2,2,0,5.49,0,0
+2030/31,2031-01-12,Serie B,Cesena FC,Home,L,David Schramm,DM,false,64,,26,6.83,0,0,false,false,2,2,1,14,12,0,2,0,3.83,0.07,0.03
+2030/31,2031-01-12,Serie B,Cesena FC,Home,L,Tarik Essakkati,AM (L),false,64,,26,6.55,0,0,false,false,1,0,1,14,10,1,0,0,4.18,0.01,0.05
+2030/31,2031-01-12,Serie B,Cesena FC,Home,L,Davide Mari,D (C),false,68,,22,6.66,0,0,false,false,0,0,0,8,7,0,0,0,2.5,0,0
+2030/31,2031-01-12,Serie B,Cesena FC,Home,L,Liberto,D (L),false,68,,22,6.68,0,0,false,false,0,0,1,13,11,0,1,0,3.55,0,0.01
+2030/31,2031-01-19,Serie B,Blu-neri U23,Home,W,Esteban Salles,GK,true,0,,90,6.59,0,0,false,false,0,0,0,26,25,0,0,0,3.79,0,0
+2030/31,2031-01-19,Serie B,Blu-neri U23,Home,W,Mattia Cappelletti,D (R),true,0,,90,7.07,0,0,false,false,1,0,1,62,59,0,4,1,11.19,0.07,0.08
+2030/31,2031-01-19,Serie B,Blu-neri U23,Home,W,Francesco Raffaelli,D (C),true,0,73,73,6.71,0,0,false,false,0,0,0,40,35,1,0,2,7.07,0,0
+2030/31,2031-01-19,Serie B,Blu-neri U23,Home,W,Javier Gil,D (C),true,0,,90,7.18,0,0,false,false,0,0,1,55,53,1,5,5,8.89,0,0.01
+2030/31,2031-01-19,Serie B,Blu-neri U23,Home,W,Gabriele Gori,D (L),true,0,,90,7.12,0,0,false,false,0,0,3,55,49,2,2,1,11.59,0,0.51
+2030/31,2031-01-19,Serie B,Blu-neri U23,Home,W,Fernando,DM,true,0,,90,6.83,0,0,false,false,0,0,3,52,48,0,1,0,11.59,0,0.12
+2030/31,2031-01-19,Serie B,Blu-neri U23,Home,W,Andrea Luongo,AM (C),true,0,73,73,7.33,1,0,false,false,2,1,0,31,28,1,3,0,9.55,0.98,0
+2030/31,2031-01-19,Serie B,Blu-neri U23,Home,W,Giovanni Di Bari,AM (R),true,0,,90,10,0,4,false,false,4,0,8,32,30,2,2,3,12.14,0.23,1.93
+2030/31,2031-01-19,Serie B,Blu-neri U23,Home,W,Francesco Cosentino,AM (L),true,0,82,82,7.6,1,0,false,false,4,3,1,33,29,2,1,0,10.41,0.27,0.3
+2030/31,2031-01-19,Serie B,Blu-neri U23,Home,W,David Schramm,DM,true,0,73,73,6.74,0,0,false,false,1,0,0,25,23,1,3,0,8.88,0,0
+2030/31,2031-01-19,Serie B,Blu-neri U23,Home,W,Rosario Leone,ST (C),true,0,82,82,7.22,1,0,true,false,5,3,0,18,13,0,1,6,9.77,0.92,0
+2030/31,2031-01-19,Serie B,Blu-neri U23,Home,W,Davide Mari,D (C),false,73,,17,6.69,0,0,false,false,1,0,0,5,5,0,0,0,1.89,0.02,0
+2030/31,2031-01-19,Serie B,Blu-neri U23,Home,W,Alessandro Pietrelli,AM (C),false,73,,17,6.73,0,0,false,false,0,0,1,8,7,0,1,0,2.29,0,0.03
+2030/31,2031-01-19,Serie B,Blu-neri U23,Home,W,Kevin Höög Jansson,DM,false,73,,17,6.65,0,0,false,false,0,0,0,10,8,1,0,0,2.24,0,0
+2030/31,2031-01-19,Serie B,Blu-neri U23,Home,W,Marcos Moreno,ST (C),false,82,,8,7.27,1,0,false,false,1,1,0,5,4,0,0,0,1.31,0.49,0
+2030/31,2031-01-19,Serie B,Blu-neri U23,Home,W,Tarik Essakkati,AM (L),false,82,,8,6.62,0,0,false,false,0,0,0,5,5,0,0,0,1.27,0,0
+2030/31,2031-01-26,Serie B,Foggia,Away,L,Esteban Salles,GK,true,0,,90,6.98,0,0,false,false,0,0,0,26,26,0,0,0,4.19,0,0
+2030/31,2031-01-26,Serie B,Foggia,Away,L,Mattia Cappelletti,D (R),true,0,,90,6.51,0,0,false,false,0,0,0,48,44,1,2,2,12.11,0,0
+2030/31,2031-01-26,Serie B,Foggia,Away,L,Francesco Raffaelli,D (C),true,0,,90,6.72,0,0,false,false,0,0,1,69,65,1,2,0,9.94,0,0.05
+2030/31,2031-01-26,Serie B,Foggia,Away,L,Javier Gil,D (C),true,0,55,55,6.42,0,0,true,false,0,0,0,50,46,0,0,1,5.58,0,0
+2030/31,2031-01-26,Serie B,Foggia,Away,L,Gabriele Gori,D (L),true,0,,90,6.45,0,0,false,false,2,0,3,49,43,1,1,0,12.39,0.03,0.08
+2030/31,2031-01-26,Serie B,Foggia,Away,L,Fernando,DM,true,0,73,73,6.51,0,0,false,false,0,0,1,59,51,0,3,0,9.83,0,0
+2030/31,2031-01-26,Serie B,Foggia,Away,L,Andrea Luongo,AM (C),true,0,65,65,6.83,0,0,false,false,1,0,1,39,37,0,2,0,9.15,0.04,0.21
+2030/31,2031-01-26,Serie B,Foggia,Away,L,Giovanni Di Bari,AM (R),true,0,73,73,6.18,0,0,false,false,1,0,0,41,35,2,1,0,10.47,0.21,0
+2030/31,2031-01-26,Serie B,Foggia,Away,L,Francesco Cosentino,AM (L),true,0,55,55,6.86,0,0,false,false,3,2,4,30,24,1,2,0,7.67,0.14,0.26
+2030/31,2031-01-26,Serie B,Foggia,Away,L,David Schramm,DM,true,0,,90,7.06,0,0,false,false,3,1,0,54,47,0,6,2,12.29,0.09,0
+2030/31,2031-01-26,Serie B,Foggia,Away,L,Rosario Leone,ST (C),true,0,,90,6.37,0,0,false,false,1,1,2,27,19,1,2,3,11.68,0.13,0.02
+2030/31,2031-01-26,Serie B,Foggia,Away,L,Davide Mari,D (C),false,55,,35,6.73,0,0,false,false,0,0,0,21,18,0,1,1,3.78,0,0
+2030/31,2031-01-26,Serie B,Foggia,Away,L,Tarik Essakkati,AM (L),false,55,,35,6.73,0,0,false,false,4,0,1,21,19,1,1,0,5.17,0.09,0.03
+2030/31,2031-01-26,Serie B,Foggia,Away,L,Marcos Moreno,AM (C),false,65,,25,6.61,0,0,false,false,1,1,0,5,4,0,1,0,3.35,0.01,0
+2030/31,2031-01-26,Serie B,Foggia,Away,L,Luigi Esposito,AM (R),false,73,,17,6.7,0,0,false,false,1,0,1,8,7,1,0,0,2.63,0.02,0.01
+2030/31,2031-01-26,Serie B,Foggia,Away,L,Antonio De Cristofaro,DM,false,73,,17,6.69,0,0,false,false,0,0,1,12,11,0,0,0,2.54,0,0.02
+2030/31,2031-02-02,Serie B,Pescara,Home,W,Esteban Salles,GK,true,0,,90,6.47,0,0,false,false,0,0,0,31,31,0,0,0,4.05,0,0
+2030/31,2031-02-02,Serie B,Pescara,Home,W,Mattia Cappelletti,D (R),true,0,,90,7.6,0,0,false,false,1,0,2,62,55,1,3,5,12.3,0.07,0.75
+2030/31,2031-02-02,Serie B,Pescara,Home,W,Francesco Raffaelli,D (C),true,0,,90,6.82,0,0,true,false,1,0,0,90,87,0,3,4,9.66,0.28,0
+2030/31,2031-02-02,Serie B,Pescara,Home,W,Javier Gil,D (C),true,0,45,45,6.45,0,0,true,false,0,0,0,32,31,0,0,1,4.84,0,0
+2030/31,2031-02-02,Serie B,Pescara,Home,W,Gabriele Gori,D (L),true,0,,90,7.44,1,0,false,false,2,2,2,40,38,1,3,1,12.67,0.08,0.38
+2030/31,2031-02-02,Serie B,Pescara,Home,W,Fernando,DM,true,0,,90,7.69,0,1,false,false,0,0,3,90,85,1,6,1,12.12,0,0.13
+2030/31,2031-02-02,Serie B,Pescara,Home,W,Andrea Luongo,AM (C),true,0,68,68,6.62,0,0,false,false,1,0,2,35,30,0,0,0,9.25,0.08,0.22
+2030/31,2031-02-02,Serie B,Pescara,Home,W,Giovanni Di Bari,AM (R),true,0,68,68,6.74,0,0,false,false,3,2,2,48,42,1,1,1,9.45,0.09,0.11
+2030/31,2031-02-02,Serie B,Pescara,Home,W,Francesco Cosentino,AM (L),true,0,83,83,6.89,0,1,false,false,1,0,2,39,35,1,4,0,10.86,0.1,0.03
+2030/31,2031-02-02,Serie B,Pescara,Home,W,David Schramm,DM,true,0,,90,6.79,0,0,false,false,1,0,0,57,54,0,3,1,11.55,0.01,0
+2030/31,2031-02-02,Serie B,Pescara,Home,W,Rosario Leone,ST (C),true,0,35,35,6.39,0,0,false,false,1,0,1,4,4,0,0,1,4.04,0.75,0.08
+2030/31,2031-02-02,Serie B,Pescara,Home,W,Marcos Moreno,ST (C),false,35,,55,6.39,0,0,false,false,1,1,0,16,15,1,0,0,7.13,0.17,0
+2030/31,2031-02-02,Serie B,Pescara,Home,W,Davide Mari,D (C),false,45,,45,6.75,0,0,false,false,0,0,0,52,51,0,1,0,5.12,0,0
+2030/31,2031-02-02,Serie B,Pescara,Home,W,Luigi Esposito,AM (R),false,68,,22,7.26,1,0,false,false,1,1,0,11,9,2,0,0,3.37,0.08,0
+2030/31,2031-02-02,Serie B,Pescara,Home,W,Alessandro Pietrelli,AM (C),false,68,,22,6.59,0,0,false,false,0,0,1,12,12,0,0,1,3.7,0,0
+2030/31,2031-02-02,Serie B,Pescara,Home,W,Tarik Essakkati,AM (L),false,83,,7,6.67,0,0,false,false,1,0,0,9,6,0,0,0,1.47,0.05,0
+2030/31,2031-02-09,Serie B,Cremonese,Away,L,Leonardo Consiglio,GK,true,0,,90,6.86,0,0,false,false,0,0,0,25,25,0,0,0,3.85,0,0
+2030/31,2031-02-09,Serie B,Cremonese,Away,L,Mattia Cappelletti,D (R),true,0,,90,6.76,0,0,false,false,1,1,0,37,31,2,3,1,12.03,0.01,0
+2030/31,2031-02-09,Serie B,Cremonese,Away,L,Francesco Raffaelli,D (C),true,0,,90,7.12,0,0,false,false,0,0,0,59,56,0,6,4,9.28,0,0
+2030/31,2031-02-09,Serie B,Cremonese,Away,L,Leonardo Vangioni,D (C),true,0,,90,6.61,0,0,false,false,0,0,0,60,57,0,2,1,9.05,0,0
+2030/31,2031-02-09,Serie B,Cremonese,Away,L,Gabriele Gori,D (L),true,0,,90,6.86,0,0,false,false,0,0,4,34,30,1,2,0,12.4,0,0.42
+2030/31,2031-02-09,Serie B,Cremonese,Away,L,Antonio De Cristofaro,DM,true,0,87,87,6.69,0,0,false,false,3,0,0,48,44,1,5,2,11.62,0.26,0
+2030/31,2031-02-09,Serie B,Cremonese,Away,L,Andrea Luongo,AM (C),true,0,70,70,6.24,0,0,false,false,2,0,1,21,14,0,0,1,9.42,0.44,0.11
+2030/31,2031-02-09,Serie B,Cremonese,Away,L,Giovanni Di Bari,AM (R),true,0,87,87,6.61,0,0,false,false,3,0,4,31,26,3,3,2,11.96,0.14,0.05
+2030/31,2031-02-09,Serie B,Cremonese,Away,L,Francesco Cosentino,AM (L),true,0,70,70,6.02,0,0,true,false,2,2,1,31,21,0,2,0,9.64,0.52,0.06
+2030/31,2031-02-09,Serie B,Cremonese,Away,L,David Schramm,DM,true,0,,90,6.69,0,0,false,false,0,0,0,46,43,1,2,0,12.01,0,0
+2030/31,2031-02-09,Serie B,Cremonese,Away,L,Rosario Leone,ST (C),true,0,70,70,6.81,0,0,false,false,0,0,1,21,17,1,0,4,8.94,0,0.33
+2030/31,2031-02-09,Serie B,Cremonese,Away,L,Marcos Moreno,ST (C),false,70,,20,6.47,0,0,false,false,1,0,0,12,9,0,0,1,3.17,0.09,0
+2030/31,2031-02-09,Serie B,Cremonese,Away,L,Alessandro Pietrelli,AM (C),false,70,,20,6.56,0,0,false,false,1,0,0,5,4,0,1,0,3.34,0.1,0
+2030/31,2031-02-09,Serie B,Cremonese,Away,L,Tarik Essakkati,AM (L),false,70,,20,6.78,0,0,false,false,0,0,2,13,8,0,0,1,2.95,0,0.19
+2030/31,2031-02-09,Serie B,Cremonese,Away,L,Fernando,DM,false,87,,3,6.68,0,0,false,false,0,0,0,5,5,0,1,0,0.91,0,0
+2030/31,2031-02-09,Serie B,Cremonese,Away,L,Luigi Esposito,AM (R),false,87,,3,6.63,0,0,false,false,0,0,0,3,3,0,0,0,0.96,0,0
+2030/31,2031-02-16,Serie B,Verona,Home,L,Leonardo Consiglio,GK,true,0,,90,6.48,0,0,false,false,0,0,0,23,22,0,0,0,4.27,0,0
+2030/31,2031-02-16,Serie B,Verona,Home,L,Mattia Cappelletti,D (R),true,0,,90,6.39,0,0,true,false,0,0,0,50,41,1,3,2,12.65,0,0
+2030/31,2031-02-16,Serie B,Verona,Home,L,Leonardo Vangioni,D (C),true,0,,90,6.51,0,0,false,false,0,0,0,50,37,0,3,5,9.57,0,0
+2030/31,2031-02-16,Serie B,Verona,Home,L,Francesco Raffaelli,D (C),true,0,,90,6.51,0,0,false,false,0,0,0,46,43,0,3,1,9.61,0,0
+2030/31,2031-02-16,Serie B,Verona,Home,L,Gabriele Gori,D (L),true,0,63,63,6.29,0,0,false,false,1,1,1,26,23,1,0,0,8.51,0.01,0
+2030/31,2031-02-16,Serie B,Verona,Home,L,Fernando,DM,true,0,,90,6.5,0,0,false,false,2,0,1,66,58,0,1,1,12.73,0.08,0
+2030/31,2031-02-16,Serie B,Verona,Home,L,Andrea Luongo,AM (C),true,0,57,57,6.79,0,0,false,false,1,0,4,26,22,0,0,0,8.34,0.02,0.28
+2030/31,2031-02-16,Serie B,Verona,Home,L,Giovanni Di Bari,AM (R),true,0,45,45,6.41,0,0,false,false,3,0,0,24,22,1,0,2,6.41,0.3,0
+2030/31,2031-02-16,Serie B,Verona,Home,L,Francesco Cosentino,AM (L),true,0,,90,7.18,0,0,false,false,2,0,5,50,42,3,2,0,13.02,0.05,0.29
+2030/31,2031-02-16,Serie B,Verona,Home,L,David Schramm,DM,true,0,63,63,6.41,0,0,false,false,3,0,0,25,23,1,1,0,7.97,0.09,0.1
+2030/31,2031-02-16,Serie B,Verona,Home,L,Rosario Leone,ST (C),true,0,57,57,6.55,0,0,false,false,0,0,1,27,20,0,1,3,7.69,0,0.02
+2030/31,2031-02-16,Serie B,Verona,Home,L,Luigi Esposito,AM (R),false,45,,45,6.36,0,0,false,false,2,2,0,24,15,0,1,0,7.01,0.21,0
+2030/31,2031-02-16,Serie B,Verona,Home,L,Matteo Ortu,AM (C),false,57,,33,6.57,0,0,false,false,1,0,1,9,8,0,0,0,4.84,0.03,0.02
+2030/31,2031-02-16,Serie B,Verona,Home,L,Marcos Moreno,ST (C),false,57,,33,6.58,0,0,false,false,0,0,1,8,7,0,0,0,4.61,0,0.03
+2030/31,2031-02-16,Serie B,Verona,Home,L,Dani Sánchez,D (L),false,63,,27,6.77,0,0,true,false,1,1,0,15,13,1,0,1,4.36,0.02,0
+2030/31,2031-02-16,Serie B,Verona,Home,L,Antonio De Cristofaro,DM,false,63,,27,6.76,0,0,false,false,0,0,1,23,20,1,0,0,4.02,0,0.05
+2030/31,2031-02-23,Serie B,Cosenza,Away,D,Leonardo Consiglio,GK,true,0,,90,7.53,0,0,false,false,0,0,0,17,16,0,0,0,4.23,0,0
+2030/31,2031-02-23,Serie B,Cosenza,Away,D,Mattia Cappelletti,D (R),true,0,,90,7.08,0,0,false,false,0,0,2,44,38,2,2,3,11.98,0,0.03
+2030/31,2031-02-23,Serie B,Cosenza,Away,D,Francesco Raffaelli,D (C),true,0,,90,7.11,0,0,false,false,1,0,0,46,41,0,3,5,9.08,0.09,0
+2030/31,2031-02-23,Serie B,Cosenza,Away,D,Leonardo Vangioni,D (C),true,0,,90,6.78,0,0,false,false,0,0,0,39,33,0,2,5,9.18,0,0
+2030/31,2031-02-23,Serie B,Cosenza,Away,D,Gabriele Gori,D (L),true,0,,90,6.68,0,0,false,false,4,1,1,29,25,0,1,0,12.05,0.11,0.09
+2030/31,2031-02-23,Serie B,Cosenza,Away,D,Fernando,DM,true,0,,90,6.92,0,0,false,false,0,0,1,71,67,2,2,0,11.7,0,0.05
+2030/31,2031-02-23,Serie B,Cosenza,Away,D,Matteo Ortu,AM (C),true,0,54,54,6.41,0,0,false,false,1,0,0,21,21,0,1,0,6.95,0.18,0
+2030/31,2031-02-23,Serie B,Cosenza,Away,D,Luigi Esposito,AM (R),true,0,72,72,6.56,0,0,false,false,3,1,5,39,33,1,4,0,9.17,0.11,0.25
+2030/31,2031-02-23,Serie B,Cosenza,Away,D,Francesco Cosentino,AM (L),true,0,72,72,6.58,0,0,true,false,5,0,2,30,25,1,1,1,9.32,0.15,0.19
+2030/31,2031-02-23,Serie B,Cosenza,Away,D,Kevin Höög Jansson,DM,true,0,54,54,6.5,0,0,false,false,0,0,1,28,26,0,1,0,6.45,0,0.05
+2030/31,2031-02-23,Serie B,Cosenza,Away,D,Rosario Leone,ST (C),true,0,54,54,6.43,0,0,false,false,2,1,1,10,9,0,0,2,6.14,0.24,0
+2030/31,2031-02-23,Serie B,Cosenza,Away,D,Andrea Luongo,AM (C),false,54,,36,6.97,0,0,false,false,2,1,5,16,14,0,3,0,5.4,0.07,0.12
+2030/31,2031-02-23,Serie B,Cosenza,Away,D,Marcos Moreno,ST (C),false,54,,36,6.41,0,0,false,false,0,0,0,10,9,0,0,2,4.85,0,0
+2030/31,2031-02-23,Serie B,Cosenza,Away,D,David Schramm,DM,false,54,,36,6.86,0,0,false,false,1,0,2,15,12,0,0,0,4.93,0.02,0.35
+2030/31,2031-02-23,Serie B,Cosenza,Away,D,Alessandro Pietrelli,AM (R),false,72,,18,6.47,0,0,false,false,1,0,0,11,9,1,1,0,3.02,0.33,0
+2030/31,2031-02-23,Serie B,Cosenza,Away,D,Tarik Essakkati,AM (L),false,72,,18,6.48,0,0,false,false,0,0,0,10,7,0,1,0,3.05,0,0
+2030/31,2031-03-02,Serie B,Palermo,Home,W,Leonardo Consiglio,GK,true,0,,90,7.23,0,0,false,false,0,0,0,45,42,0,0,0,4.45,0,0
+2030/31,2031-03-02,Serie B,Palermo,Home,W,Mattia Cappelletti,D (R),true,0,,90,6.92,0,0,false,false,1,1,0,40,33,3,3,3,12.97,0.02,0
+2030/31,2031-03-02,Serie B,Palermo,Home,W,Francesco Raffaelli,D (C),true,0,,90,6.97,0,0,false,false,1,0,0,65,58,2,1,6,10.43,0.24,0
+2030/31,2031-03-02,Serie B,Palermo,Home,W,Javier Gil,D (C),true,0,,90,7.34,0,0,false,false,0,0,1,67,61,1,5,4,10.22,0,0.24
+2030/31,2031-03-02,Serie B,Palermo,Home,W,Gabriele Gori,D (L),true,0,,90,7.08,0,0,false,false,0,0,2,50,46,3,6,1,13.71,0,0.17
+2030/31,2031-03-02,Serie B,Palermo,Home,W,Fernando,DM,true,0,,90,6.92,0,0,false,false,0,0,3,64,59,1,2,3,12.94,0,0.08
+2030/31,2031-03-02,Serie B,Palermo,Home,W,Matteo Ortu,AM (C),true,0,58,58,6.47,0,0,false,false,1,0,0,25,23,1,1,1,8.01,0.17,0
+2030/31,2031-03-02,Serie B,Palermo,Home,W,Giovanni Di Bari,AM (R),true,0,45,45,7.43,0,0,false,false,2,2,3,24,21,1,2,0,6.41,0.07,0.51
+2030/31,2031-03-02,Serie B,Palermo,Home,W,Francesco Cosentino,AM (L),true,0,62,62,7.39,1,0,false,false,3,2,3,27,22,1,2,0,8.93,0.6,0.34
+2030/31,2031-03-02,Serie B,Palermo,Home,W,David Schramm,DM,true,0,,90,6.65,0,0,false,false,4,1,0,54,49,1,1,4,12.64,0.12,0
+2030/31,2031-03-02,Serie B,Palermo,Home,W,Rosario Leone,ST (C),true,0,58,58,6.64,0,0,true,false,3,1,1,24,22,0,1,6,7.29,0.82,0.21
+2030/31,2031-03-02,Serie B,Palermo,Home,W,Luigi Esposito,AM (R),false,45,,45,6.67,0,0,false,false,0,0,3,20,14,1,0,1,7.44,0,0.36
+2030/31,2031-03-02,Serie B,Palermo,Home,W,Marcos Moreno,ST (C),false,58,,32,6.52,0,0,false,false,1,0,0,12,11,0,0,1,4.89,0.24,0
+2030/31,2031-03-02,Serie B,Palermo,Home,W,Tarik Essakkati,AM (L),false,62,,28,8.23,0,1,false,false,0,0,2,19,16,0,1,0,4.61,0,1.01
+2030/31,2031-03-02,Serie B,Palermo,Home,W,Andrea Luongo,,false,,,,7.37,1,0,false,false,2,2,0,14,11,0,2,0,4.78,1.01,0
+2030/31,2031-03-02,Serie B,Palermo,Home,W,Antonio De Cristofaro,AM (C),false,88,,2,6.66,0,0,false,false,0,0,0,2,1,0,0,0,1.01,0,0
+2030/31,2031-03-09,Serie B,Mantova,Away,W,Leonardo Consiglio,GK,true,0,,90,7.23,0,0,false,false,0,0,0,19,18,0,1,0,3.95,0,0
+2030/31,2031-03-09,Serie B,Mantova,Away,W,Mattia Cappelletti,D (R),true,0,,90,7.58,0,0,false,false,0,0,4,63,60,1,5,1,12.24,0,0.18
+2030/31,2031-03-09,Serie B,Mantova,Away,W,Francesco Raffaelli,D (C),true,0,,90,7.11,0,0,false,false,1,1,0,36,33,1,2,5,9.71,0.02,0
+2030/31,2031-03-09,Serie B,Mantova,Away,W,Javier Gil,D (C),true,0,55,55,6.68,0,0,true,false,0,0,0,21,19,0,5,0,5.55,0,0
+2030/31,2031-03-09,Serie B,Mantova,Away,W,Gabriele Gori,D (L),true,0,55,55,6.41,0,0,false,false,0,0,0,27,23,0,1,0,7.74,0,0
+2030/31,2031-03-09,Serie B,Mantova,Away,W,Fernando,DM,true,0,,90,6.9,0,0,false,false,3,1,2,71,63,0,4,0,12.77,0.1,0.03
+2030/31,2031-03-09,Serie B,Mantova,Away,W,Matteo Ortu,AM (C),true,0,82,82,7.59,1,0,false,false,6,3,2,33,30,2,0,2,11.48,0.78,0.13
+2030/31,2031-03-09,Serie B,Mantova,Away,W,Giovanni Di Bari,AM (R),true,0,,90,8.1,0,1,false,false,1,0,4,45,41,3,1,0,13.4,0.19,0.65
+2030/31,2031-03-09,Serie B,Mantova,Away,W,Francesco Cosentino,AM (L),true,0,69,69,6.78,0,0,false,false,1,0,1,41,37,2,2,0,9.47,0.04,0.06
+2030/31,2031-03-09,Serie B,Mantova,Away,W,David Schramm,DM,true,0,,90,7.4,0,0,false,false,2,0,0,61,58,2,5,0,11.99,0.04,0.02
+2030/31,2031-03-09,Serie B,Mantova,Away,W,Rosario Leone,ST (C),true,0,82,82,6.87,0,0,false,false,4,3,2,25,22,1,1,2,10.98,0.29,0.24
+2030/31,2031-03-09,Serie B,Mantova,Away,W,Leonardo Vangioni,D (C),false,55,,35,7,0,0,false,false,0,0,0,17,15,0,3,0,4.14,0,0
+2030/31,2031-03-09,Serie B,Mantova,Away,W,Liberto,D (L),false,55,,35,7.09,0,0,false,false,0,0,2,31,27,0,3,1,4.8,0,0.04
+2030/31,2031-03-09,Serie B,Mantova,Away,W,Tarik Essakkati,AM (L),false,69,,21,6.73,0,0,false,false,2,1,1,17,16,1,0,1,3.63,0.06,0.02
+2030/31,2031-03-09,Serie B,Mantova,Away,W,Andrea Luongo,AM (C),false,82,,8,6.69,0,0,false,false,0,0,1,5,5,0,0,0,1.78,0,0.01
+2030/31,2031-03-09,Serie B,Mantova,Away,W,Marcos Moreno,ST (C),false,82,,8,6.7,0,0,false,false,1,0,0,7,5,0,1,0,1.63,0.02,0
+2030/31,2031-03-16,Serie B,Parma Calcio,Home,L,Leonardo Consiglio,GK,true,0,,90,7.49,0,0,false,false,0,0,0,40,38,0,0,0,4.27,0,0
+2030/31,2031-03-16,Serie B,Parma Calcio,Home,L,Mattia Cappelletti,D (R),true,0,,90,6.66,0,0,false,false,0,0,0,44,38,1,3,6,12.08,0,0
+2030/31,2031-03-16,Serie B,Parma Calcio,Home,L,Francesco Raffaelli,D (C),true,0,,90,6.6,0,0,false,false,0,0,0,60,56,0,1,2,9.23,0,0
+2030/31,2031-03-16,Serie B,Parma Calcio,Home,L,Javier Gil,D (C),true,0,,90,6.68,0,0,false,false,0,0,2,70,65,0,4,3,9.4,0,0.08
+2030/31,2031-03-16,Serie B,Parma Calcio,Home,L,Gabriele Gori,D (L),true,0,79,79,6.66,0,0,false,false,1,0,1,32,28,0,2,1,10.42,0.04,0.22
+2030/31,2031-03-16,Serie B,Parma Calcio,Home,L,Fernando,DM,true,0,,90,6.66,0,0,false,false,1,0,1,54,47,0,0,0,11.92,0.22,0.36
+2030/31,2031-03-16,Serie B,Parma Calcio,Home,L,Matteo Ortu,AM (C),true,0,69,69,6.5,0,0,false,false,1,0,0,22,20,0,2,0,9.99,0.01,0
+2030/31,2031-03-16,Serie B,Parma Calcio,Home,L,Giovanni Di Bari,AM (R),true,0,79,79,6.87,0,1,false,false,1,1,3,37,32,3,1,0,10.96,0,0.29
+2030/31,2031-03-16,Serie B,Parma Calcio,Home,L,Francesco Cosentino,AM (L),true,0,69,69,6.16,0,0,false,false,2,0,1,30,21,0,2,0,9.54,0.18,0
+2030/31,2031-03-16,Serie B,Parma Calcio,Home,L,Kevin Höög Jansson,DM,true,0,83,83,7.31,1,0,false,false,2,2,1,44,38,0,2,1,10.2,0.14,0
+2030/31,2031-03-16,Serie B,Parma Calcio,Home,L,Rosario Leone,ST (C),true,0,,90,7.8,1,1,false,false,2,2,2,31,28,0,1,7,11.74,0.29,0.27
+2030/31,2031-03-16,Serie B,Parma Calcio,Home,L,Tarik Essakkati,AM (L),false,69,,21,6.36,0,0,false,false,0,0,0,9,7,0,0,0,2.73,0,0
+2030/31,2031-03-16,Serie B,Parma Calcio,Home,L,Andrea Luongo,AM (C),false,69,,21,6.32,0,0,false,false,1,0,0,8,8,0,0,0,3.24,0.36,0
+2030/31,2031-03-16,Serie B,Parma Calcio,Home,L,Liberto,D (L),false,79,,11,6.51,0,0,false,false,0,0,0,10,8,0,0,0,2.02,0,0
+2030/31,2031-03-16,Serie B,Parma Calcio,Home,L,Luigi Esposito,AM (R),false,79,,11,6.54,0,0,false,false,0,0,0,6,4,0,1,0,2.15,0,0
+2030/31,2031-03-16,Serie B,Parma Calcio,Home,L,David Schramm,DM,false,83,,7,6.52,0,0,false,false,0,0,0,9,4,0,0,1,1.6,0,0
+2030/31,2031-03-21,Serie B,Empoli FC,Away,D,Leonardo Consiglio,GK,true,0,,90,7.21,0,0,false,false,0,0,0,22,20,0,1,0,4.47,0,0
+2030/31,2031-03-21,Serie B,Empoli FC,Away,D,Mattia Cappelletti,D (R),true,0,,90,7.37,0,0,false,false,1,1,1,38,36,1,5,1,12.24,0,0.01
+2030/31,2031-03-21,Serie B,Empoli FC,Away,D,Francesco Raffaelli,D (C),true,0,,90,7.51,0,0,false,false,0,0,0,77,69,0,7,4,9.38,0,0
+2030/31,2031-03-21,Serie B,Empoli FC,Away,D,Javier Gil,D (C),true,0,,90,7.07,0,0,false,false,0,0,0,68,66,1,0,0,9.47,0,0
+2030/31,2031-03-21,Serie B,Empoli FC,Away,D,Gabriele Gori,D (L),true,0,,90,7.28,0,0,false,false,1,1,4,44,42,0,2,1,12.59,0.01,0.2
+2030/31,2031-03-21,Serie B,Empoli FC,Away,D,Fernando,DM,true,0,,90,6.73,0,0,false,false,1,1,0,80,75,0,3,0,12.37,0.07,0
+2030/31,2031-03-21,Serie B,Empoli FC,Away,D,Andrea Luongo,AM (C),true,0,84,84,6.46,0,0,false,false,0,0,0,31,30,3,1,0,11.99,0,0
+2030/31,2031-03-21,Serie B,Empoli FC,Away,D,Giovanni Di Bari,AM (R),true,0,75,75,6.36,0,0,true,false,2,1,1,33,28,1,2,1,10.22,0.11,0
+2030/31,2031-03-21,Serie B,Empoli FC,Away,D,Francesco Cosentino,AM (L),true,0,88,88,6.65,0,0,false,false,3,1,2,52,45,3,2,0,11.75,0.11,0.12
+2030/31,2031-03-21,Serie B,Empoli FC,Away,D,Kevin Höög Jansson,DM,true,0,84,84,6.79,0,0,false,false,0,0,1,60,54,2,2,0,10.42,0,0.11
+2030/31,2031-03-21,Serie B,Empoli FC,Away,D,Rosario Leone,ST (C),true,0,75,75,6.4,0,0,false,false,2,1,0,21,18,1,0,4,9.82,0.2,0
+2030/31,2031-03-21,Serie B,Empoli FC,Away,D,Marcos Moreno,ST (C),false,75,,15,6.64,0,0,false,false,1,1,1,4,4,0,0,0,2.48,0.07,0.03
+2030/31,2031-03-21,Serie B,Empoli FC,Away,D,Luigi Esposito,AM (R),false,75,,15,6.7,0,0,false,false,1,1,2,4,1,1,0,0,2.98,0.03,0.07
+2030/31,2031-03-21,Serie B,Empoli FC,Away,D,David Schramm,DM,false,84,,6,6.68,0,0,false,false,0,0,0,8,7,0,0,0,1.38,0,0
+2030/31,2031-03-21,Serie B,Empoli FC,Away,D,Matteo Ortu,AM (C),false,84,,6,6.65,0,0,false,false,0,0,0,5,5,0,0,0,1.59,0,0
+2030/31,2031-03-21,Serie B,Empoli FC,Away,D,Tarik Essakkati,AM (L),false,88,,2,6.64,0,0,false,false,0,0,0,5,5,0,0,0,1.04,0,0
+2030/31,2031-04-06,Serie B,Bergamo U23,Home,W,Leonardo Consiglio,GK,true,0,,90,6.72,0,0,false,false,0,0,0,22,19,0,1,0,3.85,0,0
+2030/31,2031-04-06,Serie B,Bergamo U23,Home,W,Mattia Cappelletti,D (R),true,0,,90,6.8,0,0,false,false,1,1,1,59,55,1,1,2,11.82,0.03,0.01
+2030/31,2031-04-06,Serie B,Bergamo U23,Home,W,Francesco Raffaelli,D (C),true,0,,90,7.36,0,0,false,false,0,0,0,51,49,0,8,4,9.12,0,0
+2030/31,2031-04-06,Serie B,Bergamo U23,Home,W,Javier Gil,D (C),true,0,,90,6.72,0,0,false,false,0,0,0,43,40,0,3,2,9.04,0,0
+2030/31,2031-04-06,Serie B,Bergamo U23,Home,W,Gabriele Gori,D (L),true,0,41,41,6.96,0,0,false,false,1,1,2,33,32,2,1,0,5.1,0.1,0.01
+2030/31,2031-04-06,Serie B,Bergamo U23,Home,W,Fernando,DM,true,0,,90,7.7,0,0,false,false,2,1,6,83,81,2,6,0,11.9,0.09,0.29
+2030/31,2031-04-06,Serie B,Bergamo U23,Home,W,Matteo Ortu,AM (C),true,0,55,55,6.06,0,0,false,false,3,2,0,20,17,0,1,2,7.21,0.77,0
+2030/31,2031-04-06,Serie B,Bergamo U23,Home,W,Giovanni Di Bari,AM (R),true,0,,90,7.01,0,1,false,false,2,1,6,52,45,0,0,3,12.7,0.09,0.98
+2030/31,2031-04-06,Serie B,Bergamo U23,Home,W,Francesco Cosentino,AM (L),true,0,81,81,7.98,0,1,false,false,6,1,3,52,48,0,6,0,10.72,0.24,0.69
+2030/31,2031-04-06,Serie B,Bergamo U23,Home,W,Kevin Höög Jansson,DM,true,0,55,55,6.58,0,0,false,false,0,0,2,35,28,0,0,1,6.55,0,0.14
+2030/31,2031-04-06,Serie B,Bergamo U23,Home,W,Rosario Leone,ST (C),true,0,81,81,7.29,1,0,false,false,4,2,0,22,15,1,1,10,9.77,0.8,0
+2030/31,2031-04-06,Serie B,Bergamo U23,Home,W,Dani Sánchez,D (L),false,41,,49,7.6,1,0,true,false,1,1,0,21,19,0,1,0,6.59,0.02,0
+2030/31,2031-04-06,Serie B,Bergamo U23,Home,W,David Schramm,DM,false,55,,35,6.88,0,0,false,false,0,0,0,20,19,1,1,0,4.91,0,0
+2030/31,2031-04-06,Serie B,Bergamo U23,Home,W,Andrea Luongo,AM (C),false,55,,35,6.78,0,0,false,false,2,0,1,13,11,0,0,0,5.51,0.08,0.03
+2030/31,2031-04-06,Serie B,Bergamo U23,Home,W,Tarik Essakkati,AM (L),false,81,,9,7.6,0,1,false,false,0,0,2,1,1,0,0,0,1.5,0,0.44
+2030/31,2031-04-06,Serie B,Bergamo U23,Home,W,Marcos Moreno,ST (C),false,81,,9,7.25,1,0,false,false,1,1,0,2,1,0,0,0,1.52,0.42,0
+2030/31,2031-04-14,Serie B,Zebre U23,Away,W,Leonardo Consiglio,GK,true,0,,90,6.46,0,0,false,false,0,0,0,22,22,0,0,0,4.09,0,0
+2030/31,2031-04-14,Serie B,Zebre U23,Away,W,Mattia Cappelletti,D (R),true,0,90,90,6.85,0,0,false,false,0,0,0,48,43,1,4,2,12.22,0,0
+2030/31,2031-04-14,Serie B,Zebre U23,Away,W,Francesco Raffaelli,D (C),true,0,,90,7.08,0,0,false,false,0,0,0,59,57,0,6,3,9.48,0,0
+2030/31,2031-04-14,Serie B,Zebre U23,Away,W,Javier Gil,D (C),true,0,,90,7.16,1,0,false,false,1,1,0,54,51,1,2,4,9.62,0.85,0
+2030/31,2031-04-14,Serie B,Zebre U23,Away,W,Gabriele Gori,D (L),true,0,76,76,6.62,0,0,false,false,0,0,2,32,30,1,2,0,10.41,0,0.1
+2030/31,2031-04-14,Serie B,Zebre U23,Away,W,Fernando,DM,true,0,,90,7.1,0,0,false,false,3,2,4,138,118,0,2,1,13.04,0.13,0.07
+2030/31,2031-04-14,Serie B,Zebre U23,Away,W,Andrea Luongo,AM (C),true,0,90,90,7.91,0,2,false,false,1,1,2,71,67,0,2,0,12.82,0.57,0.32
+2030/31,2031-04-14,Serie B,Zebre U23,Away,W,Giovanni Di Bari,AM (R),true,0,76,76,6.43,0,0,false,false,1,0,0,23,19,1,1,2,10.96,0.03,0
+2030/31,2031-04-14,Serie B,Zebre U23,Away,W,Francesco Cosentino,AM (L),true,0,,90,7.72,1,0,false,false,5,4,2,32,28,2,3,0,12.73,0.2,0.32
+2030/31,2031-04-14,Serie B,Zebre U23,Away,W,Kevin Höög Jansson,DM,true,0,,90,7.28,0,0,false,false,2,0,2,99,93,0,5,0,12.48,0.04,0.07
+2030/31,2031-04-14,Serie B,Zebre U23,Away,W,Rosario Leone,ST (C),true,0,90,90,7.94,1,0,false,false,2,1,2,51,47,0,1,1,11.61,0.54,0.6
+2030/31,2031-04-14,Serie B,Zebre U23,Away,W,Dani Sánchez,D (L),false,76,,14,6.83,0,0,false,false,0,0,0,8,7,0,2,0,2.35,0,0
+2030/31,2031-04-14,Serie B,Zebre U23,Away,W,Luigi Esposito,AM (R),false,76,,14,6.64,0,0,false,false,1,0,1,10,9,0,0,0,2.57,0.02,0.03
+2030/31,2031-04-14,Serie B,Zebre U23,Away,W,Matteo Ortu,AM (C),false,90,,0,6.78,0,0,false,false,0,0,0,3,3,0,1,0,0.55,0,0
+2030/31,2031-04-14,Serie B,Zebre U23,Away,W,Marcos Moreno,ST (C),false,90,,0,6.65,0,0,false,false,0,0,0,1,1,0,0,0,0.49,0,0
+2030/31,2031-04-14,Serie B,Zebre U23,Away,W,Mody Boune,D (R),false,90,,0,6.68,0,0,false,false,0,0,0,1,1,0,0,0,0.58,0,0
+2030/31,2031-04-21,Serie B,Catanzaro,Home,W,Leonardo Consiglio,GK,true,0,,90,7.17,0,0,false,false,0,0,0,35,32,0,0,0,3.86,0,0
+2030/31,2031-04-21,Serie B,Catanzaro,Home,W,Mattia Cappelletti,D (R),true,0,,90,7.64,0,0,false,false,2,0,2,50,44,0,9,1,11.64,0.04,0.19
+2030/31,2031-04-21,Serie B,Catanzaro,Home,W,Leonardo Vangioni,D (C),true,0,,90,7.25,0,0,false,false,1,0,0,53,43,0,4,3,9.35,0.04,0
+2030/31,2031-04-21,Serie B,Catanzaro,Home,W,Javier Gil,D (C),true,0,,90,7.03,0,0,false,false,0,0,0,63,56,0,2,5,9.27,0,0
+2030/31,2031-04-21,Serie B,Catanzaro,Home,W,Gabriele Gori,D (L),true,0,,90,7.61,0,0,false,false,2,0,3,53,43,2,5,3,12.18,0.02,0.27
+2030/31,2031-04-21,Serie B,Catanzaro,Home,W,Fernando,DM,true,0,,90,7.54,0,0,false,false,2,0,3,79,74,1,5,4,11.61,0.2,0.3
+2030/31,2031-04-21,Serie B,Catanzaro,Home,W,Andrea Luongo,AM (C),true,0,61,61,6.62,0,0,false,false,1,0,1,28,26,0,1,0,8.07,0.16,0.02
+2030/31,2031-04-21,Serie B,Catanzaro,Home,W,Giovanni Di Bari,AM (R),true,0,82,82,7.5,1,0,false,false,3,2,2,45,37,0,2,3,10.96,0.51,0.29
+2030/31,2031-04-21,Serie B,Catanzaro,Home,W,Francesco Cosentino,AM (L),true,0,29,29,6.7,0,0,false,false,2,2,1,10,8,0,0,0,3.78,0.06,0.07
+2030/31,2031-04-21,Serie B,Catanzaro,Home,W,Kevin Höög Jansson,DM,true,0,45,45,6.55,0,0,false,false,1,1,3,24,19,0,0,1,5.59,0.03,0.18
+2030/31,2031-04-21,Serie B,Catanzaro,Home,W,Rosario Leone,ST (C),true,0,61,61,6.57,0,0,false,false,2,0,0,18,14,0,1,5,7.12,0.32,0
+2030/31,2031-04-21,Serie B,Catanzaro,Home,W,Tarik Essakkati,AM (L),false,29,,61,7.61,0,1,false,false,1,0,2,34,30,0,0,0,7.78,0.07,0.51
+2030/31,2031-04-21,Serie B,Catanzaro,Home,W,David Schramm,DM,false,45,,45,7.08,0,0,false,false,1,1,2,29,26,1,1,1,5.84,0.01,0.2
+2030/31,2031-04-21,Serie B,Catanzaro,Home,W,Matteo Ortu,AM (C),false,61,,29,6.44,0,0,false,false,2,2,0,15,12,0,0,0,4.26,0.38,0
+2030/31,2031-04-21,Serie B,Catanzaro,Home,W,Marcos Moreno,ST (C),false,61,,29,6.48,0,0,false,false,1,1,0,12,10,0,0,1,3.86,0.16,0
+2030/31,2031-04-21,Serie B,Catanzaro,Home,W,Luigi Esposito,AM (R),false,82,,8,6.63,0,0,false,false,1,0,0,5,5,0,0,1,1.48,0.09,0
+2030/31,2031-04-27,Serie B,Laguna,Away,W,Leonardo Consiglio,GK,true,0,,90,6.75,0,0,false,false,0,0,0,29,26,0,0,0,3.83,0,0
+2030/31,2031-04-27,Serie B,Laguna,Away,W,Mattia Cappelletti,D (R),true,0,59,59,6.57,0,0,false,false,1,1,0,26,22,0,1,0,7.83,0,0
+2030/31,2031-04-27,Serie B,Laguna,Away,W,Leonardo Vangioni,D (C),true,0,,90,6.88,0,0,false,false,0,0,0,37,34,0,4,0,9.54,0,0
+2030/31,2031-04-27,Serie B,Laguna,Away,W,Javier Gil,D (C),true,0,,90,6.61,0,0,false,false,0,0,0,40,36,1,3,1,9.23,0,0
+2030/31,2031-04-27,Serie B,Laguna,Away,W,Gabriele Gori,D (L),true,0,,90,6.79,0,0,false,false,0,0,0,42,37,2,6,0,11.8,0,0
+2030/31,2031-04-27,Serie B,Laguna,Away,W,Fernando,DM,true,0,,90,6.7,0,0,false,false,2,2,0,43,40,1,3,0,12.21,0.18,0
+2030/31,2031-04-27,Serie B,Laguna,Away,W,Matteo Ortu,AM (C),true,0,82,82,8.2,2,0,false,false,4,3,0,27,19,0,2,1,11.63,1.19,0
+2030/31,2031-04-27,Serie B,Laguna,Away,W,Giovanni Di Bari,AM (R),true,0,82,82,9.4,0,2,true,false,1,1,5,38,34,0,5,5,11.75,0.08,1.45
+2030/31,2031-04-27,Serie B,Laguna,Away,W,Tarik Essakkati,AM (L),true,0,,90,7.21,0,1,false,false,0,0,3,41,33,0,2,1,11.7,0,0.4
+2030/31,2031-04-27,Serie B,Laguna,Away,W,Kevin Höög Jansson,DM,true,0,59,59,6.56,0,0,false,false,0,0,0,23,19,1,0,0,7.8,0,0
+2030/31,2031-04-27,Serie B,Laguna,Away,W,Marcos Moreno,ST (C),true,0,85,85,7.59,1,0,false,false,2,1,2,18,17,0,2,1,11.33,0.87,0.47
+2030/31,2031-04-27,Serie B,Laguna,Away,W,David Schramm,DM,false,59,,31,6.74,0,0,false,false,0,0,0,16,16,0,1,0,4.08,0,0
+2030/31,2031-04-27,Serie B,Laguna,Away,W,Mody Boune,D (R),false,59,,31,6.69,0,0,false,false,0,0,0,10,10,0,1,0,4.08,0,0
+2030/31,2031-04-27,Serie B,Laguna,Away,W,Luigi Esposito,AM (R),false,82,,8,6.53,0,0,false,false,0,0,0,3,2,0,0,0,1.44,0,0
+2030/31,2031-04-27,Serie B,Laguna,Away,W,Davide Mari,AM (C),false,82,,8,6.66,0,0,false,false,0,0,0,2,2,0,0,0,1.04,0,0
+2030/31,2031-04-27,Serie B,Laguna,Away,W,Rosario Leone,ST (C),false,85,,5,6.65,0,0,false,false,0,0,0,2,2,0,0,0,1.17,0,0
+2030/31,2031-05-04,Serie B,SSC Bari,Home,D,Leonardo Consiglio,GK,true,0,,90,7.16,0,0,false,false,0,0,0,32,31,0,1,0,4.3,0,0
+2030/31,2031-05-04,Serie B,SSC Bari,Home,D,Mattia Cappelletti,D (R),true,0,77,77,6.6,0,0,false,false,0,0,0,28,28,1,0,2,9.96,0,0
+2030/31,2031-05-04,Serie B,SSC Bari,Home,D,Francesco Raffaelli,D (C),true,0,,90,6.76,0,0,true,false,0,0,0,62,56,1,4,0,9.18,0,0
+2030/31,2031-05-04,Serie B,SSC Bari,Home,D,Javier Gil,D (C),true,0,,90,6.59,0,0,false,false,0,0,0,64,57,1,1,2,9.21,0,0
+2030/31,2031-05-04,Serie B,SSC Bari,Home,D,Gabriele Gori,D (L),true,0,,90,6.82,0,0,false,false,0,0,2,51,48,1,4,1,12.43,0,0.22
+2030/31,2031-05-04,Serie B,SSC Bari,Home,D,Fernando,DM,true,0,,90,7.09,0,0,false,false,0,0,2,89,77,0,7,0,11.68,0,0.11
+2030/31,2031-05-04,Serie B,SSC Bari,Home,D,Andrea Luongo,AM (C),true,0,73,73,6.53,0,0,false,false,3,2,2,32,30,1,1,0,10.24,0.62,0.08
+2030/31,2031-05-04,Serie B,SSC Bari,Home,D,Giovanni Di Bari,AM (R),true,0,77,77,6.64,0,1,true,false,3,1,4,34,29,2,2,0,10.46,0.12,0.31
+2030/31,2031-05-04,Serie B,SSC Bari,Home,D,Francesco Cosentino,AM (L),true,0,51,51,6.64,0,0,true,false,2,2,1,32,29,1,1,0,6.98,0.06,0.01
+2030/31,2031-05-04,Serie B,SSC Bari,Home,D,Kevin Höög Jansson,DM,true,0,,90,7.03,0,0,false,false,1,0,0,61,55,2,3,0,11.75,0,0.03
+2030/31,2031-05-04,Serie B,SSC Bari,Home,D,Rosario Leone,ST (C),true,0,73,73,7.52,1,0,false,false,3,2,1,21,19,2,0,4,8.94,0.32,0.33
+2030/31,2031-05-04,Serie B,SSC Bari,Home,D,Tarik Essakkati,AM (L),false,51,,39,6.51,0,0,false,false,0,0,0,27,20,1,1,1,5.31,0,0
+2030/31,2031-05-04,Serie B,SSC Bari,Home,D,Marcos Moreno,ST (C),false,73,,17,6.56,0,0,false,false,0,0,0,6,5,0,1,1,2.58,0,0
+2030/31,2031-05-04,Serie B,SSC Bari,Home,D,Matteo Ortu,AM (C),false,73,,17,6.53,0,0,false,false,0,0,0,7,5,0,0,0,3.18,0,0
+2030/31,2031-05-04,Serie B,SSC Bari,Home,D,Leonardo Vangioni,D (R),false,77,,13,6.73,0,0,false,false,1,0,0,8,6,0,1,2,2.33,0.01,0
+2030/31,2031-05-04,Serie B,SSC Bari,Home,D,Luigi Esposito,AM (R),false,77,,13,6.65,0,0,false,false,0,0,0,9,8,0,0,1,2.45,0,0
+2030/31,2031-05-08,Serie B,AC Monza,Away,W,Leonardo Consiglio,GK,true,0,,90,6.64,0,0,false,false,0,0,0,31,30,0,0,0,3.94,0,0
+2030/31,2031-05-08,Serie B,AC Monza,Away,W,Mattia Cappelletti,D (R),true,0,,90,6.96,0,0,false,false,1,0,1,50,43,0,6,2,11.83,0.04,0.06
+2030/31,2031-05-08,Serie B,AC Monza,Away,W,Francesco Raffaelli,D (C),true,0,,90,6.61,0,0,false,false,0,0,0,61,58,0,1,2,9.06,0,0
+2030/31,2031-05-08,Serie B,AC Monza,Away,W,Javier Gil,D (C),true,0,70,70,6.46,0,0,true,false,0,0,0,45,42,0,1,1,6.96,0,0
+2030/31,2031-05-08,Serie B,AC Monza,Away,W,Gabriele Gori,D (L),true,0,,90,7.01,0,0,false,false,1,0,1,61,54,2,7,1,11.93,0.02,0.05
+2030/31,2031-05-08,Serie B,AC Monza,Away,W,Fernando,DM,true,0,60,60,6.77,0,0,false,false,0,0,1,40,37,0,2,0,7.81,0,0.02
+2030/31,2031-05-08,Serie B,AC Monza,Away,W,Andrea Luongo,AM (C),true,0,83,83,7.25,1,0,false,false,1,1,1,45,37,1,1,0,11.1,0.54,0.05
+2030/31,2031-05-08,Serie B,AC Monza,Away,W,Giovanni Di Bari,AM (R),true,0,83,83,8.36,0,2,true,false,4,2,3,47,38,1,2,1,10.96,0.43,0.74
+2030/31,2031-05-08,Serie B,AC Monza,Away,W,Francesco Cosentino,AM (L),true,0,60,60,6.85,0,0,false,false,0,0,1,41,35,1,1,1,7.61,0,0.3
+2030/31,2031-05-08,Serie B,AC Monza,Away,W,Kevin Höög Jansson,DM,true,0,,90,6.82,0,0,false,false,0,0,2,64,56,0,4,0,11.37,0,0.28
+2030/31,2031-05-08,Serie B,AC Monza,Away,W,Rosario Leone,ST (C),true,0,,90,7.68,1,0,false,false,4,3,0,34,28,0,1,5,11.26,0.48,0
+2030/31,2031-05-08,Serie B,AC Monza,Away,W,David Schramm,DM,false,60,,30,7.18,0,0,false,false,0,0,0,20,17,0,4,0,3.95,0,0
+2030/31,2031-05-08,Serie B,AC Monza,Away,W,Tarik Essakkati,AM (L),false,60,,30,6.6,0,0,false,false,0,0,0,13,12,0,1,0,3.89,0,0
+2030/31,2031-05-08,Serie B,AC Monza,Away,W,Davide Mari,D (C),false,70,,20,6.66,0,0,false,false,0,0,0,19,17,0,0,0,2.19,0,0
+2030/31,2031-05-08,Serie B,AC Monza,Away,W,Leonardo Vangioni,AM (C),false,83,,7,6.62,0,0,false,false,0,0,0,6,4,0,0,0,1.08,0,0
+2030/31,2031-05-08,Serie B,AC Monza,Away,W,Luigi Esposito,AM (R),false,83,,7,6.59,0,0,false,false,0,0,0,1,1,0,0,0,1.67,0,0
+2030/31,2031-05-16,Serie B,Padova,Away,D,Leonardo Consiglio,GK,true,0,,90,6.47,0,0,false,false,0,0,0,52,50,0,0,0,4.22,0,0
+2030/31,2031-05-16,Serie B,Padova,Away,D,Leonardo Vangioni,D (R),true,0,,90,6.13,0,0,true,false,1,0,1,55,46,0,1,2,12.06,0,0.01
+2030/31,2031-05-16,Serie B,Padova,Away,D,Francesco Raffaelli,D (C),true,0,,90,7.58,0,0,true,false,0,0,1,89,86,1,10,2,9.61,0,0
+2030/31,2031-05-16,Serie B,Padova,Away,D,Javier Gil,D (C),true,0,,90,7.31,0,0,false,false,0,0,0,84,79,1,8,2,9.67,0,0
+2030/31,2031-05-16,Serie B,Padova,Away,D,Gabriele Gori,D (L),true,0,,90,6.33,0,0,false,false,0,0,0,32,29,1,3,0,12.28,0,0
+2030/31,2031-05-16,Serie B,Padova,Away,D,Fernando,DM,true,0,,90,6.66,0,0,false,false,0,0,0,74,69,0,1,1,12.12,0,0
+2030/31,2031-05-16,Serie B,Padova,Away,D,Matteo Ortu,AM (C),true,0,84,84,7,1,0,false,false,3,2,1,24,16,0,1,2,11.69,0.38,0.08
+2030/31,2031-05-16,Serie B,Padova,Away,D,Luigi Esposito,AM (R),true,0,84,84,6.41,0,0,false,false,0,0,2,40,36,1,1,0,11.04,0,0.01
+2030/31,2031-05-16,Serie B,Padova,Away,D,Francesco Cosentino,AM (L),true,0,76,76,6.2,0,0,true,false,2,0,1,25,20,2,1,1,9.74,0.07,0.11
+2030/31,2031-05-16,Serie B,Padova,Away,D,Kevin Höög Jansson,DM,true,0,76,76,6.37,0,0,false,false,0,0,0,45,38,1,1,2,9.12,0,0
+2030/31,2031-05-16,Serie B,Padova,Away,D,Marcos Moreno,ST (C),true,0,76,76,7.07,0,1,false,false,2,1,2,18,15,1,0,1,9.09,0.16,0.33
+2030/31,2031-05-16,Serie B,Padova,Away,D,Rosario Leone,ST (C),false,76,,14,6.64,0,0,false,false,0,0,0,9,7,0,0,3,2.39,0,0
+2030/31,2031-05-16,Serie B,Padova,Away,D,Tarik Essakkati,AM (L),false,76,,14,6.7,0,0,false,false,0,0,0,18,13,0,2,1,2.51,0,0
+2030/31,2031-05-16,Serie B,Padova,Away,D,David Schramm,DM,false,76,,14,6.75,0,0,false,false,0,0,0,15,13,0,1,1,2.47,0,0
+2030/31,2031-05-16,Serie B,Padova,Away,D,Alessandro Pietrelli,AM (R),false,84,,6,6.65,0,0,false,false,1,0,0,5,5,0,0,0,1.54,0.01,0
+2030/31,2031-05-16,Serie B,Padova,Away,D,Andrea Luongo,AM (C),false,84,,6,6.64,0,0,false,false,0,0,0,7,6,0,0,0,1.65,0,0
+2030/31,2031-05-20,Serie B play-offs,Palermo,Home,W,Leonardo Consiglio,GK,true,0,,120,6.94,0,0,false,false,0,0,0,53,45,0,0,0,5.16,0,0
+2030/31,2031-05-20,Serie B play-offs,Palermo,Home,W,Mattia Cappelletti,D (R),true,0,,120,7,0,0,false,false,0,0,0,42,37,2,4,1,14.94,0,0
+2030/31,2031-05-20,Serie B play-offs,Palermo,Home,W,Leonardo Vangioni,D (C),true,0,74,74,6.61,0,0,false,false,0,0,0,38,35,1,1,1,7.45,0,0
+2030/31,2031-05-20,Serie B play-offs,Palermo,Home,W,Javier Gil,D (C),true,0,,120,6.96,0,0,false,false,0,0,0,72,69,0,6,2,12.27,0,0
+2030/31,2031-05-20,Serie B play-offs,Palermo,Home,W,Gabriele Gori,D (L),true,0,,120,8.09,0,1,false,false,2,0,5,53,48,1,13,0,15.58,0.08,0.2
+2030/31,2031-05-20,Serie B play-offs,Palermo,Home,W,Fernando,DM,true,0,,120,6.77,0,0,false,false,0,0,0,61,53,0,6,0,14.8,0,0
+2030/31,2031-05-20,Serie B play-offs,Palermo,Home,W,Matteo Ortu,AM (C),true,0,74,74,7.55,1,0,false,false,2,2,2,23,20,0,2,1,9.79,0.31,0.2
+2030/31,2031-05-20,Serie B play-offs,Palermo,Home,W,Giovanni Di Bari,AM (R),true,0,93,93,7.25,0,1,false,false,1,1,3,34,29,1,0,4,12.45,0.15,0.58
+2030/31,2031-05-20,Serie B play-offs,Palermo,Home,W,Tarik Essakkati,AM (L),true,0,93,93,6.3,0,0,false,false,2,1,2,35,30,0,0,1,12.46,0.11,0.03
+2030/31,2031-05-20,Serie B play-offs,Palermo,Home,W,Kevin Höög Jansson,DM,true,0,93,93,7.03,0,0,false,false,1,1,1,42,34,4,4,3,11.69,0.03,0.26
+2030/31,2031-05-20,Serie B play-offs,Palermo,Home,W,Rosario Leone,ST (C),true,0,74,74,6.53,0,0,false,false,2,0,1,23,18,1,0,4,8.96,0.28,0.06
+2030/31,2031-05-20,Serie B play-offs,Palermo,Home,W,Andrea Luongo,ST (C),false,74,,46,7.58,1,0,false,false,4,3,0,17,14,0,3,0,6.71,0.43,0
+2030/31,2031-05-20,Serie B play-offs,Palermo,Home,W,Davide Mari,D (C),false,74,,46,6.6,0,0,false,false,1,0,1,34,29,0,0,0,5.04,0.08,0
+2030/31,2031-05-20,Serie B play-offs,Palermo,Home,W,David Schramm,DM,false,93,,27,6.87,0,0,false,false,1,1,0,16,15,0,1,1,3.34,0.01,0
+2030/31,2031-05-20,Serie B play-offs,Palermo,Home,W,Alessandro Pietrelli,AM (R),false,93,,27,6.54,0,0,false,false,0,0,0,5,5,0,0,1,3.41,0,0.01
+2030/31,2031-05-20,Serie B play-offs,Palermo,Home,W,Luigi Esposito,AM (C),false,93,,27,6.72,0,0,false,false,2,1,2,17,15,1,0,0,3.46,0.06,0.1
+2030/31,2031-05-20,Serie B play-offs,Palermo,Home,W,Marcos Moreno,,false,,,,6.46,0,0,false,false,0,0,0,3,2,0,0,0,3.49,0,0
+2030/31,2031-05-24,Serie B play-offs,Cremonese,Home,W,Leonardo Consiglio,GK,true,0,,90,7.51,0,0,false,false,0,0,0,15,15,0,0,0,3.92,0,0
+2030/31,2031-05-24,Serie B play-offs,Cremonese,Home,W,Mattia Cappelletti,D (R),true,0,,90,7.39,0,0,false,false,0,0,1,49,45,3,2,3,11.89,0,0.07
+2030/31,2031-05-24,Serie B play-offs,Cremonese,Home,W,Francesco Raffaelli,D (C),true,0,,90,7.11,0,0,false,false,1,0,0,39,38,2,0,1,9.01,0.03,0
+2030/31,2031-05-24,Serie B play-offs,Cremonese,Home,W,Javier Gil,D (C),true,0,,90,7.42,0,0,false,false,0,0,1,50,49,1,4,1,9.05,0,0.13
+2030/31,2031-05-24,Serie B play-offs,Cremonese,Home,W,Gabriele Gori,D (L),true,0,,90,7.07,0,0,false,false,0,0,1,44,34,3,5,2,12.34,0,0.12
+2030/31,2031-05-24,Serie B play-offs,Cremonese,Home,W,Fernando,DM,true,0,64,64,6.83,0,0,false,false,1,1,1,59,55,2,1,0,8.68,0.07,0
+2030/31,2031-05-24,Serie B play-offs,Cremonese,Home,W,Andrea Luongo,AM (C),true,0,60,60,6.38,0,0,false,false,3,1,1,39,33,0,1,0,8.86,0.85,0.04
+2030/31,2031-05-24,Serie B play-offs,Cremonese,Home,W,Giovanni Di Bari,AM (R),true,0,60,60,8.11,0,1,false,false,3,2,2,46,39,2,1,1,8.78,0.09,0.88
+2030/31,2031-05-24,Serie B play-offs,Cremonese,Home,W,Francesco Cosentino,AM (L),true,0,83,83,7.28,0,0,false,false,1,1,3,41,36,1,2,0,11.87,0.12,0.48
+2030/31,2031-05-24,Serie B play-offs,Cremonese,Home,W,Kevin Höög Jansson,DM,true,0,83,83,6.92,0,0,false,false,3,1,1,66,58,1,4,0,10.7,0.46,0.03
+2030/31,2031-05-24,Serie B play-offs,Cremonese,Home,W,Rosario Leone,ST (C),true,0,,90,8.02,1,0,false,false,4,1,2,33,30,1,2,5,12.28,0.83,0.21
+2030/31,2031-05-24,Serie B play-offs,Cremonese,Home,W,Matteo Ortu,AM (C),false,60,,30,6.45,0,0,false,false,2,1,0,10,7,0,0,0,4.56,0.05,0
+2030/31,2031-05-24,Serie B play-offs,Cremonese,Home,W,Luigi Esposito,AM (R),false,60,,30,6.98,0,0,false,false,0,0,4,6,6,0,0,0,4.53,0,0.52
+2030/31,2031-05-24,Serie B play-offs,Cremonese,Home,W,David Schramm,DM,false,64,,26,6.96,0,0,false,false,1,0,0,15,15,0,2,2,3.54,0.01,0
+2030/31,2031-05-24,Serie B play-offs,Cremonese,Home,W,Antonio De Cristofaro,DM,false,83,,7,6.66,0,0,false,false,0,0,0,3,3,0,0,0,1.22,0,0
+2030/31,2031-05-24,Serie B play-offs,Cremonese,Home,W,Tarik Essakkati,AM (L),false,83,,7,6.72,0,0,false,false,0,0,1,4,4,0,0,0,1.31,0,0.02
+2030/31,2031-05-28,Serie B play-offs,Cremonese,Away,W,Leonardo Consiglio,GK,true,0,,90,7.58,0,0,false,false,0,0,0,27,27,0,0,0,3.94,0,0
+2030/31,2031-05-28,Serie B play-offs,Cremonese,Away,W,Mattia Cappelletti,D (R),true,0,,90,6.94,0,0,false,false,0,0,1,47,42,2,4,1,11.58,0,0.04
+2030/31,2031-05-28,Serie B play-offs,Cremonese,Away,W,Francesco Raffaelli,D (C),true,0,,90,7.13,0,1,true,false,0,0,1,64,62,0,2,1,9.1,0,0.06
+2030/31,2031-05-28,Serie B play-offs,Cremonese,Away,W,Javier Gil,D (C),true,0,,90,6.5,0,0,false,false,0,0,0,55,51,0,0,1,9.22,0,0
+2030/31,2031-05-28,Serie B play-offs,Cremonese,Away,W,Gabriele Gori,D (L),true,0,,90,6.79,0,0,false,false,1,0,1,28,25,4,3,0,11.97,0.06,0.12
+2030/31,2031-05-28,Serie B play-offs,Cremonese,Away,W,Fernando,DM,true,0,67,67,6.63,0,0,false,false,1,0,0,42,39,1,1,0,8.63,0.03,0
+2030/31,2031-05-28,Serie B play-offs,Cremonese,Away,W,Matteo Ortu,AM (C),true,0,,90,7.14,1,0,false,false,2,2,1,30,27,1,0,0,13.16,0.52,0
+2030/31,2031-05-28,Serie B play-offs,Cremonese,Away,W,Giovanni Di Bari,AM (R),true,0,67,67,7.3,0,1,false,false,1,1,1,41,34,2,3,1,8.97,0.08,0.32
+2030/31,2031-05-28,Serie B play-offs,Cremonese,Away,W,Francesco Cosentino,AM (L),true,0,67,67,6.58,0,0,false,false,0,0,3,12,9,0,0,0,8.88,0,0.18
+2030/31,2031-05-28,Serie B play-offs,Cremonese,Away,W,Kevin Höög Jansson,DM,true,0,87,87,6.68,0,0,false,false,0,0,0,39,33,0,4,1,10.8,0,0
+2030/31,2031-05-28,Serie B play-offs,Cremonese,Away,W,Rosario Leone,ST (C),true,0,87,87,7.31,1,0,true,false,4,3,1,20,15,1,0,6,11.08,0.21,0.02
+2030/31,2031-05-28,Serie B play-offs,Cremonese,Away,W,Tarik Essakkati,AM (L),false,67,,23,6.61,0,0,false,false,1,0,0,6,6,1,0,0,3.58,0.02,0
+2030/31,2031-05-28,Serie B play-offs,Cremonese,Away,W,David Schramm,DM,false,67,,23,6.68,0,0,true,false,0,0,0,21,18,1,1,0,3.51,0,0
+2030/31,2031-05-28,Serie B play-offs,Cremonese,Away,W,Luigi Esposito,AM (R),false,67,,23,7.11,0,0,false,false,1,0,2,14,9,0,0,0,3.76,0.04,0.22
+2030/31,2031-05-28,Serie B play-offs,Cremonese,Away,W,Andrea Luongo,ST (C),false,87,,3,6.67,0,0,false,false,1,1,0,1,1,0,0,0,0.85,0.09,0
+2030/31,2031-05-28,Serie B play-offs,Cremonese,Away,W,Antonio De Cristofaro,DM,false,87,,3,6.78,0,0,false,false,0,0,1,3,3,0,0,0,0.76,0,0.09
+2030/31,2031-06-02,Serie B play-offs,Padova,Home,W,Leonardo Consiglio,GK,true,0,,90,6.24,0,0,false,false,0,0,0,31,29,0,0,0,4.02,0,0
+2030/31,2031-06-02,Serie B play-offs,Padova,Home,W,Mattia Cappelletti,D (R),true,0,,90,6.76,0,0,false,false,0,0,2,64,53,0,3,1,12.24,0,0.06
+2030/31,2031-06-02,Serie B play-offs,Padova,Home,W,Francesco Raffaelli,D (C),true,0,,90,7.06,0,0,true,false,0,0,0,67,63,0,4,6,9.61,0,0
+2030/31,2031-06-02,Serie B play-offs,Padova,Home,W,Javier Gil,D (C),true,0,,90,6.9,0,0,false,false,0,0,0,66,63,2,3,0,9.68,0,0
+2030/31,2031-06-02,Serie B play-offs,Padova,Home,W,Gabriele Gori,D (L),true,0,,90,6.54,0,0,false,false,1,0,3,40,35,0,3,1,12.34,0.04,0.08
+2030/31,2031-06-02,Serie B play-offs,Padova,Home,W,Fernando,DM,true,0,81,81,6.69,0,0,false,false,2,1,1,51,44,1,2,0,10.72,0.05,0.02
+2030/31,2031-06-02,Serie B play-offs,Padova,Home,W,Matteo Ortu,AM (C),true,0,63,63,6.47,0,0,false,false,0,0,0,21,15,0,2,3,8.71,0,0
+2030/31,2031-06-02,Serie B play-offs,Padova,Home,W,Giovanni Di Bari,AM (R),true,0,63,63,7.63,0,1,false,false,3,1,5,32,30,0,2,1,8.75,0.21,0.56
+2030/31,2031-06-02,Serie B play-offs,Padova,Home,W,Francesco Cosentino,AM (L),true,0,,90,7.58,1,0,false,false,4,1,3,40,34,1,1,3,12.76,0.35,0.32
+2030/31,2031-06-02,Serie B play-offs,Padova,Home,W,Kevin Höög Jansson,DM,true,0,63,63,6.54,0,0,false,false,1,0,0,23,20,0,0,1,7.88,0.01,0
+2030/31,2031-06-02,Serie B play-offs,Padova,Home,W,Rosario Leone,ST (C),true,0,81,81,7.17,1,0,false,false,3,3,0,19,15,0,1,2,9.72,0.63,0
+2030/31,2031-06-02,Serie B play-offs,Padova,Home,W,Andrea Luongo,AM (C),false,63,,27,6.57,0,0,false,false,2,1,2,16,12,1,3,0,4.49,0.87,0.2
+2030/31,2031-06-02,Serie B play-offs,Padova,Home,W,David Schramm,DM,false,63,,27,6.58,0,0,false,false,0,0,0,14,13,0,1,0,4.1,0,0
+2030/31,2031-06-02,Serie B play-offs,Padova,Home,W,Luigi Esposito,AM (R),false,63,,27,7.32,0,0,false,false,0,0,1,15,10,0,0,0,3.98,0,0.87
+2030/31,2031-06-02,Serie B play-offs,Padova,Home,W,Alessandro Pietrelli,ST (C),false,81,,9,6.65,0,0,false,false,0,0,0,12,12,0,0,1,1.96,0,0
+2030/31,2031-06-02,Serie B play-offs,Padova,Home,W,Antonio De Cristofaro,DM,false,81,,9,6.65,0,0,false,false,1,0,0,10,10,0,0,0,1.9,0.17,0
+2030/31,2031-06-07,Serie B play-offs,Padova,Away,W,Leonardo Consiglio,GK,true,0,,90,7.85,0,0,false,false,0,0,0,32,26,0,0,0,3.98,0,0
+2030/31,2031-06-07,Serie B play-offs,Padova,Away,W,Mattia Cappelletti,D (R),true,0,,90,7.57,0,0,false,false,0,0,0,52,46,2,7,2,11.87,0,0
+2030/31,2031-06-07,Serie B play-offs,Padova,Away,W,Leonardo Vangioni,D (C),true,0,,90,7.29,0,0,false,false,0,0,0,57,50,0,2,4,9.24,0,0
+2030/31,2031-06-07,Serie B play-offs,Padova,Away,W,Javier Gil,D (C),true,0,,90,6.94,0,0,false,false,0,0,0,60,50,0,4,2,9.28,0,0
+2030/31,2031-06-07,Serie B play-offs,Padova,Away,W,Gabriele Gori,D (L),true,0,,90,6.96,0,0,false,false,0,0,1,47,45,1,2,0,12.28,0,0
+2030/31,2031-06-07,Serie B play-offs,Padova,Away,W,Fernando,DM,true,0,66,66,6.64,0,0,true,false,0,0,0,47,42,0,1,1,9.25,0,0.14
+2030/31,2031-06-07,Serie B play-offs,Padova,Away,W,Matteo Ortu,AM (C),true,0,53,53,6.56,0,0,false,false,3,2,0,25,23,0,1,1,7.88,0.26,0
+2030/31,2031-06-07,Serie B play-offs,Padova,Away,W,Giovanni Di Bari,AM (R),true,0,74,74,7.22,0,1,false,false,1,1,4,44,39,0,3,2,10.84,0.15,0.21
+2030/31,2031-06-07,Serie B play-offs,Padova,Away,W,Francesco Cosentino,AM (L),true,0,74,74,7.17,0,0,false,false,3,2,2,34,31,1,1,1,10.34,0.19,0.31
+2030/31,2031-06-07,Serie B play-offs,Padova,Away,W,Kevin Höög Jansson,DM,true,0,,90,7.17,0,0,false,false,0,0,1,53,51,1,2,1,12.05,0,0
+2030/31,2031-06-07,Serie B play-offs,Padova,Away,W,Rosario Leone,ST (C),true,0,66,66,7.14,1,0,false,false,1,1,1,23,20,0,0,5,8.86,0.11,0.03
+2030/31,2031-06-07,Serie B play-offs,Padova,Away,W,David Schramm,AM (C),false,53,,37,6.9,0,0,false,false,0,0,0,27,26,0,2,1,4.6,0,0
+2030/31,2031-06-07,Serie B play-offs,Padova,Away,W,Marcos Moreno,ST (C),false,66,,24,6.58,0,0,false,false,0,0,0,16,13,1,1,1,3.2,0,0
+2030/31,2031-06-07,Serie B play-offs,Padova,Away,W,Antonio De Cristofaro,DM,false,66,,24,6.63,0,0,false,false,0,0,0,20,17,0,0,0,3,0,0
+2030/31,2031-06-07,Serie B play-offs,Padova,Away,W,Luigi Esposito,AM (R),false,74,,16,6.76,0,0,false,false,0,0,0,13,12,0,1,0,2.29,0,0
+2030/31,2031-06-07,Serie B play-offs,Padova,Away,W,Tarik Essakkati,AM (L),false,74,,16,6.59,0,0,false,false,0,0,0,3,2,0,0,1,2.24,0,0
+2031/32,2031-08-16,Italian Cup,SSC Bari,Home,L,Leonardo Consiglio,GK,true,0,,90,6.41,0,0,false,false,0,0,0,26,20,0,0,0,3.76,0,0
+2031/32,2031-08-16,Italian Cup,SSC Bari,Home,L,Mattia Cappelletti,D (R),true,0,85,85,6.24,0,0,false,false,0,0,1,39,31,1,4,2,11.19,0,0.04
+2031/32,2031-08-16,Italian Cup,SSC Bari,Home,L,Kale Zavalić,D (C),true,0,,90,6.6,0,0,false,false,2,0,1,49,38,0,2,4,9.51,0.23,0.14
+2031/32,2031-08-16,Italian Cup,SSC Bari,Home,L,Javier Gil,D (C),true,0,,90,6.6,0,0,false,false,0,0,0,57,53,0,3,6,9.34,0,0
+2031/32,2031-08-16,Italian Cup,SSC Bari,Home,L,Liberto,D (L),true,0,,90,6.32,0,0,true,false,1,0,1,45,38,0,2,0,11.68,0.07,0.32
+2031/32,2031-08-16,Italian Cup,SSC Bari,Home,L,Fernando,DM,true,0,,90,6.41,0,0,false,false,0,0,0,56,51,1,3,0,11.75,0,0
+2031/32,2031-08-16,Italian Cup,SSC Bari,Home,L,Dani Fernández,AM (C),true,0,58,58,6.36,0,0,false,false,0,0,0,26,22,1,2,3,7.9,0,0
+2031/32,2031-08-16,Italian Cup,SSC Bari,Home,L,Luigi Esposito,AM (R),true,0,58,58,6.46,0,0,false,false,2,2,1,24,16,0,0,0,8.07,0.19,0.08
+2031/32,2031-08-16,Italian Cup,SSC Bari,Home,L,Francesco Cosentino,AM (L),true,0,,90,7.06,0,1,false,false,2,2,3,40,34,0,0,1,12.76,0.03,0.49
+2031/32,2031-08-16,Italian Cup,SSC Bari,Home,L,Vitor Carvalho,DM,true,0,75,75,6.34,0,0,false,false,0,0,1,25,23,1,1,1,9.38,0,0.02
+2031/32,2031-08-16,Italian Cup,SSC Bari,Home,L,Angelo Gobbo,ST (C),true,0,75,75,6.63,1,0,false,false,1,1,0,14,11,0,1,1,8.9,0.27,0
+2031/32,2031-08-16,Italian Cup,SSC Bari,Home,L,Alessandro Pietrelli,AM (C),false,58,,32,6.63,0,0,false,false,0,0,1,19,18,1,1,0,4.45,0,0.02
+2031/32,2031-08-16,Italian Cup,SSC Bari,Home,L,Iker Doblas,AM (R),false,58,,32,6.65,0,0,false,false,1,0,1,18,16,0,2,0,4.61,0.02,0.01
+2031/32,2031-08-16,Italian Cup,SSC Bari,Home,L,Kevin Höög Jansson,DM,false,75,,15,6.73,0,0,false,false,0,0,0,8,8,1,1,0,2.14,0,0
+2031/32,2031-08-16,Italian Cup,SSC Bari,Home,L,Marcos Moreno,ST (C),false,75,,15,6.43,0,0,false,false,1,0,0,1,1,0,0,1,2.17,0.32,0
+2031/32,2031-08-16,Italian Cup,SSC Bari,Home,L,Mody Boune,D (R),false,85,,5,6.63,0,0,false,false,0,0,0,8,7,0,1,0,1.11,0,0
+2031/32,2031-08-23,Serie A,Bologna,Away,W,Leonardo Consiglio,GK,true,0,,90,7.49,0,0,false,false,0,0,0,27,21,0,0,0,3.82,0,0
+2031/32,2031-08-23,Serie A,Bologna,Away,W,Mattia Cappelletti,D (R),true,0,,90,6.61,0,0,false,false,1,1,1,25,21,1,1,0,11.74,0.07,0.09
+2031/32,2031-08-23,Serie A,Bologna,Away,W,Kale Zavalić,D (C),true,0,,90,7.19,0,0,false,false,0,0,0,35,26,2,4,4,9.55,0,0
+2031/32,2031-08-23,Serie A,Bologna,Away,W,Javier Gil,D (C),true,0,78,78,6.66,0,0,false,false,0,0,1,25,25,0,1,1,7.9,0,0
+2031/32,2031-08-23,Serie A,Bologna,Away,W,Liberto,D (L),true,0,,90,7.64,0,1,false,false,0,0,3,34,27,1,2,2,11.22,0,0.58
+2031/32,2031-08-23,Serie A,Bologna,Away,W,Fernando,DM,true,0,,90,6.92,0,0,false,false,0,0,0,51,46,0,6,0,11.69,0,0
+2031/32,2031-08-23,Serie A,Bologna,Away,W,Dani Fernández,AM (C),true,0,52,52,7.15,0,1,false,false,2,1,1,12,10,0,2,0,6.91,0.04,0.21
+2031/32,2031-08-23,Serie A,Bologna,Away,W,Luigi Esposito,AM (R),true,0,,90,7.71,0,1,false,false,3,1,2,23,19,2,1,0,12.58,0.15,0.53
+2031/32,2031-08-23,Serie A,Bologna,Away,W,Francesco Cosentino,AM (L),true,0,65,65,6.6,0,1,true,false,0,0,1,22,15,1,2,0,9.23,0,0.07
+2031/32,2031-08-23,Serie A,Bologna,Away,W,Vitor Carvalho,DM,true,0,65,65,6.47,0,0,false,false,0,0,0,22,18,0,0,0,8.09,0,0
+2031/32,2031-08-23,Serie A,Bologna,Away,W,Angelo Gobbo,ST (C),true,0,78,78,7.84,2,0,true,false,2,2,0,6,4,0,0,1,10.38,0.74,0
+2031/32,2031-08-23,Serie A,Bologna,Away,W,Alessandro Pietrelli,AM (C),false,52,,38,7.11,1,0,false,false,1,1,1,19,12,0,1,0,5.3,0.07,0.04
+2031/32,2031-08-23,Serie A,Bologna,Away,W,Kevin Höög Jansson,DM,false,65,,25,6.51,0,0,false,false,0,0,0,12,10,0,0,0,3.55,0,0
+2031/32,2031-08-23,Serie A,Bologna,Away,W,Iker Doblas,AM (L),false,65,,25,6.44,0,0,false,false,0,0,0,6,5,0,0,0,4.06,0,0
+2031/32,2031-08-23,Serie A,Bologna,Away,W,Marcos Moreno,ST (C),false,78,,12,7.34,1,0,false,false,1,1,0,1,1,0,0,1,2.1,0.46,0
+2031/32,2031-08-23,Serie A,Bologna,Away,W,Sohaib Naïr,D (C),false,78,,12,6.89,0,0,false,false,0,0,0,5,5,0,2,0,1.56,0,0
+2031/32,2031-08-30,Serie A,Parma Calcio,Home,L,Leonardo Consiglio,GK,true,0,,90,6.48,0,0,false,false,0,0,0,32,22,0,0,0,4.02,0,0
+2031/32,2031-08-30,Serie A,Parma Calcio,Home,L,Mattia Cappelletti,D (R),true,0,74,74,6.3,0,0,false,false,0,0,0,23,17,1,4,0,9.49,0,0
+2031/32,2031-08-30,Serie A,Parma Calcio,Home,L,Kale Zavalić,D (C),true,0,,90,6.41,0,0,false,false,1,0,0,48,43,0,1,2,9.18,0.05,0
+2031/32,2031-08-30,Serie A,Parma Calcio,Home,L,Javier Gil,D (C),true,0,74,74,6.34,0,0,false,false,0,0,0,43,39,0,0,0,7.33,0,0
+2031/32,2031-08-30,Serie A,Parma Calcio,Home,L,Liberto,D (L),true,0,,90,6.93,0,0,false,false,0,0,0,38,34,0,9,1,11.57,0,0
+2031/32,2031-08-30,Serie A,Parma Calcio,Home,L,Fernando,DM,true,0,,90,7,0,0,false,false,0,0,4,54,47,0,4,2,12.13,0,0.3
+2031/32,2031-08-30,Serie A,Parma Calcio,Home,L,Alessandro Pietrelli,AM (C),true,0,89,89,6.38,0,0,false,false,1,0,1,45,37,0,3,1,12.49,0.16,0.21
+2031/32,2031-08-30,Serie A,Parma Calcio,Home,L,Luigi Esposito,AM (R),true,0,74,74,6.13,0,0,false,false,3,1,1,16,11,1,1,1,10.27,0.34,0.05
+2031/32,2031-08-30,Serie A,Parma Calcio,Home,L,Francesco Cosentino,AM (L),true,0,,90,7.17,0,0,false,false,1,1,1,38,34,1,3,0,13.6,0.02,0.71
+2031/32,2031-08-30,Serie A,Parma Calcio,Home,L,Vitor Carvalho,DM,true,0,,90,6.92,0,0,false,false,0,0,0,38,37,1,5,0,11.64,0,0
+2031/32,2031-08-30,Serie A,Parma Calcio,Home,L,Angelo Gobbo,ST (C),true,0,89,89,5.65,0,0,true,false,2,0,1,21,16,0,3,3,11.34,0.92,0.06
+2031/32,2031-08-30,Serie A,Parma Calcio,Home,L,Mody Boune,D (R),false,74,,16,6.71,0,0,false,false,1,0,0,12,12,0,0,0,2.7,0.03,0
+2031/32,2031-08-30,Serie A,Parma Calcio,Home,L,Sohaib Naïr,D (C),false,74,,16,6.76,0,0,false,false,0,0,0,4,4,0,1,0,2.01,0,0
+2031/32,2031-08-30,Serie A,Parma Calcio,Home,L,Iker Doblas,AM (R),false,74,,16,6.59,0,0,false,false,0,0,1,9,7,0,0,0,2.82,0,0.03
+2031/32,2031-08-30,Serie A,Parma Calcio,Home,L,Maikol Gianferrari,AM (C),false,89,,1,6.69,0,0,false,false,0,0,0,1,1,0,0,1,0.53,0,0
+2031/32,2031-08-30,Serie A,Parma Calcio,Home,L,Marcos Moreno,ST (C),false,89,,1,6.66,0,0,false,false,0,0,0,0,0,0,0,0,0.59,0,0
+2031/32,2031-09-03,Serie A,Torino,Away,L,Leonardo Consiglio,GK,true,0,,90,6.76,0,0,false,false,0,0,0,24,21,0,0,0,4.2,0,0
+2031/32,2031-09-03,Serie A,Torino,Away,L,Mattia Cappelletti,D (R),true,0,65,65,6.62,0,0,false,false,0,0,1,26,20,3,3,1,8.27,0,0.01
+2031/32,2031-09-03,Serie A,Torino,Away,L,Kale Zavalić,D (C),true,0,65,65,6.31,0,0,false,false,1,0,0,22,17,0,1,2,6.36,0.06,0
+2031/32,2031-09-03,Serie A,Torino,Away,L,Javier Gil,D (C),true,0,,90,6.44,0,0,false,false,1,0,0,21,20,0,2,3,9.23,0.18,0
+2031/32,2031-09-03,Serie A,Torino,Away,L,Liberto,D (L),true,0,,90,6.82,0,0,false,false,1,0,0,29,28,2,5,2,11.79,0.01,0
+2031/32,2031-09-03,Serie A,Torino,Away,L,Fernando,DM,true,0,,90,6.31,0,0,false,false,0,0,0,39,33,1,2,1,11.89,0,0
+2031/32,2031-09-03,Serie A,Torino,Away,L,Alessandro Pietrelli,AM (C),true,0,,90,7.03,0,1,false,false,2,1,2,41,37,4,4,1,12.27,0.36,0.23
+2031/32,2031-09-03,Serie A,Torino,Away,L,Giovanni Di Bari,AM (R),true,0,60,60,6.11,0,0,false,false,1,0,0,18,15,0,0,0,8.63,0.01,0
+2031/32,2031-09-03,Serie A,Torino,Away,L,Francesco Cosentino,AM (L),true,0,,90,7.47,0,1,false,false,3,2,3,40,33,0,3,0,14.17,0.13,0.58
+2031/32,2031-09-03,Serie A,Torino,Away,L,Vitor Carvalho,DM,true,0,65,65,6.37,0,0,false,false,0,0,1,23,19,1,1,0,8.05,0,0.05
+2031/32,2031-09-03,Serie A,Torino,Away,L,Angelo Gobbo,ST (C),true,0,60,60,6.29,0,0,false,false,0,0,1,14,9,0,1,0,7.93,0,0.09
+2031/32,2031-09-03,Serie A,Torino,Away,L,Luigi Esposito,AM (R),false,60,,30,6.9,0,0,false,false,1,1,3,10,10,0,1,0,4.87,0,0.21
+2031/32,2031-09-03,Serie A,Torino,Away,L,Marcos Moreno,ST (C),false,60,,30,8.16,2,0,false,false,2,2,0,8,5,2,0,0,4.62,0.73,0
+2031/32,2031-09-03,Serie A,Torino,Away,L,Kevin Höög Jansson,DM,false,65,,25,6.91,0,0,false,false,2,1,0,13,10,1,1,1,3.71,0.03,0
+2031/32,2031-09-03,Serie A,Torino,Away,L,Sohaib Naïr,D (C),false,65,,25,6.93,0,0,false,false,0,0,0,6,3,1,2,1,2.85,0,0
+2031/32,2031-09-03,Serie A,Torino,Away,L,Mody Boune,D (R),false,65,,25,7.14,0,0,false,false,0,0,2,10,8,0,2,0,3.97,0,0.33
+2031/32,2031-09-08,Serie A,Sassuolo,Home,W,Leonardo Consiglio,GK,true,0,,90,6.49,0,0,false,false,0,0,0,23,16,0,1,0,3.89,0,0
+2031/32,2031-09-08,Serie A,Sassuolo,Home,W,Mattia Cappelletti,D (R),true,0,,90,7.31,0,0,false,false,2,2,2,37,32,2,3,2,11.37,0.02,0.36
+2031/32,2031-09-08,Serie A,Sassuolo,Home,W,Kale Zavalić,D (C),true,0,,90,7.42,1,0,false,false,3,1,0,33,31,0,0,4,9.19,0.37,0
+2031/32,2031-09-08,Serie A,Sassuolo,Home,W,Javier Gil,D (C),true,0,59,59,6.61,0,0,false,false,0,0,0,27,25,0,1,0,5.95,0,0
+2031/32,2031-09-08,Serie A,Sassuolo,Home,W,Liberto,D (L),true,0,,90,6.87,0,0,false,false,1,1,1,48,44,1,2,0,11.1,0.08,0.06
+2031/32,2031-09-08,Serie A,Sassuolo,Home,W,Fernando,DM,true,0,,90,6.65,0,0,false,false,0,0,0,50,44,1,3,0,11.63,0,0
+2031/32,2031-09-08,Serie A,Sassuolo,Home,W,Alessandro Pietrelli,AM (C),true,0,,90,7.54,0,1,false,false,2,1,3,46,40,1,2,2,12.45,0.36,0.54
+2031/32,2031-09-08,Serie A,Sassuolo,Home,W,Giovanni Di Bari,AM (R),true,0,59,59,6.42,0,0,false,false,1,0,3,23,15,3,2,1,8.47,0.05,0.26
+2031/32,2031-09-08,Serie A,Sassuolo,Home,W,Francesco Cosentino,AM (L),true,0,63,63,6.54,0,0,false,false,3,1,1,33,25,1,0,0,9.29,0.17,0.08
+2031/32,2031-09-08,Serie A,Sassuolo,Home,W,Vitor Carvalho,DM,true,0,74,74,6.63,0,0,false,false,0,0,0,30,26,2,3,1,8.7,0,0
+2031/32,2031-09-08,Serie A,Sassuolo,Home,W,Angelo Gobbo,ST (C),true,0,74,74,6.89,1,0,false,false,1,1,0,17,14,1,1,0,9.23,0.39,0
+2031/32,2031-09-08,Serie A,Sassuolo,Home,W,Sohaib Naïr,D (C),false,59,,31,6.62,0,0,false,false,0,0,1,20,19,0,0,1,3.36,0,0
+2031/32,2031-09-08,Serie A,Sassuolo,Home,W,Luigi Esposito,AM (R),false,59,,31,7.62,1,1,false,false,1,1,1,5,4,1,1,0,4.46,0.35,0.13
+2031/32,2031-09-08,Serie A,Sassuolo,Home,W,Iker Doblas,AM (L),false,63,,27,6.58,0,0,false,false,0,0,0,10,8,1,1,1,3.97,0,0
+2031/32,2031-09-08,Serie A,Sassuolo,Home,W,Kevin Höög Jansson,DM,false,74,,16,6.9,0,0,false,false,0,0,0,7,6,0,0,0,2.55,0,0
+2031/32,2031-09-08,Serie A,Sassuolo,Home,W,Marcos Moreno,ST (C),false,74,,16,7.39,0,1,false,false,0,0,1,5,3,0,0,0,2.61,0,0.35
+2031/32,2031-09-15,Serie A,Udinese,Away,L,Leonardo Consiglio,GK,true,0,,90,6.78,0,0,false,false,0,0,0,31,23,0,3,0,3.92,0,0
+2031/32,2031-09-15,Serie A,Udinese,Away,L,Mattia Cappelletti,D (R),true,0,,90,6.24,0,0,true,false,0,0,2,34,29,1,4,1,12.14,0,0.13
+2031/32,2031-09-15,Serie A,Udinese,Away,L,Kale Zavalić,D (C),true,0,61,61,6.24,0,0,false,false,0,0,0,25,20,0,0,1,6.3,0,0
+2031/32,2031-09-15,Serie A,Udinese,Away,L,Javier Gil,D (C),true,0,,90,6.4,0,0,false,false,0,0,0,44,43,0,2,3,9.11,0,0
+2031/32,2031-09-15,Serie A,Udinese,Away,L,Féder Rivas,D (L),true,0,,90,6.57,0,0,false,false,0,0,1,57,51,0,3,2,10.95,0,0.07
+2031/32,2031-09-15,Serie A,Udinese,Away,L,Fernando,DM,true,0,52,52,6.46,0,0,false,false,0,0,0,27,23,0,1,1,6.81,0,0
+2031/32,2031-09-15,Serie A,Udinese,Away,L,António Ferreira,AM (C),true,0,72,72,6.17,0,0,false,false,3,0,1,38,30,0,1,0,9.66,0.19,0.1
+2031/32,2031-09-15,Serie A,Udinese,Away,L,Giovanni Di Bari,AM (R),true,0,61,61,6.46,0,0,true,false,2,1,2,22,17,2,0,0,8.37,0.05,0.22
+2031/32,2031-09-15,Serie A,Udinese,Away,L,Francesco Cosentino,AM (L),true,0,61,61,6.39,0,0,false,false,1,1,1,19,16,1,1,1,8.99,0.03,0.05
+2031/32,2031-09-15,Serie A,Udinese,Away,L,Vitor Carvalho,DM,true,0,,90,6.28,0,0,false,false,1,1,0,32,25,0,4,2,11.32,0.1,0
+2031/32,2031-09-15,Serie A,Udinese,Away,L,Angelo Gobbo,ST (C),true,0,,90,5.82,0,0,false,false,1,0,1,20,17,0,0,0,10.87,0.2,0
+2031/32,2031-09-15,Serie A,Udinese,Away,L,Alessandro Pietrelli,DM,false,52,,38,6.38,0,0,false,false,0,0,0,11,10,1,1,0,5.29,0,0
+2031/32,2031-09-15,Serie A,Udinese,Away,L,Luigi Esposito,AM (R),false,61,,29,6.3,0,0,false,false,0,0,0,7,4,0,0,0,4.16,0,0
+2031/32,2031-09-15,Serie A,Udinese,Away,L,Iker Doblas,AM (L),false,61,,29,6.37,0,0,false,false,0,0,0,14,12,0,1,0,3.76,0,0
+2031/32,2031-09-15,Serie A,Udinese,Away,L,Sohaib Naïr,D (C),false,61,,29,6.37,0,0,true,false,0,0,0,8,6,0,0,1,2.88,0,0
+2031/32,2031-09-15,Serie A,Udinese,Away,L,Kevin Höög Jansson,AM (C),false,72,,18,6.54,0,0,false,false,0,0,0,9,9,0,0,0,2.45,0,0
+2031/32,2031-09-20,Serie A,Lago,Home,D,Leonardo Consiglio,GK,true,0,,90,7.31,0,0,false,false,0,0,0,31,24,0,0,0,3.73,0,0
+2031/32,2031-09-20,Serie A,Lago,Home,D,Mattia Cappelletti,D (R),true,0,80,80,6.15,0,0,false,false,0,0,0,12,10,0,1,0,9.62,0,0
+2031/32,2031-09-20,Serie A,Lago,Home,D,Kale Zavalić,D (C),true,0,,90,6.48,0,0,false,false,0,0,1,38,28,0,2,3,8.74,0,0
+2031/32,2031-09-20,Serie A,Lago,Home,D,Javier Gil,D (C),true,0,,90,6.43,0,0,false,false,0,0,0,33,30,0,0,1,8.78,0,0.14
+2031/32,2031-09-20,Serie A,Lago,Home,D,Féder Rivas,D (L),true,0,80,80,6.62,0,0,false,false,0,0,0,26,22,0,2,1,9.01,0,0
+2031/32,2031-09-20,Serie A,Lago,Home,D,Fernando,DM,true,0,68,68,6.57,0,0,false,false,0,0,0,27,23,0,4,0,8.59,0,0
+2031/32,2031-09-20,Serie A,Lago,Home,D,Dani Fernández,AM (C),true,0,61,61,6.33,0,0,false,false,0,0,1,12,8,0,0,0,7.65,0,0.06
+2031/32,2031-09-20,Serie A,Lago,Home,D,Giovanni Di Bari,AM (R),true,0,61,61,6.17,0,0,false,false,1,0,0,14,11,1,1,1,8.33,0.14,0
+2031/32,2031-09-20,Serie A,Lago,Home,D,Francesco Cosentino,AM (L),true,0,,90,6.66,0,1,false,false,0,0,1,28,26,0,1,0,12.89,0,0.15
+2031/32,2031-09-20,Serie A,Lago,Home,D,Vitor Carvalho,DM,true,0,,90,6.9,0,0,false,false,0,0,0,26,24,1,6,1,11.32,0,0
+2031/32,2031-09-20,Serie A,Lago,Home,D,Angelo Gobbo,ST (C),true,0,,90,7.79,1,1,true,false,2,1,2,19,17,0,3,2,11.3,0.21,0.28
+2031/32,2031-09-20,Serie A,Lago,Home,D,Luigi Esposito,AM (R),false,61,,29,6.71,0,0,false,false,1,0,0,11,6,0,5,1,4.21,0.05,0
+2031/32,2031-09-20,Serie A,Lago,Home,D,António Ferreira,AM (C),false,61,,29,7.14,1,0,false,false,1,1,1,7,6,0,1,0,4.24,0.21,0.05
+2031/32,2031-09-20,Serie A,Lago,Home,D,Kevin Höög Jansson,DM,false,68,,22,6.6,0,0,false,false,1,0,0,5,5,0,2,1,3.04,0.07,0
+2031/32,2031-09-20,Serie A,Lago,Home,D,Liberto,D (L),false,80,,10,6.71,0,0,false,false,0,0,0,6,4,0,1,0,1.37,0,0
+2031/32,2031-09-20,Serie A,Lago,Home,D,Mody Boune,D (R),false,80,,10,6.64,0,0,false,false,0,0,0,2,2,0,0,0,1.43,0,0
+2031/32,2031-10-12,Serie A,Parthenope,Away,L,Leonardo Consiglio,GK,true,0,,90,6.4,0,0,false,false,0,0,0,27,20,0,0,0,3.74,0,0
+2031/32,2031-10-12,Serie A,Parthenope,Away,L,Mattia Cappelletti,D (R),true,0,,90,6.45,1,0,false,false,1,1,0,19,17,1,1,0,11.8,0.23,0
+2031/32,2031-10-12,Serie A,Parthenope,Away,L,Kale Zavalić,D (C),true,0,70,70,6.05,0,0,false,false,0,0,0,17,14,0,0,2,7.15,0,0
+2031/32,2031-10-12,Serie A,Parthenope,Away,L,Javier Gil,D (C),true,0,,90,6.3,0,0,false,false,0,0,0,33,32,0,2,0,9.23,0,0
+2031/32,2031-10-12,Serie A,Parthenope,Away,L,Féder Rivas,D (L),true,0,61,61,6.58,0,0,false,false,0,0,2,20,16,1,3,0,7.61,0,0.06
+2031/32,2031-10-12,Serie A,Parthenope,Away,L,Fernando,DM,true,0,,90,6.52,0,0,false,false,1,1,1,28,27,0,5,0,12.03,0.06,0.04
+2031/32,2031-10-12,Serie A,Parthenope,Away,L,Dani Fernández,AM (C),true,0,61,61,6.35,0,0,false,false,0,0,1,23,22,0,0,0,8.53,0,0.11
+2031/32,2031-10-12,Serie A,Parthenope,Away,L,Giovanni Di Bari,AM (R),true,0,70,70,6.25,0,0,false,false,0,0,1,24,21,0,1,1,10.35,0,0.06
+2031/32,2031-10-12,Serie A,Parthenope,Away,L,Francesco Cosentino,AM (L),true,0,,90,7.62,0,2,true,false,1,0,2,33,26,2,1,0,13.47,0.06,0.81
+2031/32,2031-10-12,Serie A,Parthenope,Away,L,Vitor Carvalho,DM,true,0,73,73,6.23,0,0,false,false,0,0,0,21,17,0,2,1,9.56,0,0
+2031/32,2031-10-12,Serie A,Parthenope,Away,L,Angelo Gobbo,ST (C),true,0,,90,6.71,1,0,true,false,3,1,0,26,24,1,3,0,12.34,0.73,0
+2031/32,2031-10-12,Serie A,Parthenope,Away,L,António Ferreira,AM (C),false,61,,29,6.97,1,0,false,false,1,1,1,14,12,0,1,1,4.17,0.85,0.03
+2031/32,2031-10-12,Serie A,Parthenope,Away,L,Liberto,D (L),false,61,,29,6.69,0,0,false,false,0,0,0,10,9,1,2,0,3.76,0,0
+2031/32,2031-10-12,Serie A,Parthenope,Away,L,Luigi Esposito,AM (R),false,70,,20,6.72,0,0,false,false,1,0,0,7,6,0,2,0,3.05,0.03,0
+2031/32,2031-10-12,Serie A,Parthenope,Away,L,Sohaib Naïr,D (C),false,70,,20,6.68,0,0,false,false,0,0,0,7,4,0,0,0,2.13,0,0
+2031/32,2031-10-12,Serie A,Parthenope,Away,L,Kevin Höög Jansson,DM,false,73,,17,6.86,0,0,false,false,0,0,0,5,4,1,1,0,2.37,0,0
+2031/32,2031-10-15,Serie A,Bergamo,Home,L,Leonardo Consiglio,GK,true,0,,90,7.01,0,0,false,false,0,0,0,50,40,0,0,0,4.41,0,0
+2031/32,2031-10-15,Serie A,Bergamo,Home,L,Mattia Cappelletti,D (R),true,0,,90,6.66,0,0,false,false,0,0,1,40,36,2,7,1,12.12,0,0.01
+2031/32,2031-10-15,Serie A,Bergamo,Home,L,Kale Zavalić,D (C),true,0,,90,7.27,0,1,false,false,0,0,1,63,52,0,4,4,9.45,0,0.13
+2031/32,2031-10-15,Serie A,Bergamo,Home,L,Javier Gil,D (C),true,0,,90,6.89,0,0,false,false,0,0,0,59,53,0,6,5,9.51,0,0
+2031/32,2031-10-15,Serie A,Bergamo,Home,L,Féder Rivas,D (L),true,0,72,72,6.45,0,0,false,false,0,0,0,36,28,1,1,0,8.78,0,0
+2031/32,2031-10-15,Serie A,Bergamo,Home,L,Fernando,DM,true,0,,90,6.38,0,0,true,false,1,1,2,57,45,0,1,0,12.08,0.01,0.1
+2031/32,2031-10-15,Serie A,Bergamo,Home,L,António Ferreira,AM (C),true,0,72,72,6.41,0,0,false,false,0,0,1,36,31,0,0,0,10.29,0,0.09
+2031/32,2031-10-15,Serie A,Bergamo,Home,L,Giovanni Di Bari,AM (R),true,0,59,59,6.3,0,0,false,false,4,3,0,37,28,0,1,3,8.24,0.24,0
+2031/32,2031-10-15,Serie A,Bergamo,Home,L,Francesco Cosentino,AM (L),true,0,59,59,6.33,0,0,false,false,0,0,0,24,22,1,0,0,8.4,0,0
+2031/32,2031-10-15,Serie A,Bergamo,Home,L,Vitor Carvalho,DM,true,0,82,82,6.52,0,0,false,false,0,0,0,40,36,1,2,1,10.04,0,0
+2031/32,2031-10-15,Serie A,Bergamo,Home,L,Angelo Gobbo,ST (C),true,0,,90,6.87,1,0,false,false,1,1,2,22,20,2,0,1,11.63,0.13,0.1
+2031/32,2031-10-15,Serie A,Bergamo,Home,L,Luigi Esposito,AM (R),false,59,,31,6.51,0,0,false,false,1,0,1,12,9,1,0,0,4.95,0.05,0.02
+2031/32,2031-10-15,Serie A,Bergamo,Home,L,Dani Fernández,AM (L),false,59,,31,6.46,0,0,false,false,1,1,0,16,15,0,0,0,4.63,0.02,0
+2031/32,2031-10-15,Serie A,Bergamo,Home,L,Alessandro Pietrelli,AM (C),false,72,,18,6.48,0,0,false,false,0,0,0,10,9,0,0,0,3.08,0,0
+2031/32,2031-10-15,Serie A,Bergamo,Home,L,Liberto,D (L),false,72,,18,6.82,0,0,false,false,0,0,0,16,14,0,3,0,2.86,0,0
+2031/32,2031-10-15,Serie A,Bergamo,Home,L,Kevin Höög Jansson,DM,false,82,,8,6.67,0,0,false,false,0,0,0,5,4,0,0,0,1.58,0,0
+2031/32,2031-10-18,Serie A,Juventus,Away,L,Leonardo Consiglio,GK,true,0,,90,5.77,0,0,false,false,0,0,0,25,24,0,1,0,3.66,0,0
+2031/32,2031-10-18,Serie A,Juventus,Away,L,Mattia Cappelletti,D (R),true,0,,90,6.24,0,0,false,false,0,0,0,38,36,0,4,1,11.72,0,0
+2031/32,2031-10-18,Serie A,Juventus,Away,L,Kale Zavalić,D (C),true,0,,90,6.14,0,0,true,false,0,0,0,48,42,1,1,1,8.88,0,0
+2031/32,2031-10-18,Serie A,Juventus,Away,L,Javier Gil,D (C),true,0,,90,6.86,1,0,false,false,2,1,0,35,32,1,5,0,9.82,0.17,0
+2031/32,2031-10-18,Serie A,Juventus,Away,L,Féder Rivas,D (L),true,0,47,47,6.16,0,0,false,false,1,1,0,16,12,0,0,0,5.39,0.23,0
+2031/32,2031-10-18,Serie A,Juventus,Away,L,Fernando,DM,true,0,,90,6.33,0,0,false,false,1,0,0,64,59,0,2,1,11.41,0.01,0
+2031/32,2031-10-18,Serie A,Juventus,Away,L,António Ferreira,AM (C),true,0,,90,6.69,0,0,true,false,1,0,1,46,39,1,3,0,11.5,0.03,0.6
+2031/32,2031-10-18,Serie A,Juventus,Away,L,Giovanni Di Bari,AM (R),true,0,,90,5.94,0,0,false,false,2,0,0,34,29,1,0,2,12.25,0.02,0
+2031/32,2031-10-18,Serie A,Juventus,Away,L,Francesco Cosentino,AM (L),true,0,,90,5.99,0,0,false,false,3,0,3,31,25,0,3,0,12.15,0.75,0.04
+2031/32,2031-10-18,Serie A,Juventus,Away,L,Vitor Carvalho,DM,true,0,,90,6.71,0,0,false,false,0,0,1,48,47,0,3,1,9.76,0,0.23
+2031/32,2031-10-18,Serie A,Juventus,Away,L,Angelo Gobbo,ST (C),true,0,47,47,6.27,0,0,false,false,0,0,2,11,10,0,0,0,5.68,0,0.02
+2031/32,2031-10-18,Serie A,Juventus,Away,L,Marcos Moreno,ST (C),false,47,,43,6.35,0,0,false,false,0,0,0,14,9,0,0,1,5.29,0,0
+2031/32,2031-10-18,Serie A,Juventus,Away,L,Liberto,D (L),false,47,,43,6.68,0,0,false,false,0,0,1,23,21,0,0,0,5.44,0,0.25
+2031/32,2031-10-26,Serie A,Genoa,Home,D,Leonardo Consiglio,GK,true,0,88,88,7.07,0,0,false,false,0,0,0,27,18,0,0,0,3.72,0,0
+2031/32,2031-10-26,Serie A,Genoa,Home,D,Mattia Cappelletti,D (R),true,0,,90,6.52,0,0,false,false,0,0,1,25,22,0,4,2,11.49,0,0.15
+2031/32,2031-10-26,Serie A,Genoa,Home,D,Kale Zavalić,D (C),true,0,59,59,6.38,0,0,true,false,2,0,0,20,15,0,1,3,6.26,0.42,0
+2031/32,2031-10-26,Serie A,Genoa,Home,D,Javier Gil,D (C),true,0,,90,6.69,0,0,false,false,0,0,0,45,40,0,5,1,8.81,0,0
+2031/32,2031-10-26,Serie A,Genoa,Home,D,Féder Rivas,D (L),true,0,,90,7.07,0,0,false,false,1,0,1,56,46,3,7,5,11.29,0.01,0.07
+2031/32,2031-10-26,Serie A,Genoa,Home,D,Fernando,DM,true,0,,90,6.56,0,0,false,false,4,3,1,49,40,0,2,0,11.66,0.15,0.02
+2031/32,2031-10-26,Serie A,Genoa,Home,D,António Ferreira,AM (C),true,0,84,84,6.88,0,1,false,false,0,0,3,36,31,0,1,0,11.79,0,0.13
+2031/32,2031-10-26,Serie A,Genoa,Home,D,Giovanni Di Bari,AM (R),true,0,61,61,7.14,0,1,false,false,1,1,1,19,12,0,1,1,8.85,0.04,0.37
+2031/32,2031-10-26,Serie A,Genoa,Home,D,Jesse Bisiwu,AM (L),true,0,84,84,7.36,1,0,false,false,3,1,4,59,45,0,5,2,11.82,0.1,0.44
+2031/32,2031-10-26,Serie A,Genoa,Home,D,Vitor Carvalho,DM,true,0,,90,6.82,0,0,false,false,1,0,2,52,48,1,3,1,11.16,0.07,0.07
+2031/32,2031-10-26,Serie A,Genoa,Home,D,Angelo Gobbo,ST (C),true,0,61,61,7.08,1,0,false,false,2,1,0,17,17,1,2,0,8.52,0.41,0
+2031/32,2031-10-26,Serie A,Genoa,Home,D,Sohaib Naïr,D (C),false,59,,31,6.46,0,0,false,false,0,0,0,14,11,0,0,0,2.98,0,0
+2031/32,2031-10-26,Serie A,Genoa,Home,D,Marcos Moreno,ST (C),false,61,,29,6.72,0,0,false,false,2,1,1,9,9,0,0,1,3.65,0.18,0.2
+2031/32,2031-10-26,Serie A,Genoa,Home,D,Luigi Esposito,AM (R),false,61,,29,6.44,0,0,false,false,1,0,1,13,12,0,0,0,3.91,0.2,0.05
+2031/32,2031-10-26,Serie A,Genoa,Home,D,Francesco Cosentino,AM (L),false,84,,6,6.57,0,0,false,false,0,0,1,3,2,0,0,0,1,0,0.03
+2031/32,2031-10-26,Serie A,Genoa,Home,D,Dani Fernández,,false,84,,6,6.58,0,0,false,false,0,0,0,3,2,0,0,0,0.85,0,0
+2031/32,2031-10-31,Serie A,Celesti,Away,L,Francesco Piacenza,GK,true,0,,90,6.21,0,0,false,false,0,0,0,19,17,0,0,0,3.77,0,0
+2031/32,2031-10-31,Serie A,Celesti,Away,L,Mattia Cappelletti,D (R),true,0,,90,6.35,0,0,false,false,1,1,0,42,37,0,4,2,12.59,0.04,0.07
+2031/32,2031-10-31,Serie A,Celesti,Away,L,Kale Zavalić,D (C),true,0,,90,6.06,0,0,true,false,0,0,1,36,33,0,1,4,9.47,0,0.03
+2031/32,2031-10-31,Serie A,Celesti,Away,L,Javier Gil,D (C),true,0,,90,6.28,0,0,false,false,0,0,0,40,33,1,3,4,9.33,0,0
+2031/32,2031-10-31,Serie A,Celesti,Away,L,Féder Rivas,D (L),true,0,,90,6.5,0,0,true,false,1,0,1,48,41,1,1,3,11.69,0.05,0
+2031/32,2031-10-31,Serie A,Celesti,Away,L,Fernando,DM,true,0,,90,6.68,0,0,true,false,2,0,0,59,56,0,6,3,12.16,0.04,0
+2031/32,2031-10-31,Serie A,Celesti,Away,L,António Ferreira,AM (C),true,0,,90,7.19,1,0,false,false,5,4,3,35,31,1,2,0,12.21,1.16,0.08
+2031/32,2031-10-31,Serie A,Celesti,Away,L,Giovanni Di Bari,AM (R),true,0,,90,6.34,0,0,false,false,1,1,4,41,34,4,1,0,13.07,0.03,0.19
+2031/32,2031-10-31,Serie A,Celesti,Away,L,Francesco Cosentino,AM (L),true,0,,90,7.76,0,1,false,false,1,1,4,43,32,1,5,0,13.36,0.03,1.06
+2031/32,2031-10-31,Serie A,Celesti,Away,L,Vitor Carvalho,DM,true,0,,90,6.45,0,0,false,false,0,0,2,48,41,2,3,2,11.83,0,0.03
+2031/32,2031-10-31,Serie A,Celesti,Away,L,Angelo Gobbo,ST (C),true,0,,90,6.03,0,0,true,false,3,1,0,26,25,3,1,0,11.79,0.16,0
+2031/32,2031-11-09,Serie A,Cagliari,Home,W,Francesco Piacenza,GK,true,0,,90,6.87,0,0,false,false,0,0,0,32,30,0,0,0,3.82,0,0
+2031/32,2031-11-09,Serie A,Cagliari,Home,W,Mattia Cappelletti,D (R),true,0,,90,7.35,0,1,false,false,3,1,1,41,38,2,4,0,12.16,0.07,0.06
+2031/32,2031-11-09,Serie A,Cagliari,Home,W,Kale Zavalić,D (C),true,0,60,60,6.78,0,0,false,false,0,0,0,34,32,0,1,2,6.23,0,0
+2031/32,2031-11-09,Serie A,Cagliari,Home,W,Javier Gil,D (C),true,0,,90,7.06,1,0,false,false,1,1,0,33,30,0,2,2,9.27,0.16,0
+2031/32,2031-11-09,Serie A,Cagliari,Home,W,Féder Rivas,D (L),true,0,,90,7.11,0,0,false,false,0,0,0,36,33,5,4,0,11.43,0,0
+2031/32,2031-11-09,Serie A,Cagliari,Home,W,Fernando,DM,true,0,,90,6.76,0,0,false,false,0,0,1,57,50,0,3,1,12.17,0,0.04
+2031/32,2031-11-09,Serie A,Cagliari,Home,W,António Ferreira,AM (C),true,0,82,82,6.62,0,0,false,false,0,0,2,46,36,1,0,1,11.13,0,0.07
+2031/32,2031-11-09,Serie A,Cagliari,Home,W,Giovanni Di Bari,AM (R),true,0,,90,8.88,1,2,true,false,2,1,6,48,42,0,4,2,13.37,0.12,0.72
+2031/32,2031-11-09,Serie A,Cagliari,Home,W,Francesco Cosentino,AM (L),true,0,60,60,6.68,0,0,false,false,2,1,1,28,25,1,1,0,9.11,0.16,0.15
+2031/32,2031-11-09,Serie A,Cagliari,Home,W,Vitor Carvalho,DM,true,0,60,60,6.51,0,0,false,false,0,0,0,19,17,1,1,0,7.83,0,0
+2031/32,2031-11-09,Serie A,Cagliari,Home,W,Marcos Moreno,ST (C),true,0,82,82,6.51,0,0,false,false,3,2,0,21,19,0,2,6,10.57,0.12,0
+2031/32,2031-11-09,Serie A,Cagliari,Home,W,Jesse Bisiwu,AM (L),false,60,,30,6.99,1,0,false,false,1,1,0,7,4,0,0,0,4.59,0.42,0
+2031/32,2031-11-09,Serie A,Cagliari,Home,W,Sohaib Naïr,D (C),false,60,,30,6.78,0,0,false,false,0,0,0,17,15,0,0,0,3.2,0,0
+2031/32,2031-11-09,Serie A,Cagliari,Home,W,Kevin Höög Jansson,DM,false,60,,30,6.86,0,0,false,false,0,0,0,9,8,1,1,0,4.13,0,0
+2031/32,2031-11-09,Serie A,Cagliari,Home,W,Luigi Esposito,ST (C),false,82,,8,6.64,0,0,false,false,0,0,0,1,1,0,0,0,1.84,0,0
+2031/32,2031-11-09,Serie A,Cagliari,Home,W,Dani Fernández,AM (C),false,82,,8,6.66,0,0,false,false,0,0,0,8,5,0,1,0,1.57,0,0
+2031/32,2031-11-23,Serie A,Pisa,Away,D,Melvin Zinga,GK,true,0,,90,6.71,0,0,false,false,0,0,0,22,19,0,0,0,4.47,0,0
+2031/32,2031-11-23,Serie A,Pisa,Away,D,Mattia Cappelletti,D (R),true,0,86,86,6.41,0,0,false,false,1,1,0,30,26,1,2,0,11.1,0,0
+2031/32,2031-11-23,Serie A,Pisa,Away,D,Kale Zavalić,D (C),true,0,45,45,6.62,0,0,false,false,0,0,0,20,16,0,1,1,4.88,0,0
+2031/32,2031-11-23,Serie A,Pisa,Away,D,Javier Gil,D (C),true,0,,90,6.68,0,0,false,false,0,0,0,45,43,0,3,1,9.77,0,0
+2031/32,2031-11-23,Serie A,Pisa,Away,D,Féder Rivas,D (L),true,0,,90,7.77,0,1,true,false,0,0,2,45,42,1,5,1,12.29,0,0.76
+2031/32,2031-11-23,Serie A,Pisa,Away,D,Fernando,DM,true,0,,90,6.83,0,0,false,false,3,2,1,39,37,1,2,1,12.02,0.06,0.06
+2031/32,2031-11-23,Serie A,Pisa,Away,D,António Ferreira,AM (C),true,0,53,53,6.37,0,0,false,false,2,0,0,15,10,0,1,0,7.59,0.31,0
+2031/32,2031-11-23,Serie A,Pisa,Away,D,Giovanni Di Bari,AM (R),true,0,45,45,6.7,0,0,false,false,1,0,0,20,17,2,1,2,6.37,0.01,0
+2031/32,2031-11-23,Serie A,Pisa,Away,D,Francesco Cosentino,AM (L),true,0,77,77,7.06,0,0,false,false,1,1,6,35,29,0,2,0,10.82,0.08,0.27
+2031/32,2031-11-23,Serie A,Pisa,Away,D,Vitor Carvalho,DM,true,0,,90,6.74,0,0,false,false,2,0,3,40,37,2,1,2,11.51,0.13,0.27
+2031/32,2031-11-23,Serie A,Pisa,Away,D,Angelo Gobbo,ST (C),true,0,,90,6.84,1,0,false,false,2,1,0,13,11,0,4,0,11.66,0.67,0
+2031/32,2031-11-23,Serie A,Pisa,Away,D,Luigi Esposito,AM (R),false,45,,45,6.3,0,0,false,false,1,1,0,15,11,0,2,0,6.59,0.02,0
+2031/32,2031-11-23,Serie A,Pisa,Away,D,Sohaib Naïr,D (C),false,45,,45,6.44,0,0,false,false,0,0,0,32,24,0,1,1,5.04,0,0
+2031/32,2031-11-23,Serie A,Pisa,Away,D,Dani Fernández,AM (C),false,53,,37,6.32,0,0,true,false,2,1,0,16,14,0,0,0,5.39,0.11,0
+2031/32,2031-11-23,Serie A,Pisa,Away,D,Jesse Bisiwu,AM (L),false,77,,13,6.58,0,0,false,false,1,1,0,10,8,1,0,0,2.61,0.05,0
+2031/32,2031-11-23,Serie A,Pisa,Away,D,Mody Boune,D (R),false,86,,4,6.63,0,0,false,false,0,0,0,1,0,0,1,1,1.35,0,0
+2031/32,2031-11-30,Serie A,Blu-neri Milano,Home,L,Leonardo Consiglio,GK,true,0,,90,6.97,0,0,false,false,0,0,0,19,19,0,0,0,3.74,0,0
+2031/32,2031-11-30,Serie A,Blu-neri Milano,Home,L,Mattia Cappelletti,D (R),true,0,,90,6.2,0,0,false,false,2,1,0,26,22,0,5,0,11.01,0.04,0
+2031/32,2031-11-30,Serie A,Blu-neri Milano,Home,L,Kale Zavalić,D (C),true,0,,90,6.23,0,0,false,false,1,1,0,28,20,0,2,4,8.3,0.15,0.03
+2031/32,2031-11-30,Serie A,Blu-neri Milano,Home,L,Javier Gil,D (C),true,0,,90,6.28,0,0,false,false,1,0,0,41,39,0,2,0,8.41,0.09,0
+2031/32,2031-11-30,Serie A,Blu-neri Milano,Home,L,Féder Rivas,D (L),true,0,,90,6.47,0,0,false,false,2,0,3,43,35,0,2,0,10.7,0.03,0.06
+2031/32,2031-11-30,Serie A,Blu-neri Milano,Home,L,Fernando,DM,true,0,,90,6.4,0,0,false,false,0,0,1,37,34,0,5,0,11.49,0,0.1
+2031/32,2031-11-30,Serie A,Blu-neri Milano,Home,L,António Ferreira,AM (C),true,0,51,51,6.41,0,0,false,false,0,0,2,22,20,1,0,0,7.17,0,0.07
+2031/32,2031-11-30,Serie A,Blu-neri Milano,Home,L,Giovanni Di Bari,AM (R),true,0,51,51,6.67,0,0,false,false,0,0,3,9,8,2,4,0,6.92,0,0.32
+2031/32,2031-11-30,Serie A,Blu-neri Milano,Home,L,Francesco Cosentino,AM (L),true,0,51,51,6.43,0,0,false,false,3,3,0,14,12,1,0,0,7.41,0.15,0
+2031/32,2031-11-30,Serie A,Blu-neri Milano,Home,L,Vitor Carvalho,DM,true,0,51,51,6.28,0,0,true,false,1,0,0,23,19,0,1,0,6.26,0.09,0
+2031/32,2031-11-30,Serie A,Blu-neri Milano,Home,L,Angelo Gobbo,ST (C),true,0,64,64,6.17,0,0,true,false,1,1,0,19,18,0,2,1,8.42,0.1,0
+2031/32,2031-11-30,Serie A,Blu-neri Milano,Home,L,Jesse Bisiwu,AM (L),false,51,,39,7.01,0,0,false,false,3,2,3,24,22,0,0,0,5.5,0.06,0.04
+2031/32,2031-11-30,Serie A,Blu-neri Milano,Home,L,Luigi Esposito,AM (R),false,51,,39,6.47,0,0,false,false,0,0,1,8,6,0,3,0,5.23,0,0.09
+2031/32,2031-11-30,Serie A,Blu-neri Milano,Home,L,Dani Fernández,AM (C),false,51,,39,6.45,0,0,false,false,0,0,0,16,12,1,1,0,5.28,0,0
+2031/32,2031-11-30,Serie A,Blu-neri Milano,Home,L,Kevin Höög Jansson,DM,false,51,,39,6.75,0,0,false,false,0,0,0,9,9,0,2,0,4.68,0,0
+2031/32,2031-11-30,Serie A,Blu-neri Milano,Home,L,Marcos Moreno,ST (C),false,64,,26,6.53,0,0,false,false,0,0,0,1,1,0,0,1,4.04,0,0
+2031/32,2031-12-08,Serie A,Casciavit,Away,L,Leonardo Consiglio,GK,true,0,,90,7.49,0,0,false,false,0,0,0,27,19,0,0,0,3.67,0,0
+2031/32,2031-12-08,Serie A,Casciavit,Away,L,Mattia Cappelletti,D (R),true,0,,90,6.37,0,0,false,false,1,1,2,10,9,1,1,3,11.34,0.01,0.16
+2031/32,2031-12-08,Serie A,Casciavit,Away,L,Kale Zavalić,D (C),true,0,,90,6.7,0,0,false,false,0,0,0,31,24,0,4,3,8.79,0,0
+2031/32,2031-12-08,Serie A,Casciavit,Away,L,Sohaib Naïr,D (C),true,0,60,60,6.24,0,0,false,false,0,0,0,12,8,0,0,1,5.27,0,0
+2031/32,2031-12-08,Serie A,Casciavit,Away,L,Féder Rivas,D (L),true,0,72,72,6.37,0,0,true,false,0,0,0,20,18,0,2,0,8.19,0,0
+2031/32,2031-12-08,Serie A,Casciavit,Away,L,Fernando,DM,true,0,,90,6.35,0,0,false,false,0,0,2,32,26,0,2,2,10.98,0,0.01
+2031/32,2031-12-08,Serie A,Casciavit,Away,L,António Ferreira,AM (C),true,0,77,77,6.88,1,0,false,false,1,1,0,28,24,1,2,2,9.4,0.89,0
+2031/32,2031-12-08,Serie A,Casciavit,Away,L,Luigi Esposito,AM (R),true,0,72,72,7.39,0,1,true,false,1,0,2,16,9,1,0,1,8.96,0.16,0.89
+2031/32,2031-12-08,Serie A,Casciavit,Away,L,Francesco Cosentino,AM (L),true,0,58,58,6.43,0,0,true,false,1,0,1,20,16,0,5,1,7.78,0.01,0.02
+2031/32,2031-12-08,Serie A,Casciavit,Away,L,Kevin Höög Jansson,DM,true,0,,90,6.35,0,0,false,false,1,1,0,31,27,1,0,0,10.73,0.02,0
+2031/32,2031-12-08,Serie A,Casciavit,Away,L,Marcos Moreno,ST (C),true,0,58,58,6.34,0,0,false,false,1,0,0,13,10,1,1,0,7.08,0.02,0
+2031/32,2031-12-08,Serie A,Casciavit,Away,L,Jesse Bisiwu,AM (L),false,58,,32,6.49,0,0,false,false,0,0,0,17,15,1,0,0,4.84,0,0
+2031/32,2031-12-08,Serie A,Casciavit,Away,L,Angelo Gobbo,ST (C),false,58,,32,6.28,0,0,false,false,0,0,0,1,1,0,0,0,4.48,0,0
+2031/32,2031-12-08,Serie A,Casciavit,Away,L,Javier Gil,D (C),false,60,,30,6.53,0,0,true,false,0,0,0,18,16,0,0,0,3.47,0,0
+2031/32,2031-12-08,Serie A,Casciavit,Away,L,Giovanni Di Bari,AM (R),false,72,,18,6.55,0,0,false,false,1,0,0,7,5,0,1,1,3.16,0.04,0
+2031/32,2031-12-08,Serie A,Casciavit,Away,L,Liberto,D (L),false,72,,18,6.89,0,0,false,false,0,0,1,14,12,0,2,0,2.79,0,0.04
+2031/32,2031-12-14,Serie A,Verona,Home,W,Leonardo Consiglio,GK,true,0,,90,7.35,0,0,false,false,0,0,0,26,24,0,0,0,3.97,0,0
+2031/32,2031-12-14,Serie A,Verona,Home,W,Mattia Cappelletti,D (R),true,0,81,81,6.39,0,0,false,false,1,0,0,27,19,0,2,1,10.23,0.01,0
+2031/32,2031-12-14,Serie A,Verona,Home,W,Kale Zavalić,D (C),true,0,,90,7.45,0,0,false,false,1,0,1,50,45,0,4,3,9.32,0.02,0.01
+2031/32,2031-12-14,Serie A,Verona,Home,W,Sohaib Naïr,D (C),true,0,,90,7.33,0,0,false,false,0,0,0,46,45,0,4,1,9.44,0,0
+2031/32,2031-12-14,Serie A,Verona,Home,W,Féder Rivas,D (L),true,0,,90,8.22,0,1,false,false,0,0,1,47,42,0,5,0,11.36,0,0.85
+2031/32,2031-12-14,Serie A,Verona,Home,W,Fernando,DM,true,0,,90,6.83,0,0,false,false,0,0,1,50,45,2,4,0,12.21,0,0.01
+2031/32,2031-12-14,Serie A,Verona,Home,W,António Ferreira,AM (C),true,0,57,57,6.81,0,0,false,false,0,0,2,31,27,1,2,0,8.13,0,0.05
+2031/32,2031-12-14,Serie A,Verona,Home,W,Luigi Esposito,AM (R),true,0,88,88,7.32,1,0,false,false,3,2,0,27,20,0,1,0,11.55,0.07,0
+2031/32,2031-12-14,Serie A,Verona,Home,W,Jesse Bisiwu,AM (L),true,0,57,57,6.4,0,0,true,false,0,0,0,32,22,3,3,0,8.4,0,0
+2031/32,2031-12-14,Serie A,Verona,Home,W,Vitor Carvalho,DM,true,0,81,81,6.44,0,0,false,false,0,0,0,28,26,0,1,0,9.88,0,0
+2031/32,2031-12-14,Serie A,Verona,Home,W,Marcos Moreno,ST (C),true,0,,90,7.44,1,0,false,false,2,2,2,24,19,3,3,0,12.11,0.9,0.15
+2031/32,2031-12-14,Serie A,Verona,Home,W,Dani Fernández,AM (C),false,57,,33,6.66,0,0,false,false,0,0,2,13,12,1,0,0,4.51,0,0.05
+2031/32,2031-12-14,Serie A,Verona,Home,W,Francesco Cosentino,AM (L),false,57,,33,6.46,0,0,false,false,2,0,1,11,9,0,1,0,5.01,0.16,0.05
+2031/32,2031-12-14,Serie A,Verona,Home,W,Kevin Höög Jansson,DM,false,81,,9,6.71,0,0,false,false,1,1,0,4,4,0,0,0,1.82,0.05,0
+2031/32,2031-12-14,Serie A,Verona,Home,W,Mody Boune,D (R),false,81,,9,6.69,0,0,false,false,0,0,0,6,4,0,1,0,1.84,0,0
+2031/32,2031-12-14,Serie A,Verona,Home,W,Giovanni Di Bari,AM (R),false,88,,2,6.7,0,0,false,false,0,0,0,2,2,0,0,0,0.95,0,0
+2031/32,2031-12-21,Serie A,Fiorentina,Away,L,Leonardo Consiglio,GK,true,0,,90,6.24,0,0,false,false,0,0,0,26,21,0,0,0,3.89,0,0
+2031/32,2031-12-21,Serie A,Fiorentina,Away,L,Mattia Cappelletti,D (R),true,0,61,61,6.08,0,0,false,false,1,0,1,7,6,0,3,0,8.11,0,0.02
+2031/32,2031-12-21,Serie A,Fiorentina,Away,L,Wisdom Amey,D (C),true,0,,90,6.17,0,0,false,false,0,0,0,28,26,1,2,0,9.23,0,0
+2031/32,2031-12-21,Serie A,Fiorentina,Away,L,Sohaib Naïr,D (C),true,0,,90,6.1,0,0,false,false,0,0,0,26,25,0,3,0,9.31,0,0
+2031/32,2031-12-21,Serie A,Fiorentina,Away,L,Féder Rivas,D (L),true,0,,90,6.73,0,0,false,false,2,0,3,28,24,1,3,4,11.99,0.04,0.07
+2031/32,2031-12-21,Serie A,Fiorentina,Away,L,Fernando,DM,true,0,,90,6.21,0,0,false,false,1,1,1,26,22,1,0,0,12.11,0.02,0
+2031/32,2031-12-21,Serie A,Fiorentina,Away,L,António Ferreira,AM (C),true,0,,90,7.2,0,0,false,false,0,0,3,37,32,2,6,1,12.69,0,0.86
+2031/32,2031-12-21,Serie A,Fiorentina,Away,L,Luigi Esposito,AM (R),true,0,47,47,5.9,0,0,false,false,1,0,0,12,11,0,1,0,6.86,0.7,0
+2031/32,2031-12-21,Serie A,Fiorentina,Away,L,Francesco Cosentino,AM (L),true,0,61,61,6.06,0,0,false,false,2,2,1,22,16,1,0,0,9.34,0.04,0.02
+2031/32,2031-12-21,Serie A,Fiorentina,Away,L,Vitor Carvalho,DM,true,0,61,61,6.15,0,0,false,false,0,0,1,19,15,0,1,1,7.77,0,0.04
+2031/32,2031-12-21,Serie A,Fiorentina,Away,L,Angelo Gobbo,ST (C),true,0,47,47,5.86,0,0,false,false,1,0,0,12,9,0,1,0,6.32,0.04,0
+2031/32,2031-12-21,Serie A,Fiorentina,Away,L,Giovanni Di Bari,AM (R),false,47,,43,6.5,0,0,false,false,0,0,2,12,8,1,0,1,6.35,0,0.04
+2031/32,2031-12-21,Serie A,Fiorentina,Away,L,Marcos Moreno,ST (C),false,47,,43,6.53,0,0,false,false,4,1,1,14,13,0,1,1,6.15,0.45,0.03
+2031/32,2031-12-21,Serie A,Fiorentina,Away,L,Jesse Bisiwu,AM (L),false,61,,29,7.12,0,0,false,false,2,1,2,15,13,1,0,1,4.35,0.04,0.25
+2031/32,2031-12-21,Serie A,Fiorentina,Away,L,Mody Boune,D (R),false,61,,29,6.72,0,0,false,false,1,1,0,9,8,0,2,1,4.07,0.02,0
+2031/32,2031-12-21,Serie A,Fiorentina,Away,L,Kevin Höög Jansson,DM,false,61,,29,6.71,0,0,false,false,0,0,0,9,7,1,1,0,4.04,0,0
+2031/32,2032-01-04,Serie A,Ciociaria,Home,L,Leonardo Consiglio,GK,true,0,,90,6.83,0,0,false,false,0,0,0,22,17,0,1,0,4.33,0,0
+2031/32,2032-01-04,Serie A,Ciociaria,Home,L,Mattia Cappelletti,D (R),true,0,72,72,6.4,0,0,false,false,1,0,1,32,29,1,2,2,10.23,0.02,0.04
+2031/32,2032-01-04,Serie A,Ciociaria,Home,L,Kale Zavalić,D (C),true,0,69,69,7.14,1,0,true,false,4,2,0,25,22,0,0,4,7.49,0.59,0
+2031/32,2032-01-04,Serie A,Ciociaria,Home,L,Sohaib Naïr,D (C),true,0,,90,6.7,0,0,false,false,1,1,0,32,29,0,2,6,9.7,0.08,0
+2031/32,2032-01-04,Serie A,Ciociaria,Home,L,Féder Rivas,D (L),true,0,,90,6.79,0,0,false,false,0,0,2,53,49,1,4,1,12.49,0,0.17
+2031/32,2032-01-04,Serie A,Ciociaria,Home,L,Fernando,DM,true,0,,90,6.59,0,0,false,false,4,2,2,74,61,2,4,0,12.19,0.34,0.02
+2031/32,2032-01-04,Serie A,Ciociaria,Home,L,António Ferreira,AM (C),true,0,81,81,7.79,0,0,false,false,1,1,6,41,32,0,2,1,11.28,0.28,1.36
+2031/32,2032-01-04,Serie A,Ciociaria,Home,L,Luigi Esposito,AM (R),true,0,55,55,6.66,0,0,false,false,5,3,2,25,23,0,1,0,7.77,0.44,0.02
+2031/32,2032-01-04,Serie A,Ciociaria,Home,L,Jesse Bisiwu,AM (L),true,0,69,69,7.32,0,1,false,false,5,1,3,41,35,1,2,1,9.78,0.19,0.59
+2031/32,2032-01-04,Serie A,Ciociaria,Home,L,Kevin Höög Jansson,DM,true,0,,90,6.88,0,0,true,false,1,0,3,47,42,0,3,2,11.63,0.02,0.4
+2031/32,2032-01-04,Serie A,Ciociaria,Home,L,Marcos Moreno,ST (C),true,0,55,55,6.39,0,0,false,false,2,2,4,16,13,0,0,0,7.2,1.05,0.28
+2031/32,2032-01-04,Serie A,Ciociaria,Home,L,Giovanni Di Bari,AM (R),false,55,,35,6.37,0,0,false,false,0,0,2,12,10,0,0,0,5.24,0,0.12
+2031/32,2032-01-04,Serie A,Ciociaria,Home,L,Angelo Gobbo,ST (C),false,55,,35,6.51,0,0,false,false,3,3,1,8,7,0,1,1,4.53,0.39,0.06
+2031/32,2032-01-04,Serie A,Ciociaria,Home,L,Wisdom Amey,D (C),false,69,,21,6.69,0,0,false,false,0,0,0,13,9,0,1,4,2.48,0,0
+2031/32,2032-01-04,Serie A,Ciociaria,Home,L,Francesco Cosentino,AM (L),false,69,,21,6.91,0,0,false,false,0,0,2,10,8,0,1,0,3.16,0,0.24
+2031/32,2032-01-04,Serie A,Ciociaria,Home,L,Mody Boune,D (R),false,72,,18,6.47,0,0,false,false,0,0,0,4,4,0,1,0,2.7,0,0
+2031/32,2032-01-11,Serie A,AS Roma,Away,L,Leonardo Consiglio,GK,true,0,,90,6.49,0,0,false,false,0,0,0,22,19,0,0,0,3.57,0,0
+2031/32,2032-01-11,Serie A,AS Roma,Away,L,Mattia Cappelletti,D (R),true,0,45,45,6.21,0,0,false,false,0,0,0,10,7,0,0,2,6.29,0,0
+2031/32,2032-01-11,Serie A,AS Roma,Away,L,Kale Zavalić,D (C),true,0,,90,6.19,0,0,false,false,0,0,0,35,29,1,1,2,8.87,0,0
+2031/32,2032-01-11,Serie A,AS Roma,Away,L,Sohaib Naïr,D (C),true,0,57,57,6.2,0,0,false,false,0,0,0,19,17,0,1,0,5.89,0,0
+2031/32,2032-01-11,Serie A,AS Roma,Away,L,Féder Rivas,D (L),true,0,,90,6.19,0,0,false,false,0,0,0,18,14,2,1,2,10.53,0,0
+2031/32,2032-01-11,Serie A,AS Roma,Away,L,Fernando,DM,true,0,,90,6.28,0,0,false,false,0,0,1,36,29,1,5,1,11.43,0,0
+2031/32,2032-01-11,Serie A,AS Roma,Away,L,Dani Fernández,AM (C),true,0,57,57,6.24,0,0,false,false,0,0,0,24,22,0,3,0,7.98,0,0
+2031/32,2032-01-11,Serie A,AS Roma,Away,L,Luigi Esposito,AM (R),true,0,45,45,6.4,0,0,false,false,1,1,0,22,15,0,1,0,6.46,0.07,0
+2031/32,2032-01-11,Serie A,AS Roma,Away,L,Francesco Cosentino,AM (L),true,0,57,57,6.11,0,0,false,false,1,1,0,11,8,1,2,1,8.68,0.08,0
+2031/32,2032-01-11,Serie A,AS Roma,Away,L,Kevin Höög Jansson,DM,true,0,,90,6.46,0,0,false,false,2,0,2,32,24,0,4,3,11.11,0.13,0.15
+2031/32,2032-01-11,Serie A,AS Roma,Away,L,Angelo Gobbo,ST (C),true,0,,90,6.84,0,1,false,false,0,0,1,33,31,2,4,0,11.92,0,0.27
+2031/32,2032-01-11,Serie A,AS Roma,Away,L,Giovanni Di Bari,,false,45,,45,6.86,1,0,false,false,1,1,1,18,13,0,0,0,5.77,0.27,0.09
+2031/32,2032-01-11,Serie A,AS Roma,Away,L,Mody Boune,D (R),false,45,,45,6.18,0,0,false,false,0,0,0,16,12,0,1,0,4.92,0,0
+2031/32,2032-01-11,Serie A,AS Roma,Away,L,Wisdom Amey,D (C),false,57,,33,6.57,0,0,false,false,0,0,0,6,6,0,0,0,2.83,0,0
+2031/32,2032-01-11,Serie A,AS Roma,Away,L,Alessandro Pietrelli,AM (C),false,57,,33,6.43,0,0,false,false,0,0,0,12,10,0,0,0,3.52,0,0
+2031/32,2032-01-11,Serie A,AS Roma,Away,L,Iker Doblas,AM (L),false,57,,33,6.55,0,0,false,false,0,0,0,11,8,1,1,0,3.78,0,0

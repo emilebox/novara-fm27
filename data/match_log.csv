@@ -1,0 +1,83 @@
+match_no,season,date,competition,opponent,venue,goals_for,goals_against,result,xg_for,xg_against,notes
+1,2029/30,2029-08-19,Italian Cup,Genoa,Away,1,3,L,,,Italian Cup first round exit
+2,2029/30,2029-08-26,Serie B,Cremonese,Away,1,1,D,,,Season opener
+3,2029/30,2029-08-29,Serie B,AC Monza,Home,0,1,L,,,
+4,2029/30,2029-09-02,Serie B,Pescara,Away,2,0,W,,,
+5,2029/30,2029-09-09,Serie B,Vicenza,Home,2,4,L,,,
+6,2029/30,2029-09-16,Serie B,Mantova,Away,1,2,L,1.47,2.3,D'Anna equaliser; first game of the new tactic
+7,2029/30,2029-09-23,Serie B,Palermo,Home,2,2,D,1.31,1.15,"Came back from 2-0 down; D'Anna, Pietrelli"
+8,2029/30,2029-10-14,Serie B,Benevento,Away,1,0,W,0.83,0.75,Pietrelli; first win with the new tactic
+9,2029/30,2029-10-21,Serie B,Padova,Home,1,2,L,0.57,2.24,Maccaroni off the bench; Carvajal debut
+10,2029/30,2029-10-24,Serie B,Zebre U23,Away,2,1,W,1.69,0.93,D'Anna 2 (PoM 8.35)
+11,2029/30,2029-10-28,Serie B,Arezzo,Home,1,2,L,1.45,1.6,Home defeat
+12,2029/30,2029-11-04,Serie B,Cittadella,Away,0,1,L,0.87,0.66,First game with the 4-1-4-1 defensive shape
+13,2029/30,2029-11-07,Serie B,Hellas Verona,Home,2,0,W,1.08,1.24,"Déme, Carvajal; Salles PoM"
+14,2029/30,2029-11-11,Serie B,Trento,Home,0,0,D,,,
+15,2029/30,2029-11-25,Serie B,Udinese,Away,0,5,L,0.4,1.93,Martín Tejón 3 assists
+16,2029/30,2029-12-02,Serie B,Bergamo U23,Home,0,0,D,0.8,,
+17,2029/30,2029-12-05,Serie B,Empoli FC,Away,0,3,L,1.73,1.95,
+18,2029/30,2029-12-09,Serie B,Blu-neri U23,Home,0,0,D,1.24,0.29,"13 corners, no goal"
+19,2029/30,2029-12-16,Serie B,Catanzaro,Away,0,0,D,,,
+20,2029/30,2029-12-23,Serie B,Pisa,Home,0,1,L,,,
+21,2029/30,2029-12-30,Serie B,AC Monza,Away,0,2,L,0.42,,Eighth game without a goal
+22,2029/30,2030-01-13,Serie B,Cremonese,Home,1,0,W,,1.48,Burlacu goal and PoM; drought over
+23,2029/30,2030-01-20,Serie B,Pescara,Home,4,1,W,,,
+24,2029/30,2030-01-27,Serie B,Vicenza,Away,0,5,L,0.27,2.88,Šimić missing
+25,2029/30,2030-02-03,Serie B,Mantova,Home,0,1,L,,,Switched to Plan B (4-2-2-2) at half-time
+26,2029/30,2030-02-10,Serie B,Palermo,Away,1,4,L,,,
+27,2029/30,2030-02-17,Serie B,Benevento,Home,0,0,D,0.65,0.48,Their keeper Gemello was player of the match
+28,2029/30,2030-02-24,Serie B,Padova,Away,2,2,D,0.58,2.02,"Cappelletti, D'Anna; Salles injured"
+29,2029/30,2030-03-01,Serie B,Zebre U23,Home,0,2,L,0.35,2.19,Overrun by their two attacking midfielders
+30,2029/30,2030-03-10,Serie B,Arezzo,Away,2,0,W,1.65,0.84,"D'Anna, Pietrelli; Giacomel clean sheet; Aiello sent off 83'"
+31,2029/30,2030-03-17,Serie B,Cittadella,Home,2,2,D,1.41,1.8,"Gil, Pietrelli; conceded a penalty and a 91st-minute equaliser"
+32,2029/30,2030-03-31,Serie B,Hellas Verona,Away,2,1,W,1.66,0.53,"Gil 42', D'Anna 46' (Di Bari assist); Giacomel in goal"
+33,2029/30,2030-04-07,Serie B,Trento,Away,1,0,W,1.54,0.75,Third away win in a row; Cappelletti PoM; no bookings
+34,2029/30,2030-04-14,Serie B,Udinese,Home,1,0,W,1.11,1.21,D'Anna 13' (Yáñez assist); beat the leaders; closing-out three-man midfield
+35,2029/30,2030-04-22,Serie B,Bergamo U23,Away,1,1,D,1.25,1.00,Unbeaten in five
+36,2029/30,2030-04-28,Serie B,Empoli FC,Home,0,1,L,,,De Santis 12' for Empoli; xG 0.42–0.96 at half-time
+37,2029/30,2030-05-05,Serie B,Blu-neri U23,Away,1,1,D,0.08,0.88,D'Anna 65'; Fágner equalised 74'
+38,2029/30,2030-05-09,Serie B,Catanzaro,Home,2,2,D,2.47,0.95,Di Bari 2 (8.6); equaliser conceded 79'
+39,2029/30,2030-05-17,Serie B,Pisa,Away,0,1,L,0.30,1.45,Janitzek header 38'; finished 14th on 42 points
+24,2030/31,2031-01-12,Serie B,Cesena FC,Home,3,4,L,1.99,2.39,"Leone 2' (Cappelletti), Luongo 42' (Cosentino) 88'; Cesena FC: Giulini 24', Vesi 36' (Bonsignori Goggi) 66' (Giulini) 68' (Bedini); PoM Vesi (9.6) for Cesena FC"
+25,2030/31,2031-01-19,Serie B,Blu-neri U23,Home,4,1,W,2.99,0.95,"Leone 1' (Di Bari), Luongo 63' (Di Bari), Cosentino 70' (Di Bari), Moreno 83' (Di Bari); Blu-neri U23: Bonfanti 88' (Bosio); PoM Di Bari (10.0)"
+26,2030/31,2031-01-26,Serie B,Foggia,Away,0,1,L,0.76,1.57,Foggia: Cissé 18' (Ossola); PoM Cissé (7.9) for Foggia
+27,2030/31,2031-02-02,Serie B,Pescara,Home,2,1,W,1.75,0.52,"Gori 44' (Cosentino), Esposito 80' (Fernando); Pescara: Valzania 83' (Bozino); PoM Fernando (7.7)"
+28,2030/31,2031-02-09,Serie B,Cremonese,Away,0,1,L,1.55,2.12,Cremonese: Vitinha 90' (Pontisso); PoM Keller (7.8) for Cremonese
+29,2030/31,2031-02-16,Serie B,Verona,Home,0,1,L,0.81,0.98,Verona: Fustini 17' (Pereira); PoM Pereira (8.4) for Verona
+30,2030/31,2031-02-23,Serie B,Cosenza,Away,0,0,D,1.28,0.88,PoM Rizzo (7.7) for Cosenza
+31,2030/31,2031-03-02,Serie B,Palermo,Home,2,1,W,3.29,1.44,"Cosentino 13', Luongo 88' (Essakkati); Palermo: Samba 52' (Seelt); PoM Essakkati (8.2)"
+32,2030/31,2031-03-09,Serie B,Mantova,Away,1,0,W,1.54,0.01,Ortu 63' (Di Bari); PoM Di Bari (8.1)
+33,2030/31,2031-03-16,Serie B,Parma Calcio,Home,2,3,L,1.26,1.85,"Leone 11' (Di Bari), Höög Jansson 49' (Leone); Parma Calcio: Gil 15' (og), Bilili Bekoe 73' (Domínguez), Fabbian 95' (Bilili Bekoe); PoM Fabbian (8.3) for Parma Calcio"
+34,2030/31,2031-03-21,Serie B,Empoli FC,Away,0,0,D,0.61,0.22,PoM Raffaelli (7.5)
+35,2030/31,2031-04-06,Serie B,Bergamo U23,Home,3,1,W,2.63,1.33,"Sánchez 62' (Cosentino), Leone 64' (Di Bari), Moreno 87' (Essakkati); Bergamo U23: Vanoli 10' (pen); PoM Cosentino (8.0)"
+36,2030/31,2031-04-14,Serie B,Zebre U23,Away,3,1,W,2.37,1.08,"Leone 21' (Luongo), Cosentino 25' (Luongo), Gil 33' (pen); Zebre U23: Salvai 18' (Elimoghale); PoM Leone (7.9)"
+37,2030/31,2031-04-21,Serie B,Catanzaro,Home,1,0,W,2.09,1.39,Di Bari 34' (Essakkati); PoM Cappelletti (7.6)
+38,2030/31,2031-04-27,Serie B,Laguna,Away,3,2,W,2.32,1.86,"Ortu 2' (Di Bari) 28' (Essakkati), Moreno 31' (Di Bari); Laguna: Deniz 15', Casale 52' (Oristanio); PoM Di Bari (9.4)"
+39,2030/31,2031-05-04,Serie B,SSC Bari,Home,1,1,D,1.14,1.09,Leone 33' (Di Bari); SSC Bari: Presicce 41' (Trimboli); PoM Leone (7.5)
+40,2030/31,2031-05-08,Serie B,AC Monza,Away,2,1,W,1.51,1.85,"Luongo 8' (Di Bari), Leone 48' (Di Bari); AC Monza: Prisco 5' (Gómez); PoM Di Bari (8.4)"
+41,2030/31,2031-05-16,Serie B,Padova,Away,1,1,D,0.62,0.57,Ortu 48' (Moreno); Padova: Seghetti 42' (Fusiello); PoM Raffaelli (7.6)
+42,2030/31,2031-05-20,Serie B play-offs,Palermo,Home,2,1,W,1.54,2.44,"Preliminary Round. Ortu 11' (Di Bari), Luongo 96' (Gori); Palermo: Samba 81' (Loyola); PoM Gori (8.1)"
+43,2030/31,2031-05-24,Serie B play-offs,Cremonese,Home,1,0,W,2.51,0.82,Semi-final 1st leg. Leone 23' (Di Bari); PoM Di Bari (8.1)
+44,2030/31,2031-05-28,Serie B play-offs,Cremonese,Away,2,1,W,1.06,1.37,"Semi-final 2nd leg, won 3-1 on aggregate. Ortu 4' (Di Bari), Leone 35' (Raffaelli); Cremonese: Santos 66' (Bernhardsson); PoM Bernhardsson (8.1) for Cremonese"
+45,2030/31,2031-06-02,Serie B play-offs,Padova,Home,2,1,W,2.34,0.27,"Final 1st leg. Leone 1' (Di Bari), Cosentino 56'; Padova: Schmetgens 66' (Zuelli); PoM Di Bari (7.6)"
+46,2030/31,2031-06-07,Serie B play-offs,Padova,Away,1,0,W,0.71,1.36,"Final 2nd leg, won 3-1 on aggregate. Leone 25' (Di Bari); PoM Consiglio (7.8)"
+1,2031/32,2031-08-16,Italian Cup,SSC Bari,Home,1,5,L,1.14,1.56,"First Round. Gobbo 12' (Cosentino); SSC Bari: Trimboli 11' (Chavarría), Petkov 54' (Sylla), Rijkhoff 57' (Sylla) 64' (Chavarría), Keller 85' (Fioravanti); PoM Rijkhoff (8.9) for SSC Bari"
+2,2031/32,2031-08-23,Serie A,Bologna,Away,4,1,W,1.53,1.07,"Gobbo 18' (Fernández) 64' (Liberto), Pietrelli 58' (Cosentino), Moreno 81' (Esposito); Bologna: O'Riley 69' (Pafundi); PoM Gobbo (7.8)"
+3,2031/32,2031-08-30,Serie A,Parma Calcio,Home,0,2,L,1.52,1.34,"Parma Calcio: Soglo 49' (Fabbian), Kalogeropoulos 56' (Soglo); PoM Soglo (8.3) for Parma Calcio"
+4,2031/32,2031-09-03,Serie A,Torino,Away,2,3,L,1.51,1.63,"Moreno 65' (Cosentino) 70' (Pietrelli); Torino: Carvalho 1' (Sauer) 42' (İlkhan), Dellavalle 64' (Mandragora); PoM Moreno (8.2)"
+5,2031/32,2031-09-08,Serie A,Sassuolo,Home,3,1,W,1.79,1.04,"Gobbo 48' (Pietrelli), Esposito 85' (Moreno), Zavalić 91' (Esposito); Sassuolo: Rao 73' (Rieder); PoM Esposito (7.6)"
+6,2031/32,2031-09-15,Serie A,Udinese,Away,0,5,L,0.57,3.61,"Udinese: Sule 18' (Berti) 32' (Saidi), Berti 60' (Sule) 79' (pen), Reverson 83'; PoM Sule (8.9) for Udinese"
+7,2031/32,2031-09-20,Serie A,Lago,Home,2,2,D,0.67,2.97,"Gobbo 16' (Cosentino), Ferreira 63' (Gobbo); Lago: Liberali 23' (Yarmoliuk), Mastantuono 74' (Yarmoliuk); PoM Yarmoliuk (8.3) for Lago"
+8,2031/32,2031-10-12,Serie A,Parthenope,Away,3,6,L,1.95,2.90,"Cappelletti 43' (Cosentino), Gobbo 56' (Cosentino), Ferreira 77' (pen); Parthenope: McTominay 6' (Højlund) 45' (Gilmour), Højlund 23' (Olmo) 42' (Minteh) 69' (Santos), Olmo 62' (McTominay); PoM Højlund (9.9) for Parthenope"
+9,2031/32,2031-10-15,Serie A,Bergamo,Home,1,2,L,0.44,1.10,"Gobbo 56' (Zavalić); Bergamo: Ouattara 29' (Perillo), Osman 92'; PoM Osman (7.7) for Bergamo"
+10,2031/32,2031-10-18,Serie A,Juventus,Away,1,5,L,1.22,2.57,"Gil 61'; Juventus: Alajbegović 4' 31' (pen), Adžić 13' (Openda), Thuram 52' (Alajbegović), González 69' (Presicce); PoM Alajbegović (9.1) for Juventus"
+11,2031/32,2031-10-26,Serie A,Genoa,Home,2,2,D,1.58,0.82,"Bisiwu 9' (Ferreira), Gobbo 32' (Di Bari); Genoa: Shpendi 28' (Otoa), Yohanna 93' (Abazi); PoM Yohanna (8.0) for Genoa"
+12,2031/32,2031-10-31,Serie A,Celesti,Away,1,5,L,1.50,1.07,"Ferreira 54' (Cosentino); Celesti: Taylor 33' (Isaksen) 46' (Mayulu), Nwaneri 39' (Chupe), Doig 49' (Taylor), Prati 75' (Taylor); PoM Taylor (9.8) for Celesti"
+13,2031/32,2031-11-09,Serie A,Cagliari,Home,3,1,W,1.05,0.66,"Gil 10' (Di Bari), Di Bari 37' (Cappelletti), Bisiwu 84' (Di Bari); Cagliari: Benedini 60'; PoM Di Bari (8.9)"
+14,2031/32,2031-11-23,Serie A,Pisa,Away,1,1,D,1.43,1.51,Gobbo 22' (Rivas); Pisa: Verkooijen 89' (Candelari); PoM Candelari (8.0) for Pisa
+15,2031/32,2031-11-30,Serie A,Blu-neri Milano,Home,0,3,L,0.71,2.57,"Blu-neri Milano: Fágner 25' (Casadó), Zechiël 31' (Martínez), Martínez 51' (pen); PoM El Hilali (7.7) for Blu-neri Milano"
+16,2031/32,2031-12-08,Serie A,Casciavit,Away,1,2,L,1.16,2.40,"Ferreira 5' (Esposito); Casciavit: Zekovic 8' (Moreira), Suzuki 22' (pen); PoM Moreira (7.7) for Casciavit"
+17,2031/32,2031-12-14,Serie A,Verona,Home,2,0,W,1.21,0.44,"Moreno 22' (Rivas), Esposito 43'; PoM Rivas (8.2)"
+18,2031/32,2031-12-21,Serie A,Fiorentina,Away,0,5,L,1.35,2.34,"Fiorentina: Zalewski 3' (Ndour), Bakayoko 5' (Atta) 28' (Atta) 46' (Zalewski), Pejčinović 15' (Atta); PoM Bakayoko (9.8) for Fiorentina"
+19,2031/32,2032-01-04,Serie A,Ciociaria,Home,1,2,L,3.39,2.75,"Zavalić 47' (Bisiwu); Ciociaria: Kvernadze 29' (Dorval), El Azzouzi 88' (Ličina); PoM Delavallée (8.3) for Ciociaria"
+20,2031/32,2032-01-11,Serie A,AS Roma,Away,1,6,L,0.55,3.02,"Di Bari 71' (Gobbo); AS Roma: Rodrygo 13' (Koné) 48' (Wesley) 69' (pen), Havertz 18' (Garnacho), Garnacho 21' (Rodrygo), Koné 56' (Garnacho); PoM Rodrygo (9.6) for AS Roma"

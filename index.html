@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b1423">
+<title>Novara FM27 career dashboard</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="site-msg" id="site-msg" role="status">Loading the dashboard…</p>
+<div id="site" hidden>
+<div class="nv" id="nv">
+  <header class="nv-mast" id="top">
+    <div class="nv-brand">
+      <svg class="nv-crest" viewBox="0 0 52 60" aria-hidden="true"><path d="M26 2 L49 9 V30 C49 45 38 54 26 58 C14 54 3 45 3 30 V9 Z" fill="#ffffff" stroke="#4da3ff" stroke-width="2.5"/><path d="M26 2 L49 9 V30 C49 45 38 54 26 58 Z" fill="#2f6fd6"/><text x="26" y="38" text-anchor="middle" font-family="NV Barlow, Arial Narrow, sans-serif" font-weight="700" font-size="24" fill="#0b1423" stroke="#ffffff" stroke-width=".6">N</text></svg>
+      <div>
+        <h1 class="nv-title">Novara FC</h1>
+        <p class="nv-tag">FM27 career companion</p>
+      </div>
+    </div>
+    <div class="nv-find"><input id="find-box" type="search" placeholder="Find a player, club or season" aria-label="Find a player, club or season" autocomplete="off"><ul data-draw="find" data-source="player_register match_log league_seasons"></ul></div>
+    <div class="nv-season"><small>Season</small><b data-draw="season" data-source="kpis" data-field="season" data-row="0" class="dash-skeleton">—</b></div>
+  </header>
+
+  <nav class="nv-tabs" aria-label="Sections">
+    <button class="nv-tab is-on" data-tab="overview" aria-controls="overview">Overview</button>
+    <button class="nv-tab" data-tab="squad" aria-controls="squad">Squad</button>
+    <button class="nv-tab" data-tab="matches" aria-controls="matches">Matches</button>
+    <button class="nv-tab" data-tab="league" aria-controls="league">League</button>
+    <button class="nv-tab" data-tab="transfers" aria-controls="transfers">Transfers</button>
+    <button class="nv-tab" data-tab="scouting" aria-controls="scouting">Scouting</button>
+    <button class="nv-tab" data-tab="manager" aria-controls="manager">Manager</button>
+  </nav>
+
+  <!-- OVERVIEW -->
+  <section class="nv-page" id="overview">
+    <div class="nv-grid-2">
+      <article class="nv-paper" id="gazzetta" data-open="match:latest" tabindex="0" role="button" data-source="match_log">
+        <div class="nv-paper-top"><span>La Gazzetta di Novara</span><span data-draw="gz_date">—</span></div>
+        <h2 class="nv-paper-h" data-draw="gz_head">—</h2>
+        <p class="nv-paper-p" data-draw="gz_body">—</p>
+        <div class="nv-paper-foot"><span data-draw="gz_foot">—</span><span>Open the match ›</span></div>
+      </article>
+      <article class="nv-spot" id="spotlight" data-open="player:topscorer" tabindex="0" role="button" data-source="kpis season_now">
+        <div class="nv-spot-body">
+          <p class="nv-kicker">Player spotlight · top scorer</p>
+          <span class="nv-spot-ghost" aria-hidden="true" data-draw="sp_ghost"></span>
+          <p class="nv-spot-first" data-draw="sp_first">—</p>
+          <p class="nv-spot-last" data-draw="sp_last" data-source="kpis" data-field="top_scorer" data-row="0">—</p>
+          <p class="nv-spot-sub">Goals for the club this season</p>
+        </div>
+        <div class="nv-spot-band"><span>Novara FC</span><span data-draw="sp_pos" data-source="kpis" data-field="top_scorer_position" data-row="0">—</span></div>
+        <div class="nv-spot-foot">
+          <div><b data-draw="sp_goals" data-source="kpis" data-field="top_scorer_goals" data-row="0">—</b><small>Goals</small></div>
+          <div><b data-draw="sp_apps" data-source="kpis" data-field="top_scorer_apps" data-row="0">—</b><small>Appearances</small></div>
+          <div><b data-draw="sp_rating" data-source="kpis" data-field="top_scorer_rating" data-row="0">—</b><small>Avg rating</small></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="nv-tiles" id="ov-tiles">
+      <div class="nv-tile" data-open="season:current" tabindex="0" role="button"><p class="nv-tile-l">League position</p><p class="nv-tile-n is-accent" data-draw="l_pos" data-source="league_now" data-field="position" data-row="0">—</p><p class="nv-tile-s" data-draw="l_pos_s" data-source="league_now" data-field="last_season_position" data-row="0">—</p></div>
+      <div class="nv-tile" data-open="season:current" tabindex="0" role="button"><p class="nv-tile-l">Points</p><p class="nv-tile-n" data-draw="l_pts" data-source="league_now" data-field="points" data-row="0">—</p><p class="nv-tile-s"><span data-draw="l_ppg" data-source="league_now" data-field="ppg" data-row="0">—</span> a game · last season <span data-draw="l_ppg_last" data-source="league_now" data-field="last_season_ppg" data-row="0">—</span></p></div>
+      <div class="nv-tile" data-open="season:current" tabindex="0" role="button"><p class="nv-tile-l">League W-D-L</p><p class="nv-tile-n" data-draw="l_rec" data-source="league_now" data-field="record" data-row="0">—</p><p class="nv-tile-s">Goals <span data-draw="l_gf" data-source="league_now" data-field="goals_for" data-row="0">—</span> for, <span data-draw="l_ga" data-source="league_now" data-field="goals_against" data-row="0">—</span> against</p></div>
+      <div class="nv-tile" data-open="season:current" tabindex="0" role="button"><p class="nv-tile-l">xG per game</p><p class="nv-tile-n"><span data-draw="ms_xgf" data-source="match_summary" data-field="xg_for_avg" data-row="0">—</span></p><p class="nv-tile-s">For, against <span data-draw="ms_xga" data-source="match_summary" data-field="xg_against_avg" data-row="0">—</span> · league games where recorded</p></div>
+    </div>
+    <p class="nv-note">Press any match, player, season or opponent to open its own page. League figures are from the <span data-draw="l_asof" data-source="league_now" data-field="as_of" data-row="0">—</span> table.</p>
+
+    <div class="nv-rule"><h2>Recent matches</h2><button class="nv-link" data-goto="matches">All results →</button></div>
+    <div class="nv-strip" id="recent-strip" data-draw="recent" data-source="match_log"></div>
+
+    <div class="nv-grid-3" id="ov-status">
+      <div class="nv-panel" id="ov-next">
+        <div class="nv-panel-h"><h3><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Next fixtures</h3><button class="nv-link" data-goto="matches" data-goto-group="fixtures">↗</button></div>
+        <ul class="nv-list" data-draw="ov_next" data-source="fixtures_now"></ul>
+      </div>
+      <div class="nv-panel" id="ov-avail">
+        <div class="nv-panel-h"><h3><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>Unavailable</h3><button class="nv-link" data-goto="squad" data-goto-group="fitness">↗</button></div>
+        <ul class="nv-list" data-draw="ov_avail" data-source="fitness_now"></ul>
+      </div>
+      <div class="nv-panel" id="ov-board">
+        <div class="nv-panel-h"><h3><svg viewBox="0 0 24 24"><path d="M4 20V10l8-6 8 6v10z"/><path d="M9 20v-6h6v6"/></svg>Board and money</h3><button class="nv-link" data-goto="manager">↗</button></div>
+        <p style="margin:0 0 12px" data-draw="cl_board" data-source="club_now" data-field="board_confidence" data-row="0">—</p>
+        <p class="nv-kicker">Expectations</p>
+        <p class="nv-note" style="margin:4px 0 12px" data-draw="cl_expect" data-source="club_now" data-field="league_expectation" data-row="0">—</p>
+        <div class="nv-wdl">
+          <div><b data-draw="cl_balance" data-source="club_now" data-field="balance_gbp" data-row="0">—</b><small>Balance</small></div>
+          <div><b data-draw="cl_transfer" data-source="club_now" data-field="transfer_budget_gbp" data-row="0">—</b><small>Transfer budget</small></div>
+        </div>
+        <p class="nv-note" style="margin-top:10px">Wages: <span data-draw="cl_wages" data-source="club_now" data-field="wage_bill_weekly_gbp" data-row="0">—</span></p>
+      </div>
+    </div>
+
+    <div class="nv-grid-3">
+      <div class="nv-panel" id="ov-manager">
+        <div class="nv-panel-h"><h3><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Manager</h3><button class="nv-link" data-goto="manager">↗</button></div>
+        <div class="nv-mgr"><div class="nv-mgr-badge">NOV</div><div><p class="nv-kicker">Novara FC</p><p class="nv-mgr-name">Current manager</p><p class="nv-kicker">Appointed 2026/27</p></div></div>
+        <p style="margin:14px 0 0"><span class="nv-big" data-draw="mr_p" data-source="manager_record" data-field="games" data-row="0">—</span> <span class="nv-note" style="display:inline">competitive matches</span></p>
+        <div class="nv-wdl">
+          <div><b class="nv-c-w" data-draw="mr_w" data-source="manager_record" data-field="won" data-row="0">—</b><small>Wins</small></div>
+          <div><b class="nv-c-d" data-draw="mr_d" data-source="manager_record" data-field="drawn" data-row="0">—</b><small>Draws</small></div>
+          <div><b class="nv-c-l" data-draw="mr_l" data-source="manager_record" data-field="lost" data-row="0">—</b><small>Losses</small></div>
+        </div>
+        <div class="nv-wdlbar" data-draw="mr_bar" data-source="manager_record"></div>
+      </div>
+      <div class="nv-panel" id="ov-honours">
+        <div class="nv-panel-h"><h3><svg viewBox="0 0 24 24"><path d="M7 4h10v4a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8M9 17h6"/></svg>Honours</h3><button class="nv-link" data-goto="manager">↗</button></div>
+        <ul class="nv-list" data-draw="honours" data-source="league_history"></ul>
+        <p class="nv-empty" style="margin-top:10px">No trophies under the current manager yet. Club honours overall: 6 major league titles and 1 major cup, the last a Serie D Grp. A title in 2022.</p>
+      </div>
+      <div class="nv-panel" id="ov-transfers">
+        <div class="nv-panel-h"><h3><svg viewBox="0 0 24 24"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg>Recent transfers</h3><button class="nv-link" data-goto="transfers">↗</button></div>
+        <ul class="nv-list" data-draw="tr_recent" data-source="transfers"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SQUAD -->
+  <section class="nv-page" id="squad" hidden>
+    <div class="nv-pagehead">
+      <h2 class="nv-pagetitle">Our squad</h2>
+    </div>
+    <div class="nv-subtabs" role="group" aria-label="Squad views">
+      <button class="nv-subtab is-on" data-group="players" aria-pressed="true">Players</button>
+      <button class="nv-subtab" data-group="form" aria-pressed="false">Form</button>
+      <button class="nv-subtab" data-group="underlying" aria-pressed="false">Underlying numbers</button>
+      <button class="nv-subtab" data-group="fitness" aria-pressed="false">Fitness</button>
+      <button class="nv-subtab" data-group="contracts" aria-pressed="false">Contracts</button>
+      <button class="nv-subtab" data-group="attributes" aria-pressed="false">Attributes</button>
+      <button class="nv-subtab" data-group="totals" aria-pressed="false">Season totals</button>
+      <button class="nv-subtab" data-group="history" aria-pressed="false">Past squads</button>
+    </div>
+    <div class="nv-group" data-group="players">
+    <div class="nv-chips" role="group" aria-label="Filter by position">
+        <button class="nv-chip is-on" data-pos="ALL">All</button>
+        <button class="nv-chip" data-pos="GK">Goalkeepers</button>
+        <button class="nv-chip" data-pos="DEF">Defenders</button>
+        <button class="nv-chip" data-pos="MID">Midfielders</button>
+        <button class="nv-chip" data-pos="FWD">Forwards</button>
+      </div>
+    <p class="nv-note">Stats from the <span data-draw="snapdate" data-source="kpis" data-field="snapshot_date" data-row="0">—</span> squad snapshot. Attribute bars are averages on FM's 1–20 scale (goalkeeping in place of technical for keepers). Faded cards are players who have since left.</p>
+    <div class="nv-cards" id="squad-cards" data-draw="cards" data-source="squad_cards"></div>
+
+    <div class="nv-rule"><h2>Goal contributions</h2></div>
+    <div class="nv-panel" id="contrib-card">
+      <div class="nv-legend"><span><i class="nv-sw" style="background:var(--accent)"></i>Goals</span><span><i class="nv-sw" style="background:#ffffff"></i>Assists</span></div>
+      <div class="nv-chart" id="contrib-chart" data-draw="contrib" data-source="season_now" style="min-height:200px"></div>
+    </div>
+    </div>
+    <div class="nv-group" data-group="form" hidden>
+    <div class="nv-rule"><h2>Form, match by match</h2></div>
+    <p class="nv-note">This season's line-ups from the plugin's match files. The coloured boxes are the last eight match ratings, oldest first (press one to open the match): green 7.5+, blue 7.0+, pale 6.5+, red below 6.5.</p>
+    <div class="nv-tablewrap">
+      <table class="nv-table" id="form-table" data-source="form_now" data-row-key="player">
+        <thead><tr><th class="nv-l" data-field="player">Player</th><th class="nv-l" data-field="position">Played as</th><th data-field="apps">Apps</th><th data-field="minutes">Mins</th><th data-field="avg_rating">Avg</th><th class="nv-l" data-field="last8">Last 8</th><th data-field="goals">Gls</th><th data-field="assists">Ast</th><th data-field="xg">xG</th><th data-field="xa">xA</th><th data-field="key_passes_p90">Key passes /90</th></tr></thead>
+        <tbody data-draw="formrows"></tbody>
+      </table>
+    </div>
+    </div>
+    <div class="nv-group" data-group="underlying" hidden>
+    <div class="nv-rule"><h2>Underlying numbers</h2></div>
+    <p class="nv-note">Season totals from the <span data-draw="adv_asof" data-source="adv_now" data-field="snapshot_date" data-row="0">—</span> snapshot, per 90 minutes where it says /90, all competitions, Novara only. The last column is clean sheets and save % for keepers, or mistakes leading to goals for everyone else.</p>
+    <div class="nv-tablewrap">
+      <table class="nv-table" id="adv-table" data-source="adv_now" data-row-key="player">
+        <thead><tr><th class="nv-l" data-field="player">Player</th><th class="nv-l" data-field="position">Pos</th><th data-field="minutes">Mins</th><th data-field="xg">xG</th><th data-field="xa">xA</th><th data-field="shots_p90">Shots /90</th><th data-field="key_passes_p90">Key passes /90</th><th data-field="chances_created_p90">Chances /90</th><th data-field="pass_completion_pct">Pass %</th><th data-field="progressive_passes_p90">Prog. passes /90</th><th data-field="dribbles_p90">Dribbles /90</th><th data-field="tackles_p90">Tackles won /90</th><th data-field="tackle_success_pct">Tackle %</th><th data-field="interceptions_p90">Interceptions /90</th><th data-field="headers_won_pct">Headers %</th><th data-field="distance_per_90_km">Km /90</th><th data-field="clean_sheets">CS / saves or errors</th></tr></thead>
+        <tbody data-draw="advrows"></tbody>
+      </table>
+    </div>
+    </div>
+    <div class="nv-group" data-group="fitness" hidden>
+    <div class="nv-rule"><h2>Fitness and availability</h2></div>
+    <p class="nv-note">From the <span data-draw="fit_asof" data-source="fitness_now" data-field="as_of" data-row="0">—</span> snapshot. Condition under 85% and sharpness under 70% are in red.</p>
+    <div class="nv-tablewrap">
+      <table class="nv-table" id="fit-table" data-source="fitness_now" data-row-key="player">
+        <thead><tr><th class="nv-l" data-field="player">Player</th><th class="nv-l" data-field="position">Pos</th><th data-field="condition_pct">Condition</th><th data-field="match_sharpness_pct">Sharpness</th><th class="nv-l" data-field="morale">Morale</th><th class="nv-l" data-field="injury">Injury or ban</th><th class="nv-l" data-field="injury_return">Expected back</th></tr></thead>
+        <tbody data-draw="fitrows"></tbody>
+      </table>
+    </div>
+    </div>
+    <div class="nv-group" data-group="contracts" hidden>
+    <div class="nv-rule"><h2>Contracts and value</h2></div>
+    <p class="nv-note">Soonest expiry first. Months left under a year are in red. Value is the middle of FM's range.</p>
+    <div class="nv-tablewrap">
+      <table class="nv-table" id="contract-table" data-source="contracts_now" data-row-key="player">
+        <thead><tr><th class="nv-l" data-field="player">Player</th><th class="nv-l" data-field="position">Pos</th><th data-field="age">Age</th><th class="nv-l" data-field="squad_status">Squad status</th><th data-field="wage_weekly_gbp">Wage /wk</th><th data-field="contract_expires">Expires</th><th data-field="months_left">Months left</th><th data-field="release_clause_gbp">Release clause</th><th data-field="value_gbp">Value</th><th class="nv-l" data-field="personality">Personality</th><th class="nv-l" data-field="nationality">Nationality</th></tr></thead>
+        <tbody data-draw="contractrows"></tbody>
+      </table>
+    </div>
+    </div>
+    <div class="nv-group" data-group="attributes" hidden>
+    <div class="nv-rule"><h2>Current squad and attribute changes</h2></div>
+    <p class="nv-note">From the <span data-draw="next_label" data-source="squad_next" data-field="export_label" data-row="0">—</span> attribute export. Highlighted rows are players who weren't in the previous export. Change is the sum of every attribute's movement since the previous export (staying players only).</p>
+    <div class="nv-tablewrap">
+      <table class="nv-table" id="next-squad" data-source="squad_next" data-row-key="player">
+        <thead><tr><th class="nv-l" data-field="player">Player</th><th class="nv-l" data-field="slot">Position / slot</th><th class="nv-l" data-field="status">Status</th><th class="nv-l" data-field="last_position">Last season's position</th><th data-field="tech_or_gk">Tech/GK</th><th data-field="mental">Mental</th><th data-field="physical">Physical</th><th data-field="change">Change</th></tr></thead>
+        <tbody data-draw="nextrows"></tbody>
+      </table>
+    </div>
+    </div>
+    <div class="nv-group" data-group="totals" hidden>
+    <div class="nv-rule"><h2>Season totals</h2></div>
+    <div class="nv-tablewrap">
+      <table class="nv-table" id="squad-table" data-source="season_now" data-row-key="player">
+        <thead><tr>
+          <th class="nv-sort" data-field="player" data-k="player">Player</th>
+          <th class="nv-sort nv-l" data-field="position" data-k="position">Position</th>
+          <th class="nv-sort" data-field="apps" data-k="apps">Apps</th>
+          <th class="nv-sort" data-field="sub_apps" data-k="sub_apps">Sub</th>
+          <th class="nv-sort" data-field="minutes" data-k="minutes" aria-sort="descending">Mins</th>
+          <th class="nv-sort" data-field="goals" data-k="goals">Gls</th>
+          <th class="nv-sort" data-field="assists" data-k="assists">Ast</th>
+          <th class="nv-sort" data-field="avg_rating" data-k="avg_rating">Rating</th>
+          <th class="nv-sort" data-field="pom" data-k="pom">PoM</th>
+          <th class="nv-sort" data-field="game_win_pct" data-k="game_win_pct">Win %</th>
+          <th class="nv-sort" data-field="tech_or_gk" data-k="tech_or_gk">Tech/GK</th>
+          <th class="nv-sort" data-field="mental" data-k="mental">Mental</th>
+          <th class="nv-sort" data-field="physical" data-k="physical">Physical</th>
+        </tr></thead>
+        <tbody data-draw="squad"></tbody>
+      </table>
+    </div>
+    </div>
+    <div class="nv-group" data-group="history" hidden>
+    <div class="nv-rule" id="season-squads-head"><h2>Squads by season</h2></div>
+    <div class="nv-pagehead" id="season-squads-pick">
+      <p class="nv-note">Every player registered with Novara in a season under the current manager, including loans in and out and players who left during it. Pick a season:</p>
+      <select class="dash-select" id="hist-season-sel" data-draw="hist_season" data-source="squad_seasons" aria-label="Season"></select>
+    </div>
+    <p class="nv-note" data-draw="hist_cov" data-source="squad_seasons">—</p>
+    <div class="nv-tablewrap">
+      <table class="nv-table" id="season-squads" data-source="squad_seasons" data-row-key="season,player">
+        <thead><tr><th class="nv-l" data-field="player">Player</th><th class="nv-l" data-field="position">Position</th><th class="nv-l" data-field="status">That season</th><th data-field="apps">Apps</th><th data-field="goals">Gls</th><th data-field="assists">Ast</th><th data-field="avg_rating">Rating</th><th data-field="minutes">Mins</th><th class="nv-l" data-field="source">From</th></tr></thead>
+        <tbody data-draw="histrows"></tbody>
+      </table>
+    </div>
+
+    <div class="nv-rule" id="player-register-head"><h2>Every player under the current manager</h2></div>
+    <p class="nv-note">Everyone who appears in a season's squad above, current players first. Joined and left come from the transfer history. Apps, goals and assists add up only the seasons that have stats (last column), so 2026/27 to 2028/29 aren't counted, apart from Burlacu's career page. Seasons before the current manager arrived in 2026/27 aren't covered: there are no squad records for them here.</p>
+    <div class="nv-tablewrap">
+      <table class="nv-table" id="player-register" data-source="player_register" data-row-key="player">
+        <thead><tr><th class="nv-l" data-field="player">Player</th><th class="nv-l" data-field="position">Position</th><th class="nv-l" data-field="status">Now</th><th class="nv-l" data-field="first_season">Seasons at Novara</th><th data-field="seasons">No.</th><th class="nv-l" data-field="joined">Joined</th><th class="nv-l" data-field="left">Left</th><th data-field="apps">Apps</th><th data-field="goals">Gls</th><th data-field="assists">Ast</th><th data-field="stat_seasons">Seasons with stats</th></tr></thead>
+        <tbody data-draw="registerrows"></tbody>
+      </table>
+    </div>
+    </div>
+  </section>
+
+  <!-- MATCHES -->
+  <section class="nv-page" id="matches" hidden>
+    <div class="nv-pagehead"><h2 class="nv-pagetitle">Matches</h2><p class="nv-note">Every competitive game of the latest season. Press a match for its line-up, ratings and stats.</p></div>
+    <div class="nv-subtabs" role="group" aria-label="Match views">
+      <button class="nv-subtab is-on" data-group="results" aria-pressed="true">Results</button>
+      <button class="nv-subtab" data-group="teamstats" aria-pressed="false">Team stats</button>
+      <button class="nv-subtab" data-group="fixtures" aria-pressed="false">Fixtures</button>
+      <button class="nv-subtab" data-group="timeline" aria-pressed="false">Timeline</button>
+    </div>
+    <div class="nv-group" data-group="results">
+    <div class="nv-tiles">
+      <div class="nv-tile"><p class="nv-tile-l">League record (W-D-L)</p><p class="nv-tile-n" data-draw="ms_rec" data-source="match_summary" data-field="record" data-row="0">—</p><p class="nv-tile-s"><span data-draw="ms_pts" data-source="match_summary" data-field="points" data-row="0">—</span> points</p></div>
+      <div class="nv-tile"><p class="nv-tile-l">Goals</p><p class="nv-tile-n"><span data-draw="ms_gf" data-source="match_summary" data-field="goals_for" data-row="0">—</span>–<span data-draw="ms_ga" data-source="match_summary" data-field="goals_against" data-row="0">—</span></p><p class="nv-tile-s">League, for–against</p></div>
+      <div class="nv-tile"><p class="nv-tile-l">Avg xG for</p><p class="nv-tile-n is-accent" data-draw="ms_xgf" data-source="match_summary" data-field="xg_for_avg" data-row="0">—</p><p class="nv-tile-s">Per game, where recorded</p></div>
+      <div class="nv-tile"><p class="nv-tile-l">Avg xG against</p><p class="nv-tile-n" data-draw="ms_xga" data-source="match_summary" data-field="xg_against_avg" data-row="0">—</p><p class="nv-tile-s">Per game, where recorded</p></div>
+    </div>
+    <div class="nv-panel" id="xg-card">
+      <div class="nv-panel-h"><h3>xG by match</h3></div>
+      <div class="nv-legend"><span><i class="nv-sw" style="background:var(--accent)"></i>xG for</span><span><i class="nv-sw" style="background:#5a6b86"></i>xG against</span><span>Letter above each pair: result</span></div>
+      <div class="nv-chart" id="xg-chart" data-draw="xgchart" data-source="match_log"></div>
+    </div>
+    <div class="nv-rule"><h2>Results</h2></div>
+    <div class="nv-mlist" id="match-list" data-draw="matchlist" data-source="match_log"></div>
+    </div>
+    <div class="nv-group" data-group="teamstats" hidden>
+    <div class="nv-rule"><h2>Team stats by match</h2></div>
+    <p class="nv-note">From the plugin's match files, newest first. Pairs are Novara first.</p>
+    <div class="nv-tablewrap">
+      <table class="nv-table" id="teamstat-table" data-source="match_team_stats" data-row-key="season,date">
+        <thead><tr><th class="nv-l" data-field="date">Date</th><th class="nv-l" data-field="opponent">Opponent</th><th data-field="result">Res</th><th class="nv-l" data-field="formation_for">Shapes</th><th data-field="possession_for">Poss.</th><th data-field="shots_for">Shots</th><th data-field="shots_on_target_for">On target</th><th data-field="clear_cut_chances_for">Clear-cut</th><th data-field="corners_for">Corners</th><th data-field="pass_completion_for">Pass %</th></tr></thead>
+        <tbody data-draw="teamstatrows"></tbody>
+      </table>
+    </div>
+    </div>
+    <div class="nv-group" data-group="fixtures" hidden>
+    <div class="nv-rule"><h2>Fixtures</h2></div>
+    <p class="nv-note">The whole season from the newest snapshot, friendlies left out. Played games are greyed.</p>
+    <div class="nv-tablewrap">
+      <table class="nv-table" id="fixture-table" data-source="fixtures_now" data-row-key="date">
+        <thead><tr><th class="nv-l" data-field="date">Date</th><th class="nv-l" data-field="competition">Competition</th><th class="nv-l" data-field="opponent">Opponent</th><th class="nv-l" data-field="venue">Venue</th><th data-field="result">Res</th><th data-field="score">Score</th></tr></thead>
+        <tbody data-draw="fixturerows"></tbody>
+      </table>
+    </div>
+    </div>
+    <div class="nv-group" data-group="timeline" hidden>
+    <div class="nv-rule"><h2>Season timeline</h2></div>
+    <div class="nv-panel"><ol class="nv-timeline" id="season-timeline" data-draw="eventlist" data-source="season_events"></ol></div>
+    </div>
+  </section>
+
+  <!-- LEAGUE -->
+  <section class="nv-page" id="league" hidden>
+    <div class="nv-pagehead"><h2 class="nv-pagetitle">League</h2></div>
+    <div class="nv-panel">
+      <div class="nv-panel-h"><h3>Novara through the divisions</h3></div>
+      <p class="nv-note" style="margin-bottom:10px">Every season since 2009/10. Your seasons use the exact league tables; earlier positions are read off the Club Profile chart.</p>
+      <div class="nv-legend"><span><i class="nv-sw" style="background:var(--win)"></i>Promoted</span><span><i class="nv-sw" style="background:var(--loss)"></i>Relegated</span><span><i class="nv-sw" style="background:#22365a"></i>the current manager in charge</span></div>
+      <div class="nv-chart" id="league-chart" data-draw="league" data-source="league_history" style="min-height:300px"></div>
+    </div>
+    <div class="nv-rule"><h2>Seasons under the current manager</h2></div>
+    <div class="nv-tablewrap">
+      <table class="nv-table" id="fox-seasons" data-source="league_seasons" data-row-key="season">
+        <thead><tr><th data-field="season">Season</th><th class="nv-l" data-field="division">Division</th><th data-field="position">Pos</th><th data-field="played">P</th><th data-field="won">W</th><th data-field="drawn">D</th><th data-field="lost">L</th><th data-field="goals_for">GF</th><th data-field="goals_against">GA</th><th data-field="goal_diff">GD</th><th data-field="points">Pts</th><th class="nv-l" data-field="outcome">Outcome</th></tr></thead>
+        <tbody data-draw="foxrows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TRANSFERS -->
+  <section class="nv-page" id="transfers" hidden>
+    <div class="nv-pagehead"><h2 class="nv-pagetitle">Transfers</h2></div>
+    <div class="nv-tiles">
+      <div class="nv-tile"><p class="nv-tile-l">Fees received</p><p class="nv-tile-n is-accent" data-draw="tr_out" data-source="transfer_totals" data-field="fees_received" data-row="0">—</p><p class="nv-tile-s"><span data-draw="tr_out_n" data-source="transfer_totals" data-field="players_out" data-row="0">—</span> players out, loans included</p></div>
+      <div class="nv-tile"><p class="nv-tile-l">Fees paid</p><p class="nv-tile-n" data-draw="tr_in" data-source="transfer_totals" data-field="fees_paid" data-row="0">—</p><p class="nv-tile-s"><span data-draw="tr_in_n" data-source="transfer_totals" data-field="players_in" data-row="0">—</span> arrivals, loans included</p></div>
+    </div>
+    <div class="nv-tablewrap">
+      <table class="nv-table" id="transfer-table" data-source="transfers" data-row-key="player,season,direction">
+        <thead><tr><th data-field="season">Season</th><th class="nv-l" data-field="date">Date</th><th class="nv-l" data-field="player">Player</th><th class="nv-l" data-field="direction">In/Out</th><th class="nv-l" data-field="club">Club</th><th class="nv-l" data-field="club_division">Division</th><th class="nv-l" data-field="type">Type</th><th data-field="fee_gbp">Fee</th></tr></thead>
+        <tbody data-draw="transferrows"></tbody>
+      </table>
+    </div>
+    <div class="nv-rule"><h2>Players out on loan</h2></div>
+    <p class="nv-note">Their stats at the loan club this season, from the newest snapshot.</p>
+    <div class="nv-tablewrap">
+      <table class="nv-table" id="loan-table" data-source="loans_now" data-row-key="player">
+        <thead><tr><th class="nv-l" data-field="player">Player</th><th class="nv-l" data-field="club">Loan club</th><th class="nv-l" data-field="club_division">Division</th><th data-field="loan_ends">Until</th><th data-field="apps">Apps</th><th data-field="goals">Gls</th><th data-field="assists">Ast</th><th data-field="avg_rating">Rating</th></tr></thead>
+        <tbody data-draw="loanrows"></tbody>
+      </table>
+    </div>
+
+    <div class="nv-rule"><h2>Former players' Novara careers</h2></div>
+    <p class="nv-note">Season by season for players who have left, from their Career page, all club competitions.</p>
+    <div class="nv-tablewrap">
+      <table class="nv-table" id="career-table" data-source="player_careers" data-row-key="player,season">
+        <thead><tr><th class="nv-l" data-field="player">Player</th><th data-field="season">Season</th><th class="nv-l" data-field="joined_as">Joined as</th><th data-field="apps">Apps</th><th data-field="goals">Gls</th><th data-field="assists">Ast</th><th data-field="pom">PoM</th><th data-field="avg_rating">Rating</th></tr></thead>
+        <tbody data-draw="careerrows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- DETAIL PAGES: opened by pressing a match, player, season or opponent -->
+  <section class="nv-page" id="detail" hidden>
+    <button class="nv-back"><span aria-hidden="true">←</span> Back to <span data-draw="d_back">—</span></button>
+
+    <div class="nv-detail" id="d-match" hidden>
+      <div class="nv-steps" data-draw="dm_step"></div>
+      <div class="nv-panel nv-sb" id="dm-score" data-draw="dm_head" data-source="match_log"></div>
+      <div class="nv-panel" id="dm-goals" data-draw="dm_goals" data-source="match_log"></div>
+      <p class="nv-note" data-need="nolineup" hidden>Line-ups, ratings and team stats start with matches from January 2031, when the plugin was set up. This one only has what is above.</p>
+      <div class="nv-grid-2 nv-even">
+        <div class="nv-panel" id="dm-xi" data-need="lineup">
+          <div class="nv-panel-h"><h3>Starting eleven</h3><span class="nv-kicker">Press a player</span></div>
+          <div class="nv-pitch" data-draw="dm_pitch" data-source="player_match_ratings"></div>
+        </div>
+        <div class="nv-panel" id="dm-team" data-need="team" data-source="match_team_stats match_log">
+          <div class="nv-panel-h"><h3>Team stats</h3><span class="nv-kicker">Novara on the left</span></div>
+          <div class="nv-cmp"><b data-draw="dm_val" data-k="possession" data-side="for">—</b><span>Possession</span><b data-draw="dm_val" data-k="possession" data-side="against">—</b><div class="nv-cmpbar" data-draw="dm_bar" data-k="possession"></div></div>
+          <div class="nv-cmp"><b data-draw="dm_val" data-k="xg" data-side="for">—</b><span>xG</span><b data-draw="dm_val" data-k="xg" data-side="against">—</b><div class="nv-cmpbar" data-draw="dm_bar" data-k="xg"></div></div>
+          <div class="nv-cmp"><b data-draw="dm_val" data-k="shots" data-side="for">—</b><span>Shots</span><b data-draw="dm_val" data-k="shots" data-side="against">—</b><div class="nv-cmpbar" data-draw="dm_bar" data-k="shots"></div></div>
+          <div class="nv-cmp"><b data-draw="dm_val" data-k="shots_on_target" data-side="for">—</b><span>On target</span><b data-draw="dm_val" data-k="shots_on_target" data-side="against">—</b><div class="nv-cmpbar" data-draw="dm_bar" data-k="shots_on_target"></div></div>
+          <div class="nv-cmp"><b data-draw="dm_val" data-k="clear_cut_chances" data-side="for">—</b><span>Clear-cut chances</span><b data-draw="dm_val" data-k="clear_cut_chances" data-side="against">—</b><div class="nv-cmpbar" data-draw="dm_bar" data-k="clear_cut_chances"></div></div>
+          <div class="nv-cmp"><b data-draw="dm_val" data-k="corners" data-side="for">—</b><span>Corners</span><b data-draw="dm_val" data-k="corners" data-side="against">—</b><div class="nv-cmpbar" data-draw="dm_bar" data-k="corners"></div></div>
+          <div class="nv-cmp"><b data-draw="dm_val" data-k="pass_completion" data-side="for">—</b><span>Pass completion</span><b data-draw="dm_val" data-k="pass_completion" data-side="against">—</b><div class="nv-cmpbar" data-draw="dm_bar" data-k="pass_completion"></div></div>
+          <div class="nv-cmp"><b data-draw="dm_val" data-k="fouls" data-side="for">—</b><span>Fouls</span><b data-draw="dm_val" data-k="fouls" data-side="against">—</b><div class="nv-cmpbar" data-draw="dm_bar" data-k="fouls"></div></div>
+          <div class="nv-cmp"><b data-draw="dm_val" data-k="offsides" data-side="for">—</b><span>Offsides</span><b data-draw="dm_val" data-k="offsides" data-side="against">—</b><div class="nv-cmpbar" data-draw="dm_bar" data-k="offsides"></div></div>
+        </div>
+      </div>
+      <div class="nv-block" data-need="lineup">
+      <div class="nv-rule"><h2>Player ratings</h2></div>
+      <div class="nv-tablewrap"><table class="nv-table" id="dm-players" data-source="player_match_ratings" data-row-key="date,player"><thead><tr><th class="nv-l" data-field="player">Player</th><th class="nv-l">Position</th><th data-field="minutes">Mins</th><th data-field="rating">Rating</th><th data-field="goals">Gls</th><th data-field="assists">Ast</th><th>Shots (on target)</th><th data-field="key_passes">Key passes</th><th>Passes</th><th data-field="tackles_won">Tackles won</th><th data-field="interceptions">Interceptions</th><th data-field="headers_won">Headers won</th><th data-field="distance_km">Km</th><th data-field="xg">xG</th><th data-field="xa">xA</th><th>Card</th></tr></thead><tbody data-draw="dm_players"></tbody></table></div>
+      </div>
+      <div class="nv-rule"><h2>Other meetings</h2></div>
+      <div class="nv-tablewrap"><table class="nv-table" id="dm-h2h" data-source="match_log"><thead><tr><th class="nv-l">Date</th><th class="nv-l">Competition</th><th class="nv-l">Opponent</th><th class="nv-l">Venue</th><th>Res</th><th>Score</th><th>xG</th><th>xG against</th></tr></thead><tbody data-draw="dm_h2h"></tbody></table></div>
+    </div>
+
+    <div class="nv-detail" id="d-player" hidden>
+      <div class="nv-panel" id="dp-top" data-source="squad_status player_register shortlist_now">
+        <p class="nv-kicker" data-draw="dp_status">—</p>
+        <h2 class="nv-pagetitle" data-draw="dp_name">—</h2>
+        <p class="nv-note" data-draw="dp_line">—</p>
+        <p class="nv-loanline" data-need="loan" data-draw="dp_loan" data-source="loans_now" hidden>—</p>
+        <p class="nv-loanline" data-need="scout" data-draw="dp_scout" data-source="shortlist_now" hidden>—</p>
+      </div>
+      <p class="nv-kicker" data-draw="dp_season">—</p>
+      <div class="nv-tiles" id="dp-tiles" data-source="squad_seasons shortlist_now">
+        <div class="nv-tile"><p class="nv-tile-l">Apps</p><p class="nv-tile-n" data-draw="dp_val" data-k="apps">—</p></div>
+        <div class="nv-tile"><p class="nv-tile-l">Goals</p><p class="nv-tile-n" data-draw="dp_val" data-k="goals">—</p></div>
+        <div class="nv-tile"><p class="nv-tile-l">Assists</p><p class="nv-tile-n" data-draw="dp_val" data-k="assists">—</p></div>
+        <div class="nv-tile"><p class="nv-tile-l">Avg rating</p><p class="nv-tile-n is-accent" data-draw="dp_val" data-k="avg_rating">—</p></div>
+      </div>
+      <div class="nv-block" data-need="ratings">
+      <div class="nv-rule"><h2>Match ratings</h2></div>
+      <div class="nv-panel" id="dp-form"><div class="nv-chart nv-short" data-draw="dp_chart" data-source="player_match_ratings"></div><p class="nv-note">Last 30 games. Press a bar to open the match.</p></div>
+      <div class="nv-tablewrap"><table class="nv-table" id="dp-games" data-source="player_match_ratings" data-row-key="date,player"><thead><tr><th class="nv-l">Date</th><th class="nv-l">Opponent</th><th>Res</th><th class="nv-l">Played as</th><th data-field="minutes">Mins</th><th data-field="rating">Rating</th><th data-field="goals">Gls</th><th data-field="assists">Ast</th><th data-field="shots">Shots</th><th data-field="key_passes">Key passes</th><th data-field="tackles_won">Tackles won</th><th data-field="xg">xG</th><th data-field="xa">xA</th></tr></thead><tbody data-draw="dp_games"></tbody></table></div>
+      </div>
+      <div class="nv-grid-2 nv-even">
+        <div class="nv-panel" id="dp-status-card" data-need="status" data-source="fitness_now contracts_now">
+          <div class="nv-panel-h"><h3>Fitness and contract</h3></div>
+          <div class="nv-kv"><span>Availability</span><b data-draw="dp_info" data-k="availability">—</b></div>
+          <div class="nv-kv"><span>Condition</span><b data-draw="dp_info" data-k="condition">—</b></div>
+          <div class="nv-kv"><span>Match sharpness</span><b data-draw="dp_info" data-k="sharpness">—</b></div>
+          <div class="nv-kv"><span>Morale</span><b data-draw="dp_info" data-k="morale">—</b></div>
+          <div class="nv-kv"><span>Wage</span><b data-draw="dp_info" data-k="wage">—</b></div>
+          <div class="nv-kv"><span>Contract ends</span><b data-draw="dp_info" data-k="expires">—</b></div>
+          <div class="nv-kv"><span>Release clause</span><b data-draw="dp_info" data-k="clause">—</b></div>
+          <div class="nv-kv"><span>Value</span><b data-draw="dp_info" data-k="value">—</b></div>
+          <div class="nv-kv"><span>Caps</span><b data-draw="dp_info" data-k="caps">—</b></div>
+        </div>
+        <div class="nv-panel" id="dp-adv-card" data-need="adv" data-source="adv_now">
+          <div class="nv-panel-h"><h3>Underlying numbers</h3><span class="nv-kicker">Latest snapshot</span></div>
+          <div class="nv-kv"><span>xG, season</span><b data-draw="dp_adv" data-k="xg">—</b></div>
+          <div class="nv-kv"><span>xA, season</span><b data-draw="dp_adv" data-k="xa">—</b></div>
+          <div class="nv-kv"><span>Shots per 90</span><b data-draw="dp_adv" data-k="shots_p90">—</b></div>
+          <div class="nv-kv"><span>Key passes per 90</span><b data-draw="dp_adv" data-k="key_passes_p90">—</b></div>
+          <div class="nv-kv"><span>Chances created per 90</span><b data-draw="dp_adv" data-k="chances_created_p90">—</b></div>
+          <div class="nv-kv"><span>Progressive passes per 90</span><b data-draw="dp_adv" data-k="progressive_passes_p90">—</b></div>
+          <div class="nv-kv"><span>Dribbles per 90</span><b data-draw="dp_adv" data-k="dribbles_p90">—</b></div>
+          <div class="nv-kv"><span>Pass completion</span><b data-draw="dp_adv" data-k="pass_completion_pct">—</b></div>
+          <div class="nv-kv"><span>Tackles won per 90</span><b data-draw="dp_adv" data-k="tackles_p90">—</b></div>
+          <div class="nv-kv"><span>Tackle success</span><b data-draw="dp_adv" data-k="tackle_success_pct">—</b></div>
+          <div class="nv-kv"><span>Interceptions per 90</span><b data-draw="dp_adv" data-k="interceptions_p90">—</b></div>
+          <div class="nv-kv"><span>Headers won</span><b data-draw="dp_adv" data-k="headers_won_pct">—</b></div>
+          <div class="nv-kv"><span>Distance per 90</span><b data-draw="dp_adv" data-k="distance_per_90_km">—</b></div>
+          <div class="nv-kv"><span>Mistakes leading to goals</span><b data-draw="dp_adv" data-k="mistakes">—</b></div>
+        </div>
+      </div>
+      <div class="nv-block" data-need="attrs">
+      <div class="nv-rule"><h2>Attributes</h2></div>
+      <p class="nv-note" data-draw="dp_attr_note">—</p>
+      <div class="nv-grid-3" id="dp-attrs" data-source="squad_attributes shortlist">
+        <div class="nv-panel"><div class="nv-panel-h"><h3 data-draw="dp_attr_h">—</h3></div><div data-draw="dp_attrs" data-k="technical"></div></div>
+        <div class="nv-panel"><div class="nv-panel-h"><h3>Mental</h3></div><div data-draw="dp_attrs" data-k="mental"></div></div>
+        <div class="nv-panel"><div class="nv-panel-h"><h3>Physical</h3></div><div data-draw="dp_attrs" data-k="physical"></div></div>
+      </div>
+      </div>
+      <div class="nv-block" data-need="career">
+      <div class="nv-rule"><h2>Seasons at Novara</h2></div>
+      <div class="nv-tablewrap"><table class="nv-table" id="dp-career" data-source="squad_seasons" data-row-key="season,player"><thead><tr><th class="nv-l" data-field="season">Season</th><th class="nv-l" data-field="status">That season</th><th data-field="apps">Apps</th><th data-field="goals">Gls</th><th data-field="assists">Ast</th><th data-field="avg_rating">Rating</th><th data-field="minutes">Mins</th></tr></thead><tbody data-draw="dp_career"></tbody></table></div>
+      </div>
+      <div class="nv-block" data-need="moves">
+      <div class="nv-rule"><h2>Transfers</h2></div>
+      <div class="nv-tablewrap"><table class="nv-table" id="dp-moves" data-source="transfers"><thead><tr><th class="nv-l">Season</th><th class="nv-l">Date</th><th class="nv-l">In/Out</th><th class="nv-l">Club</th><th class="nv-l">Type</th><th>Fee</th></tr></thead><tbody data-draw="dp_moves"></tbody></table></div>
+      </div>
+      <div class="nv-block" data-need="awards">
+      <div class="nv-rule"><h2>Awards and milestones</h2></div>
+      <div class="nv-panel"><ol class="nv-timeline" data-draw="dp_awards" data-source="season_events"></ol></div>
+      </div>
+    </div>
+
+    <div class="nv-detail" id="d-season" hidden>
+      <div class="nv-steps" data-draw="ds_step"></div>
+      <div><h2 class="nv-pagetitle" data-draw="ds_name">—</h2><p class="nv-note" data-draw="ds_line" data-source="league_seasons">—</p></div>
+      <div class="nv-tiles" id="ds-tiles" data-source="league_seasons">
+        <div class="nv-tile"><p class="nv-tile-l">League position</p><p class="nv-tile-n is-accent" data-draw="ds_val" data-k="pos">—</p></div>
+        <div class="nv-tile"><p class="nv-tile-l">Points</p><p class="nv-tile-n" data-draw="ds_val" data-k="points">—</p></div>
+        <div class="nv-tile"><p class="nv-tile-l">League W-D-L</p><p class="nv-tile-n" data-draw="ds_val" data-k="rec">—</p></div>
+        <div class="nv-tile"><p class="nv-tile-l">Goals</p><p class="nv-tile-n" data-draw="ds_val" data-k="goals">—</p></div>
+      </div>
+      <div class="nv-block" data-need="smatches">
+      <div class="nv-rule"><h2>Matches</h2></div>
+      <div class="nv-tablewrap"><table class="nv-table" id="ds-matches" data-source="match_log"><thead><tr><th class="nv-l">Date</th><th class="nv-l">Competition</th><th class="nv-l">Opponent</th><th class="nv-l">Venue</th><th>Res</th><th>Score</th><th>xG</th><th>xG against</th></tr></thead><tbody data-draw="ds_matches"></tbody></table></div>
+      </div>
+      <div class="nv-rule"><h2>Squad, most goals and assists first</h2></div>
+      <div class="nv-tablewrap"><table class="nv-table" id="ds-squad" data-source="squad_seasons" data-row-key="season,player"><thead><tr><th class="nv-l" data-field="player">Player</th><th class="nv-l" data-field="position">Position</th><th class="nv-l" data-field="status">That season</th><th data-field="apps">Apps</th><th data-field="goals">Gls</th><th data-field="assists">Ast</th><th data-field="avg_rating">Rating</th></tr></thead><tbody data-draw="ds_squad"></tbody></table></div>
+      <div class="nv-rule"><h2>Transfers</h2></div>
+      <div class="nv-tablewrap"><table class="nv-table" id="ds-moves" data-source="transfers"><thead><tr><th class="nv-l">Player</th><th class="nv-l">In/Out</th><th class="nv-l">Club</th><th class="nv-l">Type</th><th class="nv-l">Date</th><th>Fee</th></tr></thead><tbody data-draw="ds_moves"></tbody></table></div>
+      <div class="nv-block" data-need="sevents">
+      <div class="nv-rule"><h2>Timeline</h2></div>
+      <div class="nv-panel"><ol class="nv-timeline" data-draw="ds_events" data-source="season_events"></ol></div>
+      </div>
+    </div>
+
+    <div class="nv-detail" id="d-opponent" hidden>
+      <div><p class="nv-kicker">Novara against</p><h2 class="nv-pagetitle" data-draw="do_name">—</h2></div>
+      <div class="nv-tiles" id="do-tiles" data-source="match_log">
+        <div class="nv-tile"><p class="nv-tile-l">Played</p><p class="nv-tile-n" data-draw="do_val" data-k="played">—</p></div>
+        <div class="nv-tile"><p class="nv-tile-l">Won</p><p class="nv-tile-n" data-draw="do_val" data-k="W">—</p></div>
+        <div class="nv-tile"><p class="nv-tile-l">Drawn</p><p class="nv-tile-n" data-draw="do_val" data-k="D">—</p></div>
+        <div class="nv-tile"><p class="nv-tile-l">Lost</p><p class="nv-tile-n" data-draw="do_val" data-k="L">—</p></div>
+        <div class="nv-tile"><p class="nv-tile-l">Goals</p><p class="nv-tile-n" data-draw="do_val" data-k="goals">—</p></div>
+      </div>
+      <div class="nv-block" data-need="upcoming">
+      <div class="nv-rule"><h2>Coming up</h2></div>
+      <div class="nv-tablewrap"><table class="nv-table" id="do-next" data-source="fixtures_now"><thead><tr><th class="nv-l">Date</th><th class="nv-l">Competition</th><th class="nv-l">Venue</th></tr></thead><tbody data-draw="do_next"></tbody></table></div>
+      </div>
+      <div class="nv-rule"><h2>Meetings</h2></div>
+      <div class="nv-tablewrap"><table class="nv-table" id="do-matches" data-source="match_log"><thead><tr><th class="nv-l">Date</th><th class="nv-l">Competition</th><th class="nv-l">Opponent</th><th class="nv-l">Venue</th><th>Res</th><th>Score</th><th>xG</th><th>xG against</th></tr></thead><tbody data-draw="do_matches"></tbody></table></div>
+    </div>
+  </section>
+
+  <!-- SCOUTING -->
+  <section class="nv-page" id="scouting" hidden>
+    <div class="nv-pagehead"><h2 class="nv-pagetitle">Scouting</h2><p class="nv-note">Shortlists as of <span data-draw="scout_name" data-source="shortlist_now" data-field="as_of" data-row="0">—</span></p></div>
+    <div class="nv-fields" role="group" aria-label="Filter the shortlists">
+      <label class="nv-field"><span>Shortlist</span><select class="dash-select" id="sl-list" data-draw="scout_lists" data-source="shortlist_now"></select></label>
+      <label class="nv-field"><span>Position</span><select class="dash-select" id="sl-pos"><option value="">Any</option><option value="gk">Goalkeeper</option><option value="rb">Right-back</option><option value="cb">Centre-back</option><option value="lb">Left-back</option><option value="dm">Defensive midfield</option><option value="cm">Central midfield</option><option value="am">Attacking midfield</option><option value="rw">Right wing</option><option value="lw">Left wing</option><option value="st">Striker</option></select></label>
+      <label class="nv-field"><span>Age</span><select class="dash-select" id="sl-age"><option value="">Any</option><option value="0-18">18 and under</option><option value="19-21">19 to 21</option><option value="22-24">22 to 24</option><option value="25-28">25 to 28</option><option value="29-99">29 and over</option></select></label>
+      <label class="nv-field"><span>Sort by</span><select class="dash-select" id="sl-sort"><option value="rating">Best rating</option><option value="value">Highest value</option><option value="wage">Lowest wage</option><option value="age">Youngest</option><option value="tech">Technical or GK</option><option value="mental">Mental</option><option value="physical">Physical</option></select></label>
+    </div>
+    <p class="nv-note" data-draw="scout_cover" data-source="shortlist_cover">—</p>
+    <p class="nv-kicker" data-draw="scout_count" data-source="shortlist_now">—</p>
+    <div class="nv-tablewrap">
+      <table class="nv-table" id="shortlist-table" data-source="shortlist_now" data-row-key="player">
+        <thead><tr><th class="nv-l" data-field="player">Player</th><th class="nv-l" data-field="position">Pos</th><th data-field="age">Age</th><th class="nv-l" data-field="club">Club</th><th data-field="value_gbp">Value</th><th data-field="wage_weekly_gbp">Wage</th><th data-field="contract_expires">Contract</th><th data-field="apps">Apps</th><th data-field="goals">Gls</th><th data-field="assists">Ast</th><th data-field="avg_rating">Rating</th><th data-field="tech_or_gk">Tech/GK</th><th data-field="mental">Mental</th><th data-field="physical">Physical</th><th data-field="known">Known</th><th class="nv-l" data-field="shortlists">On lists</th></tr></thead>
+        <tbody data-draw="shortrows"></tbody>
+      </table>
+    </div>
+    <button class="nv-step" id="sl-more" hidden>Show 100 more</button>
+    <p class="nv-note">Press a player for his attributes. Attribute averages use only what FM shows you (a range counts as its middle). "Known" is how many of the 47 attributes are visible, so low numbers mean the averages are rough.</p>
+  </section>
+
+  <!-- MANAGER -->
+  <section class="nv-page" id="manager" hidden>
+    <div class="nv-pagehead"><h2 class="nv-pagetitle">Manager</h2></div>
+    <div class="nv-grid-3">
+      <div class="nv-panel" id="mgr-all">
+        <div class="nv-mgr"><div class="nv-mgr-badge">NOV</div><div><p class="nv-kicker">Novara FC · since 2026/27 · first club job</p><p class="nv-mgr-name">Current manager</p><p class="nv-kicker"><span data-draw="mr_days" data-source="manager_record" data-field="days_in_charge" data-row="0">—</span> days in charge · as of <span data-draw="mr_asof" data-source="manager_record" data-field="as_of" data-row="0">—</span></p></div></div>
+        <p style="margin:14px 0 0"><span class="nv-big" data-draw="mr_p" data-source="manager_record" data-field="games" data-row="0">—</span> <span class="nv-note" style="display:inline">competitive matches · <span data-draw="mr_wp" data-source="manager_record" data-field="win_pct" data-row="0">—</span>% won</span></p>
+        <div class="nv-wdl">
+          <div><b class="nv-c-w" data-draw="mr_w" data-source="manager_record" data-field="won" data-row="0">—</b><small>Wins</small></div>
+          <div><b class="nv-c-d" data-draw="mr_d" data-source="manager_record" data-field="drawn" data-row="0">—</b><small>Draws</small></div>
+          <div><b class="nv-c-l" data-draw="mr_l" data-source="manager_record" data-field="lost" data-row="0">—</b><small>Losses</small></div>
+        </div>
+        <div class="nv-wdlbar" data-draw="mr_bar" data-source="manager_record"></div>
+        <div class="nv-wdl">
+          <div><b data-draw="mr_gf" data-source="manager_record" data-field="goals_for" data-row="0">—</b><small>Goals for</small></div>
+          <div><b data-draw="mr_ga" data-source="manager_record" data-field="goals_against" data-row="0">—</b><small>Against</small></div>
+          <div><b data-draw="mr_gd" data-source="manager_record" data-field="goal_diff" data-row="0">—</b><small>Difference</small></div>
+        </div>
+        <p class="nv-note" style="margin-top:14px">League only: <span data-draw="m_p" data-source="fox_league_record" data-field="played" data-row="0">—</span> games, <span data-draw="m_w" data-source="fox_league_record" data-field="won" data-row="0">—</span>-<span data-draw="m_d" data-source="fox_league_record" data-field="drawn" data-row="0">—</span>-<span data-draw="m_l" data-source="fox_league_record" data-field="lost" data-row="0">—</span>, from the league tables.</p>
+      </div>
+      <div class="nv-panel" id="mgr-trading">
+        <div class="nv-panel-h"><h3>Transfer business</h3></div>
+        <ul class="nv-list">
+          <li><span class="nv-li-ico">↙</span><div><b><span data-draw="mr_bought" data-source="manager_record" data-field="players_bought" data-row="0">—</span> players signed</b><small>Total fees</small></div><span class="nv-li-r" data-draw="mr_bought_v" data-source="manager_record" data-field="bought_value_gbp" data-row="0">—</span></li>
+          <li><span class="nv-li-ico is-out">↗</span><div><b><span data-draw="mr_sold" data-source="manager_record" data-field="players_sold" data-row="0">—</span> players sold</b><small>Total fees, as FM reports it</small></div><span class="nv-li-r" data-draw="mr_sold_v" data-source="manager_record" data-field="sold_value_gbp" data-row="0">—</span></li>
+          <li><span class="nv-li-ico is-out">✕</span><div><b><span data-draw="mr_rel_p" data-source="manager_record" data-field="players_released" data-row="0">—</span> released</b><small>Agent fees paid</small></div><span class="nv-li-r" data-draw="mr_agent" data-source="manager_record" data-field="agent_fees_gbp" data-row="0">—</span></li>
+          <li><span class="nv-li-ico">€</span><div><b>Record signing</b><small data-draw="mr_hi_out" data-source="manager_record" data-field="highest_fee_spent_gbp" data-row="0">—</small></div><span></span></li>
+          <li><span class="nv-li-ico">€</span><div><b>Record sale</b><small data-draw="mr_hi_in" data-source="manager_record" data-field="highest_fee_received_gbp" data-row="0">—</small></div><span></span></li>
+        </ul>
+      </div>
+      <div class="nv-panel">
+        <div class="nv-panel-h"><h3>Honours and milestones</h3></div>
+        <ul class="nv-list" data-draw="honours" data-source="league_history"></ul>
+        <div class="nv-wdl" style="margin-top:6px">
+          <div><b data-draw="mr_promo" data-source="manager_record" data-field="promotions" data-row="0">—</b><small>Promotions</small></div>
+          <div><b data-draw="mr_cups" data-source="manager_record" data-field="cups" data-row="0">—</b><small>Cups</small></div>
+          <div><b data-draw="mr_rel" data-source="manager_record" data-field="relegations" data-row="0">—</b><small>Relegations</small></div>
+        </div>
+        <p class="nv-empty" style="margin-top:14px">2029/30 awards: Fans' Player Javier Gil, Young Player Luigi Aiello, Signing Salles, Goal of the Season Pietrelli at Arezzo. Board expectations met. Still to capture: xG for games with no saved match screen (mostly August–September and January).</p>
+      </div>
+    </div>
+    <div class="nv-rule"><h2>Club and board</h2></div>
+    <div class="nv-grid-2">
+      <div class="nv-panel" id="mgr-club">
+        <div class="nv-panel-h"><h3>Board and finances</h3><span class="nv-kicker">As of <span data-draw="cl_asof" data-source="club_now" data-field="as_of" data-row="0">—</span></span></div>
+        <p style="margin:0 0 12px" data-draw="cl_board" data-source="club_now" data-field="board_confidence" data-row="0">—</p>
+        <ul class="nv-list">
+          <li><span class="nv-li-ico">◎</span><div><b>Expectations</b><small data-draw="cl_expect" data-source="club_now" data-field="league_expectation" data-row="0">—</small></div><span></span></li>
+          <li><span class="nv-li-ico">£</span><div><b>Balance</b><small>Club bank balance</small></div><span class="nv-li-r" data-draw="cl_balance" data-source="club_now" data-field="balance_gbp" data-row="0">—</span></li>
+          <li><span class="nv-li-ico">£</span><div><b>Wages</b><small data-draw="cl_wages" data-source="club_now" data-field="wage_bill_weekly_gbp" data-row="0">—</small></div><span></span></li>
+          <li><span class="nv-li-ico">£</span><div><b>This season</b><small data-draw="cl_season_money" data-source="club_now" data-field="season_income_gbp" data-row="0">—</small></div><span></span></li>
+          <li><span class="nv-li-ico">↗</span><div><b>Transfer budget</b><small>Available now</small></div><span class="nv-li-r" data-draw="cl_transfer" data-source="club_now" data-field="transfer_budget_gbp" data-row="0">—</span></li>
+          <li><span class="nv-li-ico">◉</span><div><b>Average attendance</b><small data-draw="cl_att" data-source="club_now" data-field="average_attendance" data-row="0">—</small></div><span></span></li>
+        </ul>
+      </div>
+      <div class="nv-panel" id="mgr-balance">
+        <div class="nv-panel-h"><h3>Bank balance over time</h3></div>
+        <div class="nv-chart" id="finance-chart" data-draw="financechart" data-source="club_status" style="min-height:240px"></div>
+      </div>
+    </div>
+
+    <details class="nv-details" id="how-to-update">
+      <summary>How this dashboard updates</summary>
+      <ol>
+        <li>The Novara Dashboard Exporter plugin writes match, snapshot, shortlist and event files to FM27 Screenshots › auto-export while you play.</li>
+        <li>Every night at 23:41 a scheduled task reads any new or rewritten files and adds them here. Your PC needs to be on with the Claude app open.</li>
+        <li>History is only added to: older seasons and matches stay as they are.</li>
+        <li>If the plugin changes, replace auto-export/_SCHEMA.md with its new SCHEMA.md and the nightly task follows it.</li>
+      </ol>
+    </details>
+  </section>
+</div>
+</div>
+<script src="vendor/d3.min.js"></script>
+<script src="runtime.js"></script>
+</body>
+</html>
