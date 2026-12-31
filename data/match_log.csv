@@ -81,3 +81,5 @@ match_no,season,date,competition,opponent,venue,goals_for,goals_against,result,x
 18,2031/32,2031-12-21,Serie A,Fiorentina,Away,0,5,L,1.35,2.34,"Fiorentina: Zalewski 3' (Ndour), Bakayoko 5' (Atta) 28' (Atta) 46' (Zalewski), Pejčinović 15' (Atta); PoM Bakayoko (9.8) for Fiorentina"
 19,2031/32,2032-01-04,Serie A,Ciociaria,Home,1,2,L,3.39,2.75,"Zavalić 47' (Bisiwu); Ciociaria: Kvernadze 29' (Dorval), El Azzouzi 88' (Ličina); PoM Delavallée (8.3) for Ciociaria"
 20,2031/32,2032-01-11,Serie A,AS Roma,Away,1,6,L,0.55,3.02,"Di Bari 71' (Gobbo); AS Roma: Rodrygo 13' (Koné) 48' (Wesley) 69' (pen), Havertz 18' (Garnacho), Garnacho 21' (Rodrygo), Koné 56' (Garnacho); PoM Rodrygo (9.6) for AS Roma"
+21,2031/32,2032-01-14,Serie A,Parma Calcio,Away,3,2,W,3.34,1.83,"Fernando 52', Esposito 62' (Bisiwu), Moreno 84'; Parma Calcio: Domínguez 46' (Giulini), Giulini 61' (Fabbian); PoM Bisiwu (8.5)"
+22,2031/32,2032-01-18,Serie A,Bologna,Home,1,0,W,1.09,0.47,Gobbo 54' (Cosentino); PoM Cosentino (7.5)

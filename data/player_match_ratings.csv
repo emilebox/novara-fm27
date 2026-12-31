@@ -680,3 +680,35 @@ season,date,competition,opponent,venue,result,player,position_played,started,min
 2031/32,2032-01-11,Serie A,AS Roma,Away,L,Wisdom Amey,D (C),false,57,,33,6.57,0,0,false,false,0,0,0,6,6,0,0,0,2.83,0,0
 2031/32,2032-01-11,Serie A,AS Roma,Away,L,Alessandro Pietrelli,AM (C),false,57,,33,6.43,0,0,false,false,0,0,0,12,10,0,0,0,3.52,0,0
 2031/32,2032-01-11,Serie A,AS Roma,Away,L,Iker Doblas,AM (L),false,57,,33,6.55,0,0,false,false,0,0,0,11,8,1,1,0,3.78,0,0
+2031/32,2032-01-14,Serie A,Parma Calcio,Away,W,Leonardo Consiglio,GK,true,0,,90,6.59,0,0,false,false,0,0,0,23,20,0,0,0,3.96,0,0
+2031/32,2032-01-14,Serie A,Parma Calcio,Away,W,Mattia Cappelletti,D (R),true,0,,90,6.38,0,0,false,false,0,0,0,25,20,0,3,1,12.43,0,0
+2031/32,2032-01-14,Serie A,Parma Calcio,Away,W,Kale Zavalić,D (C),true,0,,90,6.75,0,0,false,false,0,0,0,27,22,2,3,5,9.55,0,0
+2031/32,2032-01-14,Serie A,Parma Calcio,Away,W,Sohaib Naïr,D (C),true,0,70,70,6.43,0,0,false,false,0,0,0,22,20,0,0,2,6.94,0,0
+2031/32,2032-01-14,Serie A,Parma Calcio,Away,W,Féder Rivas,D (L),true,0,,90,7.48,0,0,false,false,1,0,2,24,18,0,7,1,12.03,0.01,0.58
+2031/32,2032-01-14,Serie A,Parma Calcio,Away,W,Fernando,DM,true,0,,90,7.15,1,0,false,false,1,1,1,31,27,1,3,0,12.59,0.35,0.03
+2031/32,2032-01-14,Serie A,Parma Calcio,Away,W,Dani Fernández,AM (C),true,0,49,49,6.22,0,0,false,false,1,0,0,20,18,0,1,0,6.48,0.37,0
+2031/32,2032-01-14,Serie A,Parma Calcio,Away,W,Giovanni Di Bari,AM (R),true,0,61,61,6.41,0,0,false,false,0,0,1,11,8,2,1,1,8.81,0,0.11
+2031/32,2032-01-14,Serie A,Parma Calcio,Away,W,Jesse Bisiwu,AM (L),true,0,70,70,8.46,0,1,false,false,3,1,6,21,16,2,0,1,9.77,0.28,1.29
+2031/32,2032-01-14,Serie A,Parma Calcio,Away,W,Kevin Höög Jansson,DM,true,0,,90,6.6,0,0,false,false,0,0,0,30,26,0,2,1,12.41,0,0
+2031/32,2032-01-14,Serie A,Parma Calcio,Away,W,Angelo Gobbo,ST (C),true,0,49,49,6.24,0,0,false,false,1,0,0,10,6,0,0,0,6.69,0.19,0
+2031/32,2032-01-14,Serie A,Parma Calcio,Away,W,Marcos Moreno,ST (C),false,49,,41,7.55,1,0,false,false,3,1,1,14,14,1,0,1,6.53,1.37,0.06
+2031/32,2032-01-14,Serie A,Parma Calcio,Away,W,Alessandro Pietrelli,AM (C),false,49,,41,6.93,0,0,false,false,0,0,2,23,22,1,1,0,6.47,0,0.07
+2031/32,2032-01-14,Serie A,Parma Calcio,Away,W,Luigi Esposito,AM (R),false,61,,29,7.62,1,0,false,false,1,1,2,12,10,1,1,0,5.11,0.55,0.13
+2031/32,2032-01-14,Serie A,Parma Calcio,Away,W,Wisdom Amey,D (C),false,70,,20,6.88,0,0,false,false,0,0,0,12,9,0,2,0,2.67,0,0
+2031/32,2032-01-14,Serie A,Parma Calcio,Away,W,Francesco Cosentino,AM (L),false,70,,20,6.67,0,0,false,false,3,3,0,8,7,0,1,1,4.23,0.22,0
+2031/32,2032-01-18,Serie A,Bologna,Home,W,Leonardo Consiglio,GK,true,0,,90,7.18,0,0,false,false,0,0,1,27,23,0,0,0,3.83,0,0.02
+2031/32,2032-01-18,Serie A,Bologna,Home,W,Mattia Cappelletti,D (R),true,0,,90,7.06,0,0,false,false,2,0,0,31,26,5,3,0,11.83,0.02,0
+2031/32,2032-01-18,Serie A,Bologna,Home,W,Kale Zavalić,D (C),true,0,,90,6.99,0,0,false,false,0,0,0,50,47,1,1,0,9.38,0,0
+2031/32,2032-01-18,Serie A,Bologna,Home,W,Sohaib Naïr,D (C),true,0,77,77,6.76,0,0,false,false,0,0,0,47,46,0,3,0,7.86,0,0
+2031/32,2032-01-18,Serie A,Bologna,Home,W,Féder Rivas,D (L),true,0,,90,7.36,0,0,false,false,0,0,0,47,39,2,6,5,11.28,0,0
+2031/32,2032-01-18,Serie A,Bologna,Home,W,Fernando,DM,true,0,,90,6.72,0,0,false,false,1,0,0,43,42,0,3,0,11.86,0.04,0
+2031/32,2032-01-18,Serie A,Bologna,Home,W,Dani Fernández,AM (C),true,0,62,62,6.72,0,0,false,false,1,0,3,32,25,1,3,0,8.16,0.01,0.06
+2031/32,2032-01-18,Serie A,Bologna,Home,W,Luigi Esposito,AM (R),true,0,62,62,6.54,0,0,false,false,2,1,1,19,14,2,1,0,8.62,0.04,0.01
+2031/32,2032-01-18,Serie A,Bologna,Home,W,Jesse Bisiwu,AM (L),true,0,40,40,6.51,0,0,false,false,2,0,1,14,9,0,0,2,5.63,0.14,0
+2031/32,2032-01-18,Serie A,Bologna,Home,W,Vitor Carvalho,DM,true,0,77,77,6.66,0,0,false,false,0,0,2,29,29,1,1,0,9.77,0,0.07
+2031/32,2032-01-18,Serie A,Bologna,Home,W,Angelo Gobbo,ST (C),true,0,,90,7.5,1,0,false,false,4,1,1,20,12,1,2,0,11.73,0.61,0.01
+2031/32,2032-01-18,Serie A,Bologna,Home,W,Francesco Cosentino,AM (L),false,40,,50,7.5,0,1,true,false,2,1,1,23,17,0,1,1,7.57,0.15,0.55
+2031/32,2032-01-18,Serie A,Bologna,Home,W,Giovanni Di Bari,AM (R),false,62,,28,6.76,0,0,false,false,1,0,1,12,11,0,2,1,4.28,0.08,0.1
+2031/32,2032-01-18,Serie A,Bologna,Home,W,Alessandro Pietrelli,AM (C),false,62,,28,6.67,0,0,false,false,0,0,2,14,13,0,0,0,4.09,0,0.08
+2031/32,2032-01-18,Serie A,Bologna,Home,W,Wisdom Amey,D (C),false,77,,13,6.84,0,0,false,false,0,0,0,16,13,0,1,0,1.48,0,0
+2031/32,2032-01-18,Serie A,Bologna,Home,W,Kevin Höög Jansson,DM,false,77,,13,6.77,0,0,false,false,0,0,0,10,9,0,1,0,1.92,0,0

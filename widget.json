@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T21:26:39Z",
+  "updated_at": "2026-12-31T23:50:01Z",
   "club": "Novara",
   "season": "2031/32",
   "division": "Serie A",
@@ -15,16 +15,36 @@
   "goals_for": 28,
   "goals_against": 54,
   "last_match": {
-    "date": "2032-01-11",
+    "date": "2032-01-18",
     "competition": "Serie A",
-    "opponent": "AS Roma",
-    "venue": "Away",
+    "opponent": "Bologna",
+    "venue": "Home",
     "goals_for": 1,
-    "goals_against": 6,
-    "result": "L",
-    "link": "#match-2032-01-11"
+    "goals_against": 0,
+    "result": "W",
+    "link": "#match-2032-01-18"
   },
   "recent": [
+    {
+      "date": "2032-01-18",
+      "competition": "Serie A",
+      "opponent": "Bologna",
+      "venue": "Home",
+      "goals_for": 1,
+      "goals_against": 0,
+      "result": "W",
+      "link": "#match-2032-01-18"
+    },
+    {
+      "date": "2032-01-14",
+      "competition": "Serie A",
+      "opponent": "Parma Calcio",
+      "venue": "Away",
+      "goals_for": 3,
+      "goals_against": 2,
+      "result": "W",
+      "link": "#match-2032-01-14"
+    },
     {
       "date": "2032-01-11",
       "competition": "Serie A",
@@ -54,46 +74,26 @@
       "goals_against": 5,
       "result": "L",
       "link": "#match-2031-12-21"
-    },
-    {
-      "date": "2031-12-14",
-      "competition": "Serie A",
-      "opponent": "Verona",
-      "venue": "Home",
-      "goals_for": 2,
-      "goals_against": 0,
-      "result": "W",
-      "link": "#match-2031-12-14"
-    },
-    {
-      "date": "2031-12-08",
-      "competition": "Serie A",
-      "opponent": "Casciavit",
-      "venue": "Away",
-      "goals_for": 1,
-      "goals_against": 2,
-      "result": "L",
-      "link": "#match-2031-12-08"
     }
   ],
   "next": [
-    {
-      "date": "2032-01-14",
-      "competition": "Serie A",
-      "opponent": "Parma Calcio",
-      "venue": "Away"
-    },
-    {
-      "date": "2032-01-18",
-      "competition": "Serie A",
-      "opponent": "Bologna",
-      "venue": "Home"
-    },
     {
       "date": "2032-01-23",
       "competition": "Serie A",
       "opponent": "Sassuolo",
       "venue": "Away"
+    },
+    {
+      "date": "2032-02-01",
+      "competition": "Serie A",
+      "opponent": "Lago",
+      "venue": "Away"
+    },
+    {
+      "date": "2032-02-08",
+      "competition": "Serie A",
+      "opponent": "Juventus",
+      "venue": "Home"
     }
   ],
   "top_scorers": [
