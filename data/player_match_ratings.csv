@@ -712,3 +712,115 @@ season,date,competition,opponent,venue,result,player,position_played,started,min
 2031/32,2032-01-18,Serie A,Bologna,Home,W,Alessandro Pietrelli,AM (C),false,62,,28,6.67,0,0,false,false,0,0,2,14,13,0,0,0,4.09,0,0.08
 2031/32,2032-01-18,Serie A,Bologna,Home,W,Wisdom Amey,D (C),false,77,,13,6.84,0,0,false,false,0,0,0,16,13,0,1,0,1.48,0,0
 2031/32,2032-01-18,Serie A,Bologna,Home,W,Kevin Höög Jansson,DM,false,77,,13,6.77,0,0,false,false,0,0,0,10,9,0,1,0,1.92,0,0
+2031/32,2032-01-23,Serie A,Sassuolo,Away,L,Leonardo Consiglio,GK,true,0,,90,6.54,0,0,false,false,0,0,0,22,20,0,0,0,3.95,0,0
+2031/32,2032-01-23,Serie A,Sassuolo,Away,L,Mattia Cappelletti,D (R),true,0,71,71,6.16,0,0,false,false,0,0,0,15,13,0,0,0,8.75,0,0
+2031/32,2032-01-23,Serie A,Sassuolo,Away,L,Kale Zavalić,D (C),true,0,,90,6.63,0,0,false,false,2,1,0,43,36,0,1,7,9,0.04,0
+2031/32,2032-01-23,Serie A,Sassuolo,Away,L,Sohaib Naïr,D (C),true,0,,90,6.44,0,0,true,false,0,0,0,33,30,1,1,1,9.23,0,0
+2031/32,2032-01-23,Serie A,Sassuolo,Away,L,Féder Rivas,D (L),true,0,,90,6.87,0,0,false,false,1,1,0,36,34,1,7,0,11.35,0.05,0
+2031/32,2032-01-23,Serie A,Sassuolo,Away,L,Fernando,DM,true,0,,90,6.48,0,0,false,false,0,0,0,51,46,0,5,0,12.07,0,0
+2031/32,2032-01-23,Serie A,Sassuolo,Away,L,António Ferreira,AM (C),true,0,71,71,6.56,0,0,false,false,1,0,2,30,25,0,1,0,9.79,0.08,0.24
+2031/32,2032-01-23,Serie A,Sassuolo,Away,L,Giovanni Di Bari,AM (R),true,0,71,71,7.74,0,1,true,false,0,0,4,24,20,1,4,1,9.84,0,0.82
+2031/32,2032-01-23,Serie A,Sassuolo,Away,L,Jesse Bisiwu,AM (L),true,0,63,63,6.44,0,0,false,false,1,1,2,25,19,2,2,0,8.8,0.06,0.08
+2031/32,2032-01-23,Serie A,Sassuolo,Away,L,Vitor Carvalho,DM,true,0,71,71,6.67,0,0,false,false,0,0,0,20,18,1,4,0,8.44,0,0
+2031/32,2032-01-23,Serie A,Sassuolo,Away,L,Angelo Gobbo,ST (C),true,0,,90,6.87,1,0,false,false,3,2,0,17,16,0,4,1,12.33,0.91,0
+2031/32,2032-01-23,Serie A,Sassuolo,Away,L,Francesco Cosentino,AM (L),false,63,,27,6.45,0,0,false,false,0,0,0,8,6,1,1,0,4.48,0,0
+2031/32,2032-01-23,Serie A,Sassuolo,Away,L,Luigi Esposito,AM (R),false,71,,19,6.57,0,0,false,false,0,0,0,7,7,0,2,0,3.36,0,0
+2031/32,2032-01-23,Serie A,Sassuolo,Away,L,Mody Boune,D (R),false,71,,19,6.44,0,0,false,false,0,0,0,7,5,0,1,0,3.24,0,0
+2031/32,2032-01-23,Serie A,Sassuolo,Away,L,Kevin Höög Jansson,DM,false,71,,19,6.61,0,0,false,false,0,0,0,8,6,1,1,1,3.13,0,0
+2031/32,2032-01-23,Serie A,Sassuolo,Away,L,Dani Fernández,AM (C),false,71,,19,6.41,0,0,false,false,0,0,0,11,6,0,0,0,3.45,0,0
+2031/32,2032-02-01,Serie A,Lago,Away,L,Leonardo Consiglio,GK,true,0,,90,6.67,0,0,false,false,0,0,0,25,22,0,0,0,4.15,0,0
+2031/32,2032-02-01,Serie A,Lago,Away,L,Mattia Cappelletti,D (R),true,0,,90,7.01,0,0,false,false,0,0,2,19,15,2,5,0,12.38,0,0.16
+2031/32,2032-02-01,Serie A,Lago,Away,L,Kale Zavalić,D (C),true,0,75,75,6.39,0,0,false,false,1,0,0,21,16,0,1,3,7.59,0.07,0
+2031/32,2032-02-01,Serie A,Lago,Away,L,Davide Pavesi,D (C),true,0,,90,6.81,0,0,false,false,0,0,0,37,31,0,4,5,9.29,0,0
+2031/32,2032-02-01,Serie A,Lago,Away,L,Féder Rivas,D (L),true,0,,90,7.05,0,0,false,false,0,0,2,35,31,3,2,3,11.61,0,0.11
+2031/32,2032-02-01,Serie A,Lago,Away,L,Fernando,DM,true,0,,90,6.6,0,0,false,false,0,0,0,30,28,0,6,0,12.45,0,0
+2031/32,2032-02-01,Serie A,Lago,Away,L,António Ferreira,AM (C),true,0,69,69,6.09,0,0,false,false,1,0,0,22,18,1,1,0,9.94,0.26,0
+2031/32,2032-02-01,Serie A,Lago,Away,L,Luigi Esposito,AM (R),true,0,67,67,6.21,0,0,false,false,0,0,0,21,16,2,1,0,9.98,0,0
+2031/32,2032-02-01,Serie A,Lago,Away,L,Jesse Bisiwu,AM (L),true,0,,90,6.74,0,0,false,false,6,5,4,40,26,1,1,3,13.54,0.41,0.36
+2031/32,2032-02-01,Serie A,Lago,Away,L,Vitor Carvalho,DM,true,0,67,67,6.51,0,0,false,false,0,0,2,21,20,1,0,2,8.74,0,0.03
+2031/32,2032-02-01,Serie A,Lago,Away,L,Angelo Gobbo,ST (C),true,0,75,75,6.15,0,0,false,false,0,0,1,13,11,1,0,1,10.01,0,0.11
+2031/32,2032-02-01,Serie A,Lago,Away,L,Giovanni Di Bari,AM (R),false,67,,23,6.76,0,0,true,false,0,0,1,3,3,1,1,0,3.43,0,0.23
+2031/32,2032-02-01,Serie A,Lago,Away,L,Kevin Höög Jansson,DM,false,67,,23,6.7,0,0,false,false,2,1,0,3,2,0,1,0,3.14,0.08,0
+2031/32,2032-02-01,Serie A,Lago,Away,L,Dani Fernández,AM (C),false,69,,21,6.51,0,0,false,false,1,1,0,6,5,0,0,1,2.86,0.23,0
+2031/32,2032-02-01,Serie A,Lago,Away,L,Sohaib Naïr,D (C),false,75,,15,6.66,0,0,false,false,0,0,0,7,6,0,0,0,1.72,0,0
+2031/32,2032-02-01,Serie A,Lago,Away,L,Marcos Moreno,ST (C),false,75,,15,6.54,0,0,false,false,0,0,0,2,2,0,0,0,2.3,0,0
+2031/32,2032-02-07,Serie A,Juventus,Home,L,Leonardo Consiglio,GK,true,0,,90,6.46,0,0,false,false,0,0,0,34,30,0,0,0,4.7,0,0
+2031/32,2032-02-07,Serie A,Juventus,Home,L,Mattia Cappelletti,D (R),true,0,,90,6.98,0,0,false,false,0,0,2,45,39,2,5,1,12.89,0,0.34
+2031/32,2032-02-07,Serie A,Juventus,Home,L,Kale Zavalić,D (C),true,0,,90,6.75,0,0,false,false,2,1,0,53,48,0,3,6,9.69,0.37,0
+2031/32,2032-02-07,Serie A,Juventus,Home,L,Davide Pavesi,D (C),true,0,,90,6.6,0,0,false,false,0,0,0,54,51,0,4,3,9.72,0,0
+2031/32,2032-02-07,Serie A,Juventus,Home,L,Féder Rivas,D (L),true,0,,90,7.26,0,0,false,false,1,0,3,57,51,2,7,2,11.95,0.03,0.21
+2031/32,2032-02-07,Serie A,Juventus,Home,L,Fernando,DM,true,0,76,76,6.46,0,0,false,false,0,0,0,57,50,0,2,1,10.42,0,0
+2031/32,2032-02-07,Serie A,Juventus,Home,L,António Ferreira,AM (C),true,0,76,76,6.67,0,0,false,false,1,0,1,45,37,1,0,0,11.38,0.15,0.48
+2031/32,2032-02-07,Serie A,Juventus,Home,L,Giovanni Di Bari,AM (R),true,0,71,71,6.45,0,0,false,false,1,0,0,42,36,3,4,1,10.35,0.07,0
+2031/32,2032-02-07,Serie A,Juventus,Home,L,Jesse Bisiwu,AM (L),true,0,55,55,6.27,0,0,false,false,0,0,1,26,25,0,0,1,8.13,0,0
+2031/32,2032-02-07,Serie A,Juventus,Home,L,Vitor Carvalho,DM,true,0,,90,6.78,0,0,false,false,1,1,1,45,42,2,3,0,11.98,0,0.07
+2031/32,2032-02-07,Serie A,Juventus,Home,L,Angelo Gobbo,ST (C),true,0,55,55,6.11,0,0,false,false,2,1,0,15,14,0,1,0,7.62,0.68,0
+2031/32,2032-02-07,Serie A,Juventus,Home,L,Francesco Cosentino,AM (L),false,55,,35,7.02,0,0,false,false,2,1,0,14,13,1,1,0,5.9,0.1,0.33
+2031/32,2032-02-07,Serie A,Juventus,Home,L,Marcos Moreno,ST (C),false,55,,35,6.67,0,0,false,false,0,0,1,7,6,0,2,0,5.18,0,0.09
+2031/32,2032-02-07,Serie A,Juventus,Home,L,Luigi Esposito,AM (R),false,71,,19,7.39,1,0,false,false,3,3,2,11,10,0,1,0,3.72,1.1,0.37
+2031/32,2032-02-07,Serie A,Juventus,Home,L,Dani Fernández,AM (C),false,76,,14,7.67,0,1,false,false,0,0,1,8,6,1,1,0,2.67,0,0.57
+2031/32,2032-02-07,Serie A,Juventus,Home,L,Jacopo Grossi,DM,false,76,,14,6.79,0,0,false,false,0,0,1,12,9,0,2,0,2.38,0,0
+2031/32,2032-02-15,Serie A,Udinese,Home,W,Calum Barnes,GK,true,0,,90,7.12,0,0,false,false,0,0,0,19,16,0,0,0,4.19,0,0
+2031/32,2032-02-15,Serie A,Udinese,Home,W,Mattia Cappelletti,D (R),true,0,,90,6.91,0,0,false,false,0,0,0,54,48,2,3,1,12.63,0,0
+2031/32,2032-02-15,Serie A,Udinese,Home,W,Kale Zavalić,D (C),true,0,,90,7.38,0,0,true,false,0,0,0,95,90,2,3,0,9.87,0,0
+2031/32,2032-02-15,Serie A,Udinese,Home,W,Davide Pavesi,D (C),true,0,,90,7.46,0,0,false,false,0,0,0,89,88,1,3,2,9.85,0,0
+2031/32,2032-02-15,Serie A,Udinese,Home,W,Féder Rivas,D (L),true,0,,90,7.45,0,0,false,false,0,0,0,82,75,1,3,0,11.94,0,0
+2031/32,2032-02-15,Serie A,Udinese,Home,W,Fernando,DM,true,0,,90,6.87,0,0,false,false,0,0,0,75,71,1,3,0,12.65,0,0
+2031/32,2032-02-15,Serie A,Udinese,Home,W,António Ferreira,AM (C),true,0,81,81,6.71,0,0,false,false,1,1,2,42,41,0,2,0,12.45,0.15,0.07
+2031/32,2032-02-15,Serie A,Udinese,Home,W,Giovanni Di Bari,AM (R),true,0,81,81,6.93,0,0,false,false,1,0,2,42,40,3,1,2,11.65,0.01,0.24
+2031/32,2032-02-15,Serie A,Udinese,Home,W,Jesse Bisiwu,AM (L),true,0,81,81,6.72,0,0,false,false,0,0,0,67,59,0,2,0,12.01,0,0
+2031/32,2032-02-15,Serie A,Udinese,Home,W,Vitor Carvalho,DM,true,0,68,68,6.67,0,0,false,false,0,0,0,49,45,0,1,0,9,0,0
+2031/32,2032-02-15,Serie A,Udinese,Home,W,Angelo Gobbo,ST (C),true,0,68,68,6.55,0,0,false,false,3,1,1,17,15,0,1,3,8.92,0.44,0.15
+2031/32,2032-02-15,Serie A,Udinese,Home,W,Kevin Höög Jansson,DM,false,68,,22,6.78,0,0,true,false,0,0,0,13,12,0,2,0,3.07,0,0
+2031/32,2032-02-15,Serie A,Udinese,Home,W,Marcos Moreno,ST (C),false,68,,22,7.33,0,1,false,false,0,0,1,9,9,1,1,0,3.26,0,0.24
+2031/32,2032-02-15,Serie A,Udinese,Home,W,Francesco Cosentino,AM (L),false,81,,9,6.65,0,0,false,false,0,0,0,5,4,0,0,0,1.68,0,0
+2031/32,2032-02-15,Serie A,Udinese,Home,W,Luigi Esposito,AM (R),false,81,,9,7.78,1,0,false,false,1,1,0,5,4,0,0,0,1.55,0.24,0
+2031/32,2032-02-15,Serie A,Udinese,Home,W,Dani Fernández,AM (C),false,81,,9,6.69,0,0,false,false,0,0,0,8,7,0,0,0,1.56,0,0
+2031/32,2032-02-22,Serie A,Bergamo,Away,L,Calum Barnes,GK,true,0,,90,6.99,0,0,false,false,0,0,0,21,17,0,0,0,3.9,0,0
+2031/32,2032-02-22,Serie A,Bergamo,Away,L,Mattia Cappelletti,D (R),true,0,,90,6.65,0,0,false,false,0,0,2,29,23,0,4,4,12.89,0,0.24
+2031/32,2032-02-22,Serie A,Bergamo,Away,L,Wisdom Amey,D (C),true,0,,90,6.52,0,0,false,false,0,0,0,26,18,1,3,2,9.48,0,0
+2031/32,2032-02-22,Serie A,Bergamo,Away,L,Davide Pavesi,D (C),true,0,,90,6.31,0,0,false,false,0,0,0,25,23,0,3,1,9.36,0,0
+2031/32,2032-02-22,Serie A,Bergamo,Away,L,Féder Rivas,D (L),true,0,82,82,6.53,0,0,false,false,1,0,1,35,32,0,1,1,10.58,0.02,0.02
+2031/32,2032-02-22,Serie A,Bergamo,Away,L,Fernando,DM,true,0,,90,6.35,0,0,false,false,1,1,1,66,54,1,3,0,12.34,0.07,0.03
+2031/32,2032-02-22,Serie A,Bergamo,Away,L,António Ferreira,AM (C),true,0,65,65,6.07,0,0,false,false,1,1,0,38,37,0,0,0,9.63,0.85,0
+2031/32,2032-02-22,Serie A,Bergamo,Away,L,Luigi Esposito,AM (R),true,0,82,82,6.3,0,0,false,false,1,1,0,26,21,1,1,1,11.67,0.03,0
+2031/32,2032-02-22,Serie A,Bergamo,Away,L,Francesco Cosentino,AM (L),true,0,59,59,7.31,0,1,false,false,2,2,2,30,27,0,3,0,9.18,0.25,0.66
+2031/32,2032-02-22,Serie A,Bergamo,Away,L,Vitor Carvalho,DM,true,0,65,65,6.33,0,0,false,false,0,0,0,22,20,0,1,0,8.46,0,0
+2031/32,2032-02-22,Serie A,Bergamo,Away,L,Angelo Gobbo,ST (C),true,0,,90,6.81,1,0,false,false,1,1,0,26,25,0,3,1,12.52,0.59,0
+2031/32,2032-02-22,Serie A,Bergamo,Away,L,Jesse Bisiwu,AM (L),false,59,,31,6.31,0,0,false,false,0,0,1,15,11,0,1,1,5.07,0,0.02
+2031/32,2032-02-22,Serie A,Bergamo,Away,L,Dani Fernández,AM (C),false,65,,25,6.47,0,0,false,false,0,0,1,16,13,1,0,0,3.91,0,0
+2031/32,2032-02-22,Serie A,Bergamo,Away,L,Jacopo Grossi,DM,false,65,,25,6.62,0,0,false,false,1,0,0,7,7,0,0,0,3.55,0.03,0
+2031/32,2032-02-22,Serie A,Bergamo,Away,L,Liberto,D (L),false,82,,8,6.78,0,0,false,false,0,0,0,3,3,0,1,0,1.7,0,0
+2031/32,2032-02-22,Serie A,Bergamo,Away,L,Giovanni Di Bari,AM (R),false,82,,8,6.63,0,0,false,false,0,0,0,6,3,0,1,2,1.77,0,0
+2031/32,2032-02-25,Serie A,Parthenope,Home,L,Calum Barnes,GK,true,0,,90,7.01,0,0,false,false,0,0,0,20,13,0,0,0,3.87,0,0
+2031/32,2032-02-25,Serie A,Parthenope,Home,L,Mattia Cappelletti,D (R),true,0,53,53,6.06,0,0,false,false,0,0,0,5,5,0,2,1,6.81,0,0
+2031/32,2032-02-25,Serie A,Parthenope,Home,L,Kale Zavalić,D (C),true,0,,90,6.42,0,0,false,false,0,0,0,36,25,0,2,4,9.69,0,0
+2031/32,2032-02-25,Serie A,Parthenope,Home,L,Davide Pavesi,D (C),true,0,,90,6.13,0,0,false,false,0,0,0,28,26,0,2,0,9.54,0,0
+2031/32,2032-02-25,Serie A,Parthenope,Home,L,Féder Rivas,D (L),true,0,,90,6.61,0,0,false,false,0,0,1,31,28,5,4,0,11.67,0,0.02
+2031/32,2032-02-25,Serie A,Parthenope,Home,L,Fernando,DM,true,0,,90,6.2,0,0,false,false,1,0,1,32,24,1,3,0,12.34,0.42,0.02
+2031/32,2032-02-25,Serie A,Parthenope,Home,L,António Ferreira,AM (C),true,0,,90,6.98,1,0,false,false,2,2,2,36,28,2,2,1,13,0.16,0.07
+2031/32,2032-02-25,Serie A,Parthenope,Home,L,Giovanni Di Bari,AM (R),true,0,53,53,6.13,0,0,false,false,0,0,0,11,8,0,0,2,7.88,0,0
+2031/32,2032-02-25,Serie A,Parthenope,Home,L,Jesse Bisiwu,AM (L),true,0,89,89,7,0,0,false,false,2,2,4,39,32,3,4,1,12.84,0.07,0.44
+2031/32,2032-02-25,Serie A,Parthenope,Home,L,Vitor Carvalho,DM,true,0,89,89,7.27,0,0,false,false,2,1,1,29,28,3,7,1,11.06,0.03,0
+2031/32,2032-02-25,Serie A,Parthenope,Home,L,Angelo Gobbo,ST (C),true,0,53,53,6.25,0,0,false,false,1,0,0,9,7,0,0,0,7.38,0.03,0
+2031/32,2032-02-25,Serie A,Parthenope,Home,L,Wisdom Amey,D (R),false,53,,37,6.52,0,0,false,false,0,0,0,7,7,0,2,1,5.27,0,0
+2031/32,2032-02-25,Serie A,Parthenope,Home,L,Marcos Moreno,ST (C),false,53,,37,7.63,1,1,false,false,3,3,1,12,12,0,0,1,5.6,0.69,0.13
+2031/32,2032-02-25,Serie A,Parthenope,Home,L,Luigi Esposito,AM (R),false,53,,37,7.54,0,1,false,false,1,0,1,12,11,0,1,0,5.9,0,0.64
+2031/32,2032-02-25,Serie A,Parthenope,Home,L,Francesco Cosentino,AM (L),false,89,,1,6.72,0,0,false,false,1,1,0,6,6,0,1,0,1.24,0.02,0
+2031/32,2032-02-25,Serie A,Parthenope,Home,L,Marc Roca,DM,false,89,,1,6.71,0,0,false,false,0,0,0,4,3,0,1,0,1.02,0,0
+2031/32,2032-02-28,Serie A,Celesti,Home,L,Calum Barnes,GK,true,0,,90,7.02,0,0,false,false,0,0,0,13,11,0,0,0,4.02,0,0
+2031/32,2032-02-28,Serie A,Celesti,Home,L,Mattia Cappelletti,D (R),true,0,,90,6.24,0,0,false,false,0,0,0,52,43,0,6,4,12.33,0,0
+2031/32,2032-02-28,Serie A,Celesti,Home,L,Kale Zavalić,D (C),true,0,69,69,6.41,0,0,false,false,1,0,0,29,26,0,2,4,7,0.17,0
+2031/32,2032-02-28,Serie A,Celesti,Home,L,Davide Pavesi,D (C),true,0,,90,7.14,0,0,false,false,1,0,0,69,64,0,12,9,9.36,0.14,0
+2031/32,2032-02-28,Serie A,Celesti,Home,L,Féder Rivas,D (L),true,0,61,61,6.57,0,0,false,false,0,0,0,49,44,0,2,0,8.12,0,0
+2031/32,2032-02-28,Serie A,Celesti,Home,L,Fernando,DM,true,0,,90,6.54,0,0,false,false,0,0,0,68,62,1,5,0,11.79,0,0
+2031/32,2032-02-28,Serie A,Celesti,Home,L,António Ferreira,AM (C),true,0,69,69,6.55,0,0,false,false,5,2,1,42,36,1,3,0,9.98,0.5,0.09
+2031/32,2032-02-28,Serie A,Celesti,Home,L,Giovanni Di Bari,AM (R),true,0,58,58,6.49,0,0,false,false,0,0,2,32,28,0,1,3,8.21,0,0.06
+2031/32,2032-02-28,Serie A,Celesti,Home,L,Jesse Bisiwu,AM (L),true,0,,90,7.01,0,0,false,false,0,0,6,63,55,2,2,0,12.89,0,0.69
+2031/32,2032-02-28,Serie A,Celesti,Home,L,Vitor Carvalho,DM,true,0,,90,6.4,0,0,false,false,0,0,0,58,52,0,2,3,11.46,0,0
+2031/32,2032-02-28,Serie A,Celesti,Home,L,Angelo Gobbo,ST (C),true,0,58,58,6.27,0,0,false,false,3,2,0,4,4,0,0,1,7.11,0.17,0
+2031/32,2032-02-28,Serie A,Celesti,Home,L,Marcos Moreno,ST (C),false,58,,32,6.33,0,0,false,false,1,0,0,9,8,0,0,3,4.62,0.07,0
+2031/32,2032-02-28,Serie A,Celesti,Home,L,Luigi Esposito,AM (R),false,58,,32,6.27,0,0,false,false,0,0,2,11,8,0,0,2,4.59,0,0.21
+2031/32,2032-02-28,Serie A,Celesti,Home,L,Liberto,D (L),false,61,,29,6.38,0,0,false,false,0,0,0,12,11,0,1,1,3.77,0,0
+2031/32,2032-02-28,Serie A,Celesti,Home,L,Javier Gil,D (C),false,69,,21,6.4,0,0,false,false,0,0,0,12,9,0,0,0,2.37,0,0
+2031/32,2032-02-28,Serie A,Celesti,Home,L,Dani Fernández,AM (C),false,69,,21,6.56,0,0,false,false,0,0,0,7,7,1,0,0,3.2,0,0

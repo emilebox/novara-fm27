@@ -1,45 +1,45 @@
 as_of,season,date,competition,competition_type,stage,opponent,venue,goals_for,goals_against,match_file
-2032-01-12,2031/32,2031-07-12,Friendly,friendly,,Campionese,Home,5,0,false
-2032-01-12,2031/32,2031-07-19,Friendly,friendly,,AC Monza,Home,0,1,false
-2032-01-12,2031/32,2031-07-26,Friendly,friendly,,Antwerp,Home,0,1,false
-2032-01-12,2031/32,2031-08-02,Friendly,friendly,,Rennes,Home,0,2,false
-2032-01-12,2031/32,2031-08-09,Friendly,friendly,,Casciavit B,Home,0,0,false
-2032-01-12,2031/32,2031-08-16,Italian Cup,cup,First Round,SSC Bari,Home,1,5,true
-2032-01-12,2031/32,2031-08-23,Serie A,league,,Bologna,Away,4,1,true
-2032-01-12,2031/32,2031-08-30,Serie A,league,,Parma Calcio,Home,0,2,true
-2032-01-12,2031/32,2031-09-03,Serie A,league,,Torino,Away,2,3,true
-2032-01-12,2031/32,2031-09-08,Serie A,league,,Sassuolo,Home,3,1,true
-2032-01-12,2031/32,2031-09-15,Serie A,league,,Udinese,Away,0,5,true
-2032-01-12,2031/32,2031-09-20,Serie A,league,,Lago,Home,2,2,true
-2032-01-12,2031/32,2031-10-12,Serie A,league,,Parthenope,Away,3,6,true
-2032-01-12,2031/32,2031-10-15,Serie A,league,,Bergamo,Home,1,2,true
-2032-01-12,2031/32,2031-10-18,Serie A,league,,Juventus,Away,1,5,true
-2032-01-12,2031/32,2031-10-26,Serie A,league,,Genoa,Home,2,2,true
-2032-01-12,2031/32,2031-10-31,Serie A,league,,Celesti,Away,1,5,true
-2032-01-12,2031/32,2031-11-09,Serie A,league,,Cagliari,Home,3,1,true
-2032-01-12,2031/32,2031-11-23,Serie A,league,,Pisa,Away,1,1,true
-2032-01-12,2031/32,2031-11-30,Serie A,league,,Blu-neri Milano,Home,0,3,true
-2032-01-12,2031/32,2031-12-08,Serie A,league,,Casciavit,Away,1,2,true
-2032-01-12,2031/32,2031-12-14,Serie A,league,,Verona,Home,2,0,true
-2032-01-12,2031/32,2031-12-21,Serie A,league,,Fiorentina,Away,0,5,true
-2032-01-12,2031/32,2032-01-04,Serie A,league,,Ciociaria,Home,1,2,true
-2032-01-12,2031/32,2032-01-11,Serie A,league,,AS Roma,Away,1,6,true
-2032-01-12,2031/32,2032-01-14,Serie A,league,,Parma Calcio,Away,,,false
-2032-01-12,2031/32,2032-01-18,Serie A,league,,Bologna,Home,,,false
-2032-01-12,2031/32,2032-01-23,Serie A,league,,Sassuolo,Away,,,false
-2032-01-12,2031/32,2032-02-01,Serie A,league,,Lago,Away,,,false
-2032-01-12,2031/32,2032-02-08,Serie A,league,,Juventus,Home,,,false
-2032-01-12,2031/32,2032-02-15,Serie A,league,,Udinese,Home,,,false
-2032-01-12,2031/32,2032-02-22,Serie A,league,,Bergamo,Away,,,false
-2032-01-12,2031/32,2032-02-25,Serie A,league,,Parthenope,Home,,,false
-2032-01-12,2031/32,2032-02-29,Serie A,league,,Celesti,Home,,,false
-2032-01-12,2031/32,2032-03-14,Serie A,league,,Cagliari,Away,,,false
-2032-01-12,2031/32,2032-03-21,Serie A,league,,Blu-neri Milano,Away,,,false
-2032-01-12,2031/32,2032-04-04,Serie A,league,,Pisa,Home,,,false
-2032-01-12,2031/32,2032-04-11,Serie A,league,,AS Roma,Home,,,false
-2032-01-12,2031/32,2032-04-18,Serie A,league,,Verona,Away,,,false
-2032-01-12,2031/32,2032-04-25,Serie A,league,,Fiorentina,Home,,,false
-2032-01-12,2031/32,2032-05-02,Serie A,league,,Torino,Home,,,false
-2032-01-12,2031/32,2032-05-09,Serie A,league,,Ciociaria,Away,,,false
-2032-01-12,2031/32,2032-05-16,Serie A,league,,Casciavit,Home,,,false
-2032-01-12,2031/32,2032-05-23,Serie A,league,,Genoa,Away,,,false
+2032-03-10,2031/32,2031-07-12,Friendly,friendly,,Campionese,Home,5,0,false
+2032-03-10,2031/32,2031-07-19,Friendly,friendly,,AC Monza,Home,0,1,false
+2032-03-10,2031/32,2031-07-26,Friendly,friendly,,Antwerp,Home,0,1,false
+2032-03-10,2031/32,2031-08-02,Friendly,friendly,,Rennes,Home,0,2,false
+2032-03-10,2031/32,2031-08-09,Friendly,friendly,,Casciavit B,Home,0,0,false
+2032-03-10,2031/32,2031-08-16,Italian Cup,cup,First Round,SSC Bari,Home,1,5,true
+2032-03-10,2031/32,2031-08-23,Serie A,league,,Bologna,Away,4,1,true
+2032-03-10,2031/32,2031-08-30,Serie A,league,,Parma Calcio,Home,0,2,true
+2032-03-10,2031/32,2031-09-03,Serie A,league,,Torino,Away,2,3,true
+2032-03-10,2031/32,2031-09-08,Serie A,league,,Sassuolo,Home,3,1,true
+2032-03-10,2031/32,2031-09-15,Serie A,league,,Udinese,Away,0,5,true
+2032-03-10,2031/32,2031-09-20,Serie A,league,,Lago,Home,2,2,true
+2032-03-10,2031/32,2031-10-12,Serie A,league,,Parthenope,Away,3,6,true
+2032-03-10,2031/32,2031-10-15,Serie A,league,,Bergamo,Home,1,2,true
+2032-03-10,2031/32,2031-10-18,Serie A,league,,Juventus,Away,1,5,true
+2032-03-10,2031/32,2031-10-26,Serie A,league,,Genoa,Home,2,2,true
+2032-03-10,2031/32,2031-10-31,Serie A,league,,Celesti,Away,1,5,true
+2032-03-10,2031/32,2031-11-09,Serie A,league,,Cagliari,Home,3,1,true
+2032-03-10,2031/32,2031-11-23,Serie A,league,,Pisa,Away,1,1,true
+2032-03-10,2031/32,2031-11-30,Serie A,league,,Blu-neri Milano,Home,0,3,true
+2032-03-10,2031/32,2031-12-08,Serie A,league,,Casciavit,Away,1,2,true
+2032-03-10,2031/32,2031-12-14,Serie A,league,,Verona,Home,2,0,true
+2032-03-10,2031/32,2031-12-21,Serie A,league,,Fiorentina,Away,0,5,true
+2032-03-10,2031/32,2032-01-04,Serie A,league,,Ciociaria,Home,1,2,true
+2032-03-10,2031/32,2032-01-11,Serie A,league,,AS Roma,Away,1,6,true
+2032-03-10,2031/32,2032-01-14,Serie A,league,,Parma Calcio,Away,3,2,true
+2032-03-10,2031/32,2032-01-18,Serie A,league,,Bologna,Home,1,0,true
+2032-03-10,2031/32,2032-01-23,Serie A,league,,Sassuolo,Away,1,2,true
+2032-03-10,2031/32,2032-02-01,Serie A,league,,Lago,Away,0,1,true
+2032-03-10,2031/32,2032-02-07,Serie A,league,,Juventus,Home,1,2,true
+2032-03-10,2031/32,2032-02-15,Serie A,league,,Udinese,Home,1,0,true
+2032-03-10,2031/32,2032-02-22,Serie A,league,,Bergamo,Away,1,3,true
+2032-03-10,2031/32,2032-02-25,Serie A,league,,Parthenope,Home,2,4,true
+2032-03-10,2031/32,2032-02-28,Serie A,league,,Celesti,Home,0,4,true
+2032-03-10,2031/32,2032-03-14,Serie A,league,,Cagliari,Away,,,false
+2032-03-10,2031/32,2032-03-21,Serie A,league,,Blu-neri Milano,Away,,,false
+2032-03-10,2031/32,2032-04-04,Serie A,league,,Pisa,Home,,,false
+2032-03-10,2031/32,2032-04-11,Serie A,league,,AS Roma,Home,,,false
+2032-03-10,2031/32,2032-04-18,Serie A,league,,Verona,Away,,,false
+2032-03-10,2031/32,2032-04-25,Serie A,league,,Fiorentina,Home,,,false
+2032-03-10,2031/32,2032-05-02,Serie A,league,,Torino,Home,,,false
+2032-03-10,2031/32,2032-05-09,Serie A,league,,Ciociaria,Away,,,false
+2032-03-10,2031/32,2032-05-16,Serie A,league,,Casciavit,Home,,,false
+2032-03-10,2031/32,2032-05-23,Serie A,league,,Genoa,Away,,,false

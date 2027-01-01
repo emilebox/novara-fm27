@@ -1,36 +1,39 @@
 as_of,player,position,age,status,loan_direction,loan_club,condition_pct,match_sharpness_pct,morale,injury_type,injury_since,injury_return,suspension_matches,suspension_reason,intl_country,intl_caps,intl_goals,wage_weekly_gbp,contract_expires,release_clause_gbp,squad_status,value_gbp,personality,preferred_foot,height_cm,nationality
-2032-01-12,Leonardo Consiglio,GK,25,first_team,,,99,94,Fair,,,,,,,,,4300,2033-06-30,,First-Choice Goalkeeper,247500,Fairly Professional,Right-Footed Only,188,Italy
-2032-01-12,Mattia Cappelletti,D/WB (R),24,first_team,,,91,97,Okay,,,,,,,,,7500,2035-06-30,750000,Important Player,925000,Balanced,Right-Footed Only,182,Italy
-2032-01-12,Kale Zavalić,D (C),22,first_team,in,Casciavit,84,95,Fairly Okay,,,,,,,,,7000,2035-06-30,,Fringe Player,3275000,Perfectionist,Right-Footed,193,Croatia
-2032-01-12,Sohaib Naïr,D (C),29,first_team,,,93,93,Quite Poor,,,,,,Algeria,9,0,5000,2035-06-30,950000,Regular Starter,875000,Balanced,Right-Footed,186,Algeria
-2032-01-12,Féder Rivas,D/WB (L),24,first_team,in,Torino,88,100,Quite Poor,,,,,,,,,2300,2032-06-30,,Surplus to Requirements,90000,Fairly Professional,Left-Footed,186,Colombia
-2032-01-12,Fernando,DM,20,first_team,,,85,100,Fairly Good,,,,,,,,,6500,2034-06-30,,Important Player,2650000,Fairly Determined,Right-Footed Only,175,Spain
-2032-01-12,Dani Fernández,AM (RLC),23,first_team,in,Sassuolo,89,66,Fair,,,,,,,,,13750,2035-06-30,,Fringe Player,800000,Fairly Professional,Left-Footed,179,Spain
-2032-01-12,Luigi Esposito,"AM (R), ST (C)",23,first_team,,,88,94,Slightly Poor,,,,,,,,,3500,2034-06-30,,Regular Starter,1225000,Fairly Professional,Left-Footed Only,174,Italy
-2032-01-12,Francesco Cosentino,AM (RLC),20,first_team,,,88,93,Fairly Poor,,,,,,,,,2100,2034-06-30,,Important Player,3150000,Fairly Determined,Right-Footed,170,Italy
-2032-01-12,Kevin Höög Jansson,"D (C), DM, M (C)",31,first_team,,,79,91,Slightly Poor,,,,,,,,,5250,2032-06-30,,Regular Starter,95000,Balanced,Left-Footed,190,Sweden
-2032-01-12,Angelo Gobbo,ST (C),21,first_team,in,Fiorentina,81,92,Slightly Poor,,,,,,,,,8500,2034-06-30,,Breakthrough Prospect,1045000,Fairly Ambitious,Right-Footed,178,Italy
-2032-01-12,Calum Barnes,GK,22,first_team,,,100,96,Fair,,,,,,,,,2000,2033-06-30,,Emergency Backup,217500,Resolute,Right-Footed Only,193,England
-2032-01-12,Wisdom Amey,D (RC),26,first_team,,,98,83,Fairly Poor,,,,,,,,,3200,2033-06-30,,Squad Player,300000,Fairly Determined,Right-Footed,187,Italy
-2032-01-12,Giovanni Di Bari,AM (R),20,first_team,in,Fiorentina,92,91,Fairly Poor,,,,,,,,,9750,2036-06-30,,Breakthrough Prospect,2600000,Resolute,Right-Footed,192,Italy
-2032-01-12,Marcos Moreno,ST (C),27,first_team,,,96,88,Fairly Okay,,,,,,,,,4100,2032-06-30,,Regular Starter,147500,Resolute,Right-Footed Only,185,Spain
-2032-01-12,Mody Boune,D (R),29,first_team,,,92,63,Poor,,,,,,,,,6750,2032-06-30,,Squad Player,44000,Balanced,Right-Footed Only,174,France
-2032-01-12,Alessandro Pietrelli,"WB (R), M/AM (RC)",29,first_team,,,95,60,Quite Poor,,,,,,,,,7000,2032-06-30,,Surplus to Requirements,0,Balanced,Right-Footed,192,Italy
-2032-01-12,Iker Doblas,AM (RL),24,first_team,,,95,70,Extremely Poor,,,,,,,,,2100,2033-06-30,,Regular Starter,250000,Balanced,Left-Footed Only,187,Spain
-2032-01-12,Melvin Zinga,GK,29,first_team,,,100,58,Quite Good,,,,,,Congo,10,0,1000,2034-06-30,,Cup Goalkeeper,127500,Balanced,Left-Footed Only,187,Congo
-2032-01-12,Javier Gil,D (C),25,first_team,,,,56,Fairly Okay,A hip injury,2031-12-18,Expected to return in 4 weeks - 2 months,,,,,,5750,2032-06-30,,Regular Starter,147500,Balanced,Left-Footed Only,192,Spain
-2032-01-12,Liberto,D/WB/M (L),24,first_team,,,94,56,Okay,A cold,2032-01-09,Expected to return in 1 day,,,,,,4500,2033-06-30,,Regular Starter,600000,Fairly Determined,Left-Footed,181,Spain
-2032-01-12,Vitor Carvalho,"D (C), DM",34,first_team,,,,75,Good,Flu,2032-01-02,Expected to return in 3 days,,,,,,10250,2032-06-30,,Important Player,97500,Determined,Right-Footed,186,Portugal
-2032-01-12,António Ferreira,M/AM (C),23,first_team,,,72,92,Fairly Okay,A twisted ankle,2032-01-04,Expected to return in 3 - 7 days,,,,,,3000,2035-06-30,2300000,Squad Player,1825000,Fairly Professional,Right-Footed Only,171,Portugal
-2032-01-12,Jesse Bisiwu,AM (L),23,first_team,,,93,87,Slightly Poor,A cold,2032-01-08,Expected to return in 1 day,,,,,,9000,2036-06-30,6000000,Star Player,5000000,Balanced,Right-Footed,182,Belgium
-2032-01-12,Pol,"M (LC), AM (C)",20,loaned_out,out,U. Murcia,84,92,Fair,,,,,,,,,1500,2034-06-30,,Out On Loan,1800000,Mercenary,Right-Footed,186,Spain
-2032-01-12,Nordan Mukiele,"AM (R), ST (C)",25,loaned_out,out,Reggiana,72,94,Very Good,,,,,,,,,4000,2032-06-30,,Out On Loan,0,Balanced,Right-Footed Only,186,France
-2032-01-12,Antonio De Cristofaro,"DM, M (C)",32,loaned_out,out,Ascoli,75,79,Exceptional,,,,,,,,,1600,2032-06-30,,Out On Loan,0,Balanced,Right-Footed Only,175,Italy
-2032-01-12,Jérôme Nestor-Rouyard,"M/AM (L), ST (C)",19,loaned_out,out,Bourg en B.,83,87,Okay,,,,,,,,,700,2033-06-30,,Out On Loan,1625000,Balanced,Right-Footed,174,France
-2032-01-12,Ángel Carvajal,ST (C),27,loaned_out,out,Alcorcón,86,70,Fair,Moderately sprained ankle ligaments,2031-12-20,Expected to return in 1 - 3 days,,,,,,2000,2032-06-30,,Out On Loan,40000,Fairly Determined,Right-Footed,180,Spain
-2032-01-12,Edoardo Duchini,"AM (RC), ST (C)",20,loaned_out,out,Torres,75,100,Fair,,,,,,,,,875,2032-06-30,,Out On Loan,825000,Fairly Determined,Right-Footed,187,Italy
-2032-01-12,Davide Mari,D (C),20,loaned_out,out,Carrarese,84,100,Quite Poor,,,,,,,,,1000,2033-06-30,2000000,Out On Loan,2500000,Balanced,Right-Footed,181,Italy
-2032-01-12,Sergio Arcuri,"D (RL), WB (L)",21,loaned_out,out,Trento,72,100,Very Good,,,,,,,,,1600,2033-06-30,1800000,Out On Loan,1700000,Determined,Right-Footed,187,Italy
-2032-01-12,Fabio Frascadore,D (RC),20,loaned_out,out,Rimini,,81,Slightly Poor,A moderate knee ligament sprain,2031-12-26,Expected to return in 2 - 4 weeks,,,,,,550,2034-06-30,,Out On Loan,2150000,Light-Hearted,Right-Footed,183,Italy
-2032-01-12,Andrea Rinaldi,"D (C), M (LC)",20,loaned_out,out,Carrarese,92,79,Fairly Okay,,,,,,,,,600,2033-06-30,,Out On Loan,605000,Realist,Right-Footed Only,198,Italy
-2032-01-12,Guillermo Suárez,D/M/AM (L),20,loaned_out,out,Vado,94,63,Fairly Good,,,,,,,,,500,2033-06-30,,Out On Loan,480000,Fairly Professional,Left-Footed,173,Argentina
+2032-03-10,Calum Barnes,GK,23,first_team,,,100,90,Fair,,,,,,,,,2000,2033-06-30,,Emergency Backup,45000,Resolute,Right-Footed Only,193,England
+2032-03-10,Mattia Cappelletti,D/WB (R),24,first_team,,,99,100,Fairly Okay,,,,,,,,,7500,2035-06-30,750000,Important Player,925000,Balanced,Right-Footed Only,182,Italy
+2032-03-10,Kale Zavalić,D (C),22,first_team,in,Casciavit,98,93,Quite Good,,,,,,,,,7000,2035-06-30,,Fringe Player,3275000,Perfectionist,Right-Footed,193,Croatia
+2032-03-10,Davide Pavesi,D (C),24,first_team,in,Man Utd,98,100,Fairly Okay,,,,,,,,,19000,2033-06-30,,Surplus to Requirements,1300000,Resolute,Left-Footed Only,191,Italy
+2032-03-10,Féder Rivas,D/WB (L),24,first_team,in,Torino,99,100,Okay,,,,,,,,,2300,2032-06-30,,Surplus to Requirements,40000,Fairly Professional,Left-Footed,186,Colombia
+2032-03-10,Fernando,DM,20,first_team,,,97,100,Fairly Good,,,,,,,,,6500,2034-06-30,,Important Player,2650000,Fairly Determined,Right-Footed Only,175,Spain
+2032-03-10,António Ferreira,M/AM (C),23,first_team,,,99,99,Fairly Okay,,,,,,,,,3000,2035-06-30,2300000,Squad Player,1700000,Fairly Professional,Right-Footed Only,171,Portugal
+2032-03-10,Giovanni Di Bari,AM (R),21,first_team,in,Fiorentina,100,96,Slightly Poor,,,,,,,,,9750,2036-06-30,,Breakthrough Prospect,2600000,Resolute,Right-Footed,192,Italy
+2032-03-10,Jesse Bisiwu,AM (L),24,first_team,,,97,100,Fair,,,,,,,,,9000,2036-06-30,6000000,Star Player,4850000,Balanced,Right-Footed,182,Belgium
+2032-03-10,Vitor Carvalho,"D (C), DM",34,first_team,,,98,100,Fairly Okay,,,,,,,,,10250,2032-06-30,,Important Player,47500,Determined,Right-Footed,186,Portugal
+2032-03-10,Angelo Gobbo,ST (C),21,first_team,in,Fiorentina,100,100,Slightly Poor,,,,,,,,,8500,2034-06-30,,Breakthrough Prospect,1045000,Fairly Ambitious,Right-Footed,178,Italy
+2032-03-10,Melvin Zinga,GK,29,first_team,,,100,64,Fairly Poor,,,,,,Congo,10,0,1000,2034-06-30,,Cup Goalkeeper,90000,Balanced,Left-Footed Only,187,Congo
+2032-03-10,Javier Gil,D (C),25,first_team,,,98,62,Fairly Okay,,,,,,,,,5750,2032-06-30,,Regular Starter,100000,Balanced,Left-Footed Only,192,Spain
+2032-03-10,Francesco Cosentino,AM (RLC),20,first_team,,,100,75,Fairly Okay,,,,,,,,,2100,2034-06-30,,Important Player,3150000,Fairly Determined,Right-Footed,170,Italy
+2032-03-10,Marcos Moreno,ST (C),28,first_team,,,98,73,Fair,,,,,,,,,4100,2032-06-30,,Regular Starter,92500,Resolute,Right-Footed Only,185,Spain
+2032-03-10,Wisdom Amey,D (RC),26,first_team,,,100,81,Slightly Poor,,,,,,,,,3200,2033-06-30,,Squad Player,300000,Fairly Determined,Right-Footed,187,Italy
+2032-03-10,Luigi Esposito,"AM (R), ST (C)",23,first_team,,,98,93,Quite Poor,,,,,,,,,3500,2034-06-30,,Regular Starter,1025000,Fairly Professional,Left-Footed Only,174,Italy
+2032-03-10,Dani Fernández,AM (RLC),24,first_team,in,Sassuolo,100,66,Fair,,,,,,,,,13750,2035-06-30,,Fringe Player,800000,Fairly Professional,Left-Footed,179,Spain
+2032-03-10,Liberto,D/WB/M (L),24,first_team,,,100,65,Extremely Poor,,,,,,,,,4500,2033-06-30,,Regular Starter,0,Fairly Determined,Left-Footed,181,Spain
+2032-03-10,Kevin Höög Jansson,"D (C), DM, M (C)",31,first_team,,,100,64,Fairly Okay,,,,,,,,,5250,2032-06-30,,Regular Starter,56000,Balanced,Left-Footed,190,Sweden
+2032-03-10,Leonardo Consiglio,GK,25,first_team,,,84,72,Fair,A moderate hamstring strain,2032-02-09,Expected to return in 1 - 2 days,,,,,,4300,2033-06-30,,First-Choice Goalkeeper,220000,Fairly Professional,Right-Footed Only,188,Italy
+2032-03-10,Marc Roca,"DM, M (LC)",35,first_team,,,100,67,Slightly Poor,,,,,,,,,5000,2033-06-30,,Impact Sub,202500,Professional,Left-Footed,184,Spain
+2032-03-10,Jacopo Grossi,"DM, M (C)",25,first_team,,,100,66,Fair,,,,,,,,,2500,2035-06-30,,Impact Sub,587500,Fairly Determined,Right-Footed Only,178,Italy
+2032-03-10,Sohaib Naïr,D (C),29,first_team,,,96,67,Fairly Poor,,,,,,Algeria,9,0,5000,2035-06-30,950000,Regular Starter,775000,Balanced,Right-Footed,186,Algeria
+2032-03-10,Mody Boune,D (R),30,loaned_out,out,Ravenna,93,92,Fairly Okay,,,,,,,,,6750,2032-06-30,,Out On Loan,28500,Balanced,Right-Footed Only,174,France
+2032-03-10,Alessandro Pietrelli,"WB (R), M/AM (RC)",29,loaned_out,out,Juve Stabia,90,91,Okay,,,,,,,,,7000,2032-06-30,,Out On Loan,0,Balanced,Right-Footed,192,Italy
+2032-03-10,Antonio De Cristofaro,"DM, M (C)",32,loaned_out,out,Ascoli,90,99,Okay,,,,,,,,,1600,2032-06-30,,Out On Loan,0,Balanced,Right-Footed Only,175,Italy
+2032-03-10,Nordan Mukiele,"AM (R), ST (C)",26,loaned_out,out,Reggiana,87,100,Fairly Okay,,,,,,,,,4000,2032-06-30,,Out On Loan,0,Balanced,Right-Footed Only,186,France
+2032-03-10,Jérôme Nestor-Rouyard,"M/AM (L), ST (C)",20,loaned_out,out,Bourg en B.,90,100,Fairly Okay,,,,,,,,,700,2033-06-30,,Out On Loan,1450000,Balanced,Right-Footed,174,France
+2032-03-10,Pol,"M (LC), AM (C)",20,loaned_out,out,U. Murcia,91,100,Fairly Okay,,,,,,,,,1500,2034-06-30,,Out On Loan,1800000,Mercenary,Right-Footed,186,Spain
+2032-03-10,Ángel Carvajal,ST (C),27,loaned_out,out,Alcorcón,100,60,Fair,,,,,,,,,2000,2032-06-30,,Out On Loan,40000,Fairly Determined,Right-Footed,180,Spain
+2032-03-10,Iker Doblas,AM (RL),24,loaned_out,out,Ponferrada,91,63,Fairly Okay,,,,,,,,,2100,2033-06-30,,Out On Loan,0,Balanced,Left-Footed Only,187,Spain
+2032-03-10,Fabio Frascadore,D (RC),21,loaned_out,out,Rimini,80,91,Slightly Poor,,,,,,,,,550,2034-06-30,,Out On Loan,2300000,Light-Hearted,Right-Footed,183,Italy
+2032-03-10,Edoardo Duchini,"AM (RC), ST (C)",20,loaned_out,out,Torres,94,100,Slightly Poor,,,,,,,,,875,2032-06-30,,Out On Loan,825000,Fairly Determined,Right-Footed,187,Italy
+2032-03-10,Guillermo Suárez,D/M/AM (L),21,loaned_out,out,Vado,97,64,Okay,,,,,,,,,500,2033-06-30,,Out On Loan,480000,Fairly Professional,Left-Footed,173,Argentina
+2032-03-10,Davide Mari,D (C),20,loaned_out,out,Carrarese,100,100,Okay,,,,,,,,,1000,2033-06-30,,Out On Loan,2500000,Balanced,Right-Footed,181,Italy
+2032-03-10,Sergio Arcuri,"D (RL), WB (L)",21,loaned_out,out,Trento,91,98,Slightly Poor,,,,,,,,,1600,2033-06-30,1800000,Out On Loan,1300000,Determined,Right-Footed,187,Italy
+2032-03-10,Andrea Rinaldi,"D (C), M (LC)",21,loaned_out,out,Carrarese,93,95,Fairly Good,,,,,,,,,600,2033-06-30,,Out On Loan,505000,Realist,Right-Footed Only,198,Italy

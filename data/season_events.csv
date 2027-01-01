@@ -72,3 +72,23 @@ event_no,season,when,type,detail
 71,2031/32,16 Dec 2031,Award,Féder Rivas: Named in Italian Serie A Team of the Week
 72,2031/32,6 Jan 2032,Award,Antonio De Cristofaro (on loan at Ascoli): Named in Italian Serie C/A Team of the Week
 73,2031/32,12 Jan 2032,Board,"Board confidence (first reported by the plugin): the board are slightly disappointed with your management of the team. Expectations: avoid relegation from Serie A, be competitive in the Italian Cup"
+74,2031/32,19 Jan 2032,Table,"Out of the bottom three: 17th after 21 games (21 pts), up from 18th, after back-to-back wins over Parma Calcio (3-2 away) and Bologna (1-0 at home). 2 points clear of 18th Ciociaria, who have a game in hand"
+75,2031/32,19 Jan 2032,Board,Board confidence up: the board are now satisfied with your management of the team (slightly disappointed on 12 Jan)
+76,2031/32,1 Feb 2032,Award,Antonio De Cristofaro (on loan at Ascoli): Named in Italian Serie C/A Team of the Month
+77,2031/32,2 Feb 2032,Table,"Back into the relegation zone: 18th after 23 games (21 pts), behind Ciociaria on goal difference, after losing 2-1 at Sassuolo and 1-0 at Lago; 19th a week later after a 2-1 home defeat to Juventus"
+78,2031/32,2 Feb 2032,Transfer,"January window: Jacopo Grossi in on a free (20 Jan) and Davide Pavesi on loan from Man Utd (28 Jan, £50K fee); Pietrelli to Juve Stabia, Boune to Ravenna and Doblas to Ponferrada, all on loan. Marc Roca followed on a free on 8 Feb"
+79,2031/32,2 Feb 2032,Finance,"Wage bill over budget again: £169.6K a week against £168.7K, rising to £175.8K (£7.2K over) by 9 Feb. Balance +£6.97M"
+80,2031/32,3 Feb 2032,Award,Antonio De Cristofaro (on loan at Ascoli): Named in Italian Serie C/A Team of the Week
+81,2031/32,3 Feb 2032,Award,Mody Boune (on loan at Ravenna): Named in Italian Serie C/B Team of the Week
+82,2031/32,9 Feb 2032,Board,Board confidence down: the board are slightly disappointed again after three straight defeats
+83,2031/32,10 Feb 2032,Award,Mody Boune (on loan at Ravenna): Named in Italian Serie C/B Team of the Week
+84,2031/32,16 Feb 2032,Table,"Out of the bottom three: up to 15th from 19th after 25 games (24 pts), after beating Udinese 1-0 at home (Esposito 83'). 2 points clear of 18th Pisa"
+85,2031/32,16 Feb 2032,Board,"Board confidence up: the board are pleased with your management of the team (satisfied on 24 Feb, pleased again from 2 Mar)"
+86,2031/32,17 Feb 2032,Award,Davide Pavesi: Named in Italian Serie A Team of the Week
+87,2031/32,17 Feb 2032,Award,Féder Rivas: Named in Italian Serie A Team of the Week
+88,2031/32,17 Feb 2032,Award,Mody Boune (on loan at Ravenna): Named in Italian Serie C/B Team of the Week
+89,2031/32,24 Feb 2032,Award,Antonio De Cristofaro (on loan at Ascoli): Named in Italian Serie C/A Team of the Week
+90,2031/32,1 Mar 2032,Award,Antonio De Cristofaro (on loan at Ascoli): Named in Italian Serie C/A Team of the Month
+91,2031/32,1 Mar 2032,Award,Mody Boune (on loan at Ravenna): Named in Italian Serie C/B Team of the Month
+92,2031/32,2 Mar 2032,Award,Alessandro Pietrelli (on loan at Juve Stabia): Named in Italian Serie C/C Team of the Week
+93,2031/32,10 Mar 2032,Table,"17th after 28 games (24 pts), 1 point clear of 18th Pisa and 3 behind 16th Verona. Three straight defeats since the Udinese win: Bergamo (3-1 away), Parthenope (4-2 at home) and Celesti (4-0 at home); 72 conceded, the most in Serie A"

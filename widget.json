@@ -1,115 +1,115 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T23:50:01Z",
+  "updated_at": "2027-01-01T23:15:11Z",
   "club": "Novara",
   "season": "2031/32",
   "division": "Serie A",
   "status": "In progress",
-  "table_as_of": "2032-01-12",
-  "position": 18,
-  "points": 15,
-  "played": 19,
-  "won": 4,
+  "table_as_of": "2032-03-10",
+  "position": 17,
+  "points": 24,
+  "played": 28,
+  "won": 7,
   "drawn": 3,
-  "lost": 12,
-  "goals_for": 28,
-  "goals_against": 54,
+  "lost": 18,
+  "goals_for": 38,
+  "goals_against": 72,
   "last_match": {
-    "date": "2032-01-18",
+    "date": "2032-02-28",
     "competition": "Serie A",
-    "opponent": "Bologna",
+    "opponent": "Celesti",
     "venue": "Home",
-    "goals_for": 1,
-    "goals_against": 0,
-    "result": "W",
-    "link": "#match-2032-01-18"
+    "goals_for": 0,
+    "goals_against": 4,
+    "result": "L",
+    "link": "#match-2032-02-28"
   },
   "recent": [
     {
-      "date": "2032-01-18",
+      "date": "2032-02-28",
       "competition": "Serie A",
-      "opponent": "Bologna",
+      "opponent": "Celesti",
+      "venue": "Home",
+      "goals_for": 0,
+      "goals_against": 4,
+      "result": "L",
+      "link": "#match-2032-02-28"
+    },
+    {
+      "date": "2032-02-25",
+      "competition": "Serie A",
+      "opponent": "Parthenope",
+      "venue": "Home",
+      "goals_for": 2,
+      "goals_against": 4,
+      "result": "L",
+      "link": "#match-2032-02-25"
+    },
+    {
+      "date": "2032-02-22",
+      "competition": "Serie A",
+      "opponent": "Bergamo",
+      "venue": "Away",
+      "goals_for": 1,
+      "goals_against": 3,
+      "result": "L",
+      "link": "#match-2032-02-22"
+    },
+    {
+      "date": "2032-02-15",
+      "competition": "Serie A",
+      "opponent": "Udinese",
       "venue": "Home",
       "goals_for": 1,
       "goals_against": 0,
       "result": "W",
-      "link": "#match-2032-01-18"
+      "link": "#match-2032-02-15"
     },
     {
-      "date": "2032-01-14",
+      "date": "2032-02-07",
       "competition": "Serie A",
-      "opponent": "Parma Calcio",
-      "venue": "Away",
-      "goals_for": 3,
-      "goals_against": 2,
-      "result": "W",
-      "link": "#match-2032-01-14"
-    },
-    {
-      "date": "2032-01-11",
-      "competition": "Serie A",
-      "opponent": "AS Roma",
-      "venue": "Away",
-      "goals_for": 1,
-      "goals_against": 6,
-      "result": "L",
-      "link": "#match-2032-01-11"
-    },
-    {
-      "date": "2032-01-04",
-      "competition": "Serie A",
-      "opponent": "Ciociaria",
+      "opponent": "Juventus",
       "venue": "Home",
       "goals_for": 1,
       "goals_against": 2,
       "result": "L",
-      "link": "#match-2032-01-04"
-    },
-    {
-      "date": "2031-12-21",
-      "competition": "Serie A",
-      "opponent": "Fiorentina",
-      "venue": "Away",
-      "goals_for": 0,
-      "goals_against": 5,
-      "result": "L",
-      "link": "#match-2031-12-21"
+      "link": "#match-2032-02-07"
     }
   ],
   "next": [
     {
-      "date": "2032-01-23",
+      "date": "2032-03-14",
       "competition": "Serie A",
-      "opponent": "Sassuolo",
+      "opponent": "Cagliari",
       "venue": "Away"
     },
     {
-      "date": "2032-02-01",
+      "date": "2032-03-21",
       "competition": "Serie A",
-      "opponent": "Lago",
+      "opponent": "Blu-neri Milano",
       "venue": "Away"
     },
     {
-      "date": "2032-02-08",
+      "date": "2032-04-04",
       "competition": "Serie A",
-      "opponent": "Juventus",
+      "opponent": "Pisa",
       "venue": "Home"
     }
   ],
   "top_scorers": [
     {
       "player": "Angelo Gobbo",
-      "goals": 9,
+      "goals": 12,
       "assists": 2
     },
     {
       "player": "Marcos Moreno",
-      "goals": 4,
-      "assists": 1
+      "goals": 6,
+      "assists": 3
     },
     {
       "player": "António Ferreira",
-      "goals": 4,
+      "goals": 5,
       "assists": 1
     }
   ]
